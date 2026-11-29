@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:01,800
+Aapki AI wali website 4
+
+2
+00:00:01,820 --> 00:00:02,920
+cheezon se pakdi jaati hai
+
+3
+00:00:02,940 --> 00:00:04,760
+aur client turant samajh jaata hai
+
+4
+00:00:04,780 --> 00:00:06,260
+END mein ek command
+
+5
+00:00:06,280 --> 00:00:08,300
+aur wahi page designer wala.
+
+6
+00:00:08,320 --> 00:00:10,120
+1 · purple gradient,
+
+7
+00:00:10,140 --> 00:00:11,640
+2 · glow button,
+
+8
+00:00:11,660 --> 00:00:13,240
+3 · har jagah emoji,
+
+9
+00:00:13,260 --> 00:00:15,140
+4 · chillati hui headline.
+
+10
+00:00:15,160 --> 00:00:17,100
+Iska FREE ilaaj hai Unslop.
+
+11
+00:00:17,120 --> 00:00:18,660
+GitHub pe ek mahine mein
+
+12
+00:00:18,680 --> 00:00:20,620
+23,000 se zyada stars.
+
+13
+00:00:20,640 --> 00:00:21,820
+Pehle galtiyan dhoondhta hai,
+
+14
+00:00:21,840 --> 00:00:23,020
+direction poochta hai,
+
+15
+00:00:23,040 --> 00:00:24,320
+phir 9 passes mein theek
+
+16
+00:00:24,340 --> 00:00:25,000
+karta hai.
+
+17
+00:00:25,020 --> 00:00:26,160
+Ek designer ki tarah.
+
+18
+00:00:26,180 --> 00:00:27,100
+Claude Code,
+
+19
+00:00:27,120 --> 00:00:27,500
+Codex,
+
+20
+00:00:27,520 --> 00:00:28,340
+Antigravity
+
+21
+00:00:28,360 --> 00:00:29,280
+teeno mein chalta hai
+
+22
+00:00:29,300 --> 00:00:30,960
+aur ye raha result
+
+23
+00:00:30,980 --> 00:00:31,420
+pehle…
+
+24
+00:00:31,440 --> 00:00:32,720
+aur ab.
+
+25
+00:00:32,740 --> 00:00:33,740
+Setup chahiye?
+
+26
+00:00:33,760 --> 00:00:34,940
+Comment karo "DESIGN".
+
+27
+00:00:34,960 --> 00:00:36,240
+DM mein bhej dunga.
+
+28
+00:00:36,260 --> 00:00:37,120
+Us dost ko bhejo
+
+29
+00:00:37,140 --> 00:00:38,760
+jo AI se websites bana
+
+30
+00:00:38,780 --> 00:00:39,830
+ke bechta hai.
