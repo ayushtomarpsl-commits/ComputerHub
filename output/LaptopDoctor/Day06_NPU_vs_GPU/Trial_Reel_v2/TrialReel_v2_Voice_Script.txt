@@ -1,0 +1,8 @@
+ChatGPT ke liye ₹1 lakh ka gaming laptop? ₹37,000 extra doob gaye.
+Bas 2 sawaal… aur last rule, ₹80,000 ki galti se bachayega.
+Ek: laptop pe khud AI chalana hai? Image banana, apna model?
+To RTX GPU lo. Ye bhaari kaam GPU karta hai.
+Do: sirf ChatGPT, coding, notes?
+Ye sab cloud pe chalte hain. 16 GB RAM ka patla laptop kaafi hai, NPU ho to battery bonus.
+Last rule: 8 GB RAM wala "AI PC"? Mat lo.
+Dono list, Amazon price ke saath? Comment karo "NPU".
