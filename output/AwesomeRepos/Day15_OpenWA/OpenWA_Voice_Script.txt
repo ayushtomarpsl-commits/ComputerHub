@@ -1,0 +1,8 @@
+Har WhatsApp message pe ₹1.09? 1,000 customers ko ek offer… ₹1,090 gaye.
+Ye free open-source tool hai… par end tak ruko, warna number ban ho jayega.
+Naam hai OpenWA. GitHub pe 17,500 stars, bilkul free.
+Apne laptop ya server pe chalao, aur WhatsApp ka poora API aapka.
+Dashboard, kai numbers ek saath, auto-reply bot, aur AI agent bhi.
+Ab wo galti: ye official API nahi hai.
+Apna main number kabhi mat lagao. Naya number lo. Aur anjaan logon ko bulk message? Bilkul nahi.
+Poora setup guide chahiye? Comment karo "WHATSAPP".

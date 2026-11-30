@@ -1,0 +1,33 @@
+Awesome Repos · Day 15 (OpenWA: free self-hosted WhatsApp API) — Instagram caption
+
+Facts checked 30 Nov 2026: github.com/rmyndharis/OpenWA (MIT, 17.6K stars, v0.33.0 on 29 Nov); AiSensy pricing page
+(Basic ₹1,500/month, marketing message ₹1.09 in India from 1 Oct 2026); OpenWA README "Before you connect a number"
+(unofficial reverse-engineered client, ban risk, never your primary number, don't cold-blast strangers).
+
+----- CAPTION (copy from the next line) -----
+Har WhatsApp message pe ₹1.09? 1,000 customers ko ek offer = ₹1,090 😬 Ye FREE open-source WhatsApp API dekho 👇 SAVE karo 📌
+
+✅ OpenWA: apne laptop / server pe chalao, WhatsApp ka poora API aapka
+• Dashboard + kai numbers ek saath
+• Auto-reply bot (Typebot), support inbox (Chatwoot), n8n
+• AI agent bhi connect ho jata hai
+• 100% free, MIT license, GitHub pe 17,500+ stars
+
+⚠️ Wo galti jo number ban karwati hai (README khud bolta hai):
+1️⃣ Ye official WhatsApp API nahi hai, unofficial client hai
+2️⃣ Apna main number kabhi mat lagao, naya number lo
+3️⃣ Anjaan logon ko bulk message? Bilkul nahi. Sirf unko jo aapke customer hain, aaram se
+
+Bade broadcast / OTP / payments ke liye official WhatsApp Cloud API hi use karo.
+
+📩 Comment "WHATSAPP" → poora setup guide (Docker steps + safe-number rules) DM mein.
+🔁 Ye reel us dost ko bhejo jo WhatsApp tool ke liye har mahine pay kar raha hai.
+
+Credit: OpenWA by @rmyndharis (github.com/rmyndharis/OpenWA, MIT). Price: AiSensy pricing page, 30 Nov 2026.
+
+free WhatsApp API | WhatsApp API free India | WhatsApp automation free | WhatsApp bot open source | self hosted WhatsApp gateway | n8n WhatsApp | WhatsApp ban kyun hota hai
+
+#whatsappapi #opensource #github #whatsappautomation #computerhub
+
+----- PINNED COMMENT -----
+Aap WhatsApp pe kya automate karoge: order updates, auto-reply ya AI agent? 👇 Setup guide ke liye "WHATSAPP" comment karo 📩
