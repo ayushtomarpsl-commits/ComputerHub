@@ -1,0 +1,7 @@
+Flipkart pe lagbhag ₹80,000 ka "Next Gen AI PC" mila, sirf 8 GB RAM ke saath.
+NPU vs GPU… kya dekhein, kya nahi, samajh nahi aata?
+Aapke liye kaunsa best hai?
+Ek: ChatGPT, notes, coding: 16 GB wala NPU laptop lo, battery zabardast.
+Do: AI khud chalana ya images banana: RTX GPU lo, kam se kam 8 GB VRAM.
+Teen: 8 GB RAM wala "AI PC": mat lo.
+Poori list chahiye, kaunsa model kitne mein? Comment karo "NPU", DM mein bhej dunga.
