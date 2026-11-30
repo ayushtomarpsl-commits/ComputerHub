@@ -1,0 +1,15 @@
+Ye "AI wale laptop" ka matlab kya hai? Chaliye, agle kuch second mein samajhte hain.
+NPU vs GPU… kya dekhein, kya nahi, samajh nahi aata? Last mein bataunga, aapke liye kaunsa best hai.
+Laptop Doctor, Day 6.
+Pehle samjho. NPU ek chhota AI chip hai: kam bijli mein chhote kaam, jaise webcam blur, live captions, aur battery bachana.
+GPU bada engine hai: AI models, images, video, bhaari kaam yahin chalta hai.
+Ab teen sach, jo dukaan pe koi nahi batata.
+Ek: ChatGPT, Gemini, Copilot, sab cloud pe chalte hain. Inke liye NPU ki zarurat hi nahi.
+Do: laptop pe khud AI chalane wale tools, jaise Ollama aur LM Studio, zyada-tar GPU pe chalte hain, NPU pe nahi.
+Teen, sabse bada jaal: "AI PC" ka sticker. Microsoft ke Copilot+ PC ke liye NPU ke saath kam se kam 16 GB RAM chahiye. Aur Flipkart pe lagbhag ₹80,000 ka "Next Gen AI PC" mila, sirf 8 GB RAM ke saath.
+Ab bolo, aapke liye kaunsa best hai?
+Ek: ChatGPT, notes, coding: 16 GB wala NPU laptop lo, battery zabardast.
+Do: AI khud chalana ya images banana: RTX GPU lo, kam se kam 8 GB VRAM.
+Teen: 8 GB RAM wala "AI PC": mat lo.
+Poori list chahiye, kaunsa model kitne mein? Comment karo "NPU", DM mein bhej dunga.
+Ye reel us dost ko bhejo, jo "AI laptop" lene wala hai.
