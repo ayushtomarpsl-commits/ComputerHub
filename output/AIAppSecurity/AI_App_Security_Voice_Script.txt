@@ -1,0 +1,8 @@
+Ek chhoti startup ka 48 ghante mein ₹70 lakh ka AI bill aa gaya… aur galti sirf ek line ki thi.
+AI se app ya website banate ho? Ye 3 galtiyan abhi check karo.
+Pehli galti: API key website ke code mein. Koi bhi use copy karke aapke naam pe AI chala sakta hai. Unka normal bill $180 tha… aaya $82,000!
+Doosri galti: database bina rules ke. 1,645 Lovable apps mein se 170 ka data koi bhi padh sakta tha. Moltbook se 15 lakh API tokens leak hue… sirf ek setting OFF thi.
+Teesri galti: secret key GitHub pe push karna. Public repo mein wo key koi bhi dhoondh leta hai.
+FREE fix: key server pe rakho, database mein RLS ON karo, aur deploy se pehle audit chalao.
+Teeno checks aur Claude wala security prompt chahiye? Comment karo "SECURE"… seedha DM mein.
+Follow karo Computer Hub!

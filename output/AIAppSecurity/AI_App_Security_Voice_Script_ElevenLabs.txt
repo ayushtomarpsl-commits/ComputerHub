@@ -1,0 +1,8 @@
+[shocked, fast-paced] एक छोटी startup का अड़तालीस घंटे में सत्तर लाख रुपये का AI bill आ गया… [lowers voice, serious] और गलती सिर्फ़ एक line की थी।
+[confident] AI से app या website बनाते हो? ये तीन गलतियाँ अभी check करो।
+[serious] पहली गलती: API key website के code में। कोई भी उसे copy करके आपके नाम पे AI चला सकता है। उनका normal bill एक सौ अस्सी dollar था… [shocked] आया बयासी हज़ार dollar!
+[informative] दूसरी गलती: database बिना rules के। सोलह सौ पैंतालीस Lovable apps में से एक सौ सत्तर का data कोई भी पढ़ सकता था। Moltbook से पंद्रह लाख API tokens leak हुए… [serious] सिर्फ़ एक setting OFF थी।
+[serious] तीसरी गलती: secret key GitHub पे push करना। Public repo में वो key कोई भी ढूँढ लेता है।
+[warm, direct] FREE fix: key server पे रखो, database में RLS ON करो, और deploy से पहले audit चलाओ।
+[excited, building up] तीनों checks और Claude वाला security prompt चाहिए? Comment करो "SECURE"… सीधा DM में।
+[warm] Follow करो Computer Hub!

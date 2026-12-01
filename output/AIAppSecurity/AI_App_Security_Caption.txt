@@ -1,0 +1,24 @@
+AI App Security (Hook A, ₹70 lakh) — Instagram caption
+
+----- CAPTION (copy from the next line) -----
+48 ghante mein ₹70 lakh ka AI bill 😳 AI se app ya website banate ho? Ye 3 galtiyan abhi check karo. SAVE karo 📌
+
+🚩 3 galtiyan:
+1️⃣ API key website ke code mein. Koi bhi copy karke aapke naam pe AI chala sakta hai. Ek startup ka normal bill $180/mahina tha, 48 ghante mein $82,314 aaya (The Register, Mar 2026).
+2️⃣ Database bina rules ke (RLS OFF). 1,645 Lovable apps mein se 170 ka data khula mila (CVE-2025-48757, Lovable isse disputed kehta hai). Moltbook se 15 lakh API tokens leak hue (Wiz Research).
+3️⃣ Secret key GitHub pe push. Public repo mein koi bhi search karke dhoondh leta hai.
+
+✅ FREE fix:
+• API key server pe rakho, website ke code mein kabhi nahi
+• Database ki har table pe RLS ON karo
+• Deploy se pehle audit chalao (free tools + Claude security prompt)
+
+📩 Comment "SECURE" → checklist + Claude audit prompt seedha DM mein.
+🔁 Us dost ko bhejo jo AI se apps bana raha hai.
+
+AI app security | API key leak kaise roke | Supabase RLS | vibe coding security | Lovable app security | Claude Code tips | AI website banane se pehle
+
+#vibecoding #cybersecurity #claudeai #webdevelopment #computerhub
+
+----- PINNED COMMENT -----
+Checklist + Claude security audit prompt chahiye? "SECURE" comment karo, DM mein aa jayega 📩 Aapke app mein kaunsi galti mili, 1, 2 ya 3? 👇
