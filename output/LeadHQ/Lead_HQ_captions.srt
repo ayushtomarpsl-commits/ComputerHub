@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:01,120
+Business abhi bhi
+
+2
+00:00:01,140 --> 00:00:02,520
+WhatsApp chat aur Excel
+
+3
+00:00:02,540 --> 00:00:03,740
+pe chala rahe
+
+4
+00:00:03,760 --> 00:00:04,820
+Har bhooli hui lead
+
+5
+00:00:04,840 --> 00:00:07,380
+ek ₹60,000 ki deal hai.
+
+6
+00:00:07,400 --> 00:00:08,300
+Isliye maine paanch
+
+7
+00:00:08,320 --> 00:00:09,640
+departments ka ek AI
+
+8
+00:00:09,660 --> 00:00:10,940
+office banaya aur
+
+9
+00:00:10,960 --> 00:00:13,140
+paanchva department sabse
+
+10
+00:00:13,160 --> 00:00:14,900
+zyada paisa bachata hai.
+
+11
+00:00:14,920 --> 00:00:16,000
+Harvard Business Review
+
+12
+00:00:16,020 --> 00:00:17,500
+ki research ek ghante
+
+13
+00:00:17,520 --> 00:00:18,540
+mein reply karo to
+
+14
+00:00:18,560 --> 00:00:20,400
+deal ka chance 7 guna.
+
+15
+00:00:20,420 --> 00:00:21,720
+Par average company reply
+
+16
+00:00:21,740 --> 00:00:24,220
+karti hai 42 ghante baad.
+
+17
+00:00:24,240 --> 00:00:25,580
+Riya ne 2BHK ke
+
+18
+00:00:25,600 --> 00:00:26,700
+liye Facebook pe form
+
+19
+00:00:26,720 --> 00:00:27,360
+bhara.
+
+20
+00:00:27,380 --> 00:00:28,940
+Pehla lead Inbox.
+
+21
+00:00:28,960 --> 00:00:29,960
+Facebook, Instagram,
+
+22
+00:00:29,980 --> 00:00:31,760
+Website, WhatsApp har
+
+23
+00:00:31,780 --> 00:00:33,340
+lead ek hi sheet mein.
+
+24
+00:00:33,360 --> 00:00:35,040
+Doosra reply Desk.
+
+25
+00:00:35,060 --> 00:00:35,740
+Ek minute mein Riya
+
+26
+00:00:35,760 --> 00:00:36,960
+ko WhatsApp pe details
+
+27
+00:00:36,980 --> 00:00:38,100
+aur location.
+
+28
+00:00:38,120 --> 00:00:39,740
+Teesra visit Planner.
+
+29
+00:00:39,760 --> 00:00:40,780
+Visit ki date fix
+
+30
+00:00:40,800 --> 00:00:42,020
+reminder Riya ko bhi
+
+31
+00:00:42,040 --> 00:00:43,340
+agent ko bhi.
+
+32
+00:00:43,360 --> 00:00:44,860
+Aur yahaan sabse zyada
+
+33
+00:00:44,880 --> 00:00:46,160
+deals marti hain.
+
+34
+00:00:46,180 --> 00:00:47,880
+Chautha Follow-up Bot.
+
+35
+00:00:47,900 --> 00:00:48,820
+24 ghante reply nahi
+
+36
+00:00:48,840 --> 00:00:50,380
+system khud yaad dilata
+
+37
+00:00:50,400 --> 00:00:50,840
+hai.
+
+38
+00:00:50,860 --> 00:00:51,900
+Aur paanchva owner
+
+39
+00:00:51,920 --> 00:00:52,800
+Report.
+
+40
+00:00:52,820 --> 00:00:54,200
+Roz shaam 6 baje WhatsApp
+
+41
+00:00:54,220 --> 00:00:55,460
+pe kitni leads,
+
+42
+00:00:55,480 --> 00:00:57,540
+kitni visits, kitni deals.
+
+43
+00:00:57,560 --> 00:00:58,120
+Ye sab
+
+44
+00:00:58,140 --> 00:00:59,860
+free n8n, WhatsApp API
+
+45
+00:00:59,880 --> 00:01:00,860
+aur Google Sheets se
+
+46
+00:01:00,880 --> 00:01:01,540
+banta hai.
+
+47
+00:01:01,560 --> 00:01:02,540
+Bas kuch WhatsApp
+
+48
+00:01:02,560 --> 00:01:03,760
+messages ka chhota charge
+
+49
+00:01:03,780 --> 00:01:04,460
+lagta hai.
+
+50
+00:01:04,480 --> 00:01:05,620
+Setup guide chahiye?
+
+51
+00:01:05,640 --> 00:01:06,720
+Comment karo "LEADS"
+
+52
+00:01:06,740 --> 00:01:08,020
+Seedha DM mein.
+
+53
+00:01:08,040 --> 00:01:09,850
+Follow karo Computer Hub.
