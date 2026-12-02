@@ -1,0 +1,54 @@
+XAUVORA — Script v4 (AI vs Human hook) — plain reading copy
+Target length: about 55–60 seconds. ONE CTA: comment anything → link in DM.
+
+=== HINDI (no tags) ===
+
+क्या आपको पता है? दुनिया के बड़े markets में करीब 70% trading AI bots यानी machines करती हैं… और सिर्फ 30% इंसान!
+तो इन दोनों में difference क्या है? चलो समझते हैं।
+
+पहला: Emotion. इंसान डर और लालच में trade करता है… AI सिर्फ rules पे चलता है।
+दूसरा: Speed. इंसान को decide करने में minutes लगते हैं… AI एक second से पहले entry ले लेता है।
+तीसरा: Discipline. इंसान loss में stop loss हटा देता है, "थोड़ा और रुकते हैं"… AI कभी rule नहीं तोड़ता।
+और चौथा: इंसान थक जाता है… AI दिन-रात, एक साथ कई markets देखता है।
+
+अब यही AI power आपके हाथ में। मिलिए XAUVORA AI से — एक automated trading software, जो आपके अपने MT5 account पे चलता है।
+Gold, Bitcoin और major currencies… 15 built-in strategies… और entry से लेकर break-even lock और exit तक, सब automatic।
+Built-in risk manager हर trade से पहले lot size, stop loss और daily loss limit check करता है… और live dashboard पे सब real-time दिखता है।
+और आपका पैसा आपके अपने broker account में ही रहता है।
+
+Link चाहिए? Comment में कुछ भी लिखो… link सीधा आपके DM में आ जाएगा!
+Trading में risk होता है, profit guaranteed नहीं।
+
+=== ENGLISH (temp, to read and understand) ===
+
+Did you know? In the world's big markets, about 70% of trading is done by AI bots, meaning machines… and only 30% by humans!
+So what is the difference between the two? Let's understand.
+
+One: Emotion. A human trades out of fear and greed… AI just follows rules.
+Two: Speed. A human takes minutes to decide… AI takes the entry in under a second.
+Three: Discipline. In a loss, a human removes the stop loss, "let's wait a bit more"… AI never breaks a rule.
+And four: A human gets tired… AI watches many markets at once, day and night.
+
+Now this AI power is in your hands. Meet XAUVORA AI — automated trading software that runs on your own MT5 account.
+Gold, Bitcoin and major currencies… 15 built-in strategies… and from entry to break-even lock to exit, all automatic.
+A built-in risk manager checks lot size, stop loss and the daily loss limit before every trade… and the live dashboard shows everything in real time.
+And your money stays in your own broker account.
+
+Want the link? Comment anything… the link comes straight to your DM!
+Trading has risk; profit is not guaranteed.
+
+=== XAUVORA FEATURES used in this script ===
+1. Runs on your own MetaTrader 5 (MT5) account.
+2. Markets: Gold, Bitcoin, major currencies (6 markets in total).
+3. 15 built-in strategies (Trend Following, Scalping, Swing Trading and more).
+4. Fully automatic: market analysis → entry → break-even lock when in profit → exit.
+5. Built-in risk manager: auto lot size, stop loss placement, daily loss limit.
+6. Live dashboard with real-time view of trades.
+7. Money stays in your own broker account (no deposit to Xauvora).
+
+=== NOTES ===
+- The 70/30 line is the hook Ayush asked for. Research says ~60–75% of volume in big markets is algorithmic
+  (and ~70% of F&O at NSE FY25). "AI bots" is the simple word for it.
+- Cut from v3: "6 markets, 1 software" line, the setup steps, and the website CTA. The CTA is now comment → DM
+  (set a SuperProfile auto-DM on the post with the xauvora.com link).
+- Last risk line is optional; drop it if the client does not want it.

@@ -1,0 +1,13 @@
+Business abhi bhi WhatsApp chat aur Excel pe chala rahe ho? Har bhooli hui lead ek ₹60,000 ki deal hai.
+Isliye maine 5 departments ka ek AI office banaya… aur paanchva department sabse zyada paisa bachata hai.
+Harvard Business Review ki research: ek ghante mein reply karo, to deal ka chance 7 guna. Par average company reply karti hai… 42 ghante baad.
+Riya ne 2BHK ke liye Facebook pe form bhara.
+Pehla, Lead Inbox: Facebook, Instagram, website, WhatsApp… har lead ek hi sheet mein.
+Doosra, Reply Desk: ek minute mein Riya ko WhatsApp pe details aur location.
+Teesra, Visit Planner: visit ki date fix, reminder Riya ko bhi, agent ko bhi.
+Aur yahan sabse zyada deals marti hain…
+Chautha, Follow-up Bot: 24 ghante reply nahi? System khud yaad dilata hai.
+Aur paanchva, Owner Report: roz shaam 6 baje WhatsApp pe… kitni leads, kitni visits, kitni deals.
+Ye sab free n8n, WhatsApp API aur Google Sheets se banta hai. Bas kuch WhatsApp messages ka chhota charge lagta hai.
+Setup guide chahiye? Comment karo LEADS… seedha DM mein.
+Follow karo Computer Hub!

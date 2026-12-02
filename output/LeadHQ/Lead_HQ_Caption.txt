@@ -1,0 +1,28 @@
+Lead HQ (Hook B) — Instagram caption
+
+----- CAPTION (copy from the next line) -----
+WhatsApp + Excel = ₹60,000 ki loss 😳 Business abhi bhi chat aur Excel pe chala rahe ho? Ye 5-department system SAVE karo 📌
+
+Har bhooli hui lead ek deal hai. Property dealer ke liye ek deal = 1–2% brokerage (₹60 lakh flat pe ₹60,000).
+Harvard Business Review ki research: 1 ghante ke andar reply = deal ka chance ~7 guna. Par average company 42 ghante baad reply karti hai.
+
+🏢 Lead HQ: 5 departments
+1️⃣ Lead Inbox: Facebook, Instagram, website, WhatsApp… har lead ek hi sheet mein
+2️⃣ Reply Desk: 1 minute mein WhatsApp pe details + location
+3️⃣ Visit Planner: date fix + reminder customer ko bhi, agent ko bhi
+4️⃣ Follow-up Bot: 24 ghante reply nahi? System khud yaad dilata hai
+5️⃣ Owner Report: roz shaam 6 baje kitni leads, kitni visits, kitni deals
+
+🛠️ Tools: n8n (free, open source) + WhatsApp Cloud API + Google Sheets / Calendar.
+Honest note: WhatsApp messages free limit ke baad Meta per-message charge karta hai.
+Example numbers (Riya, 48 leads) sirf samjhane ke liye hain. Idea inspired by @wabsyin.
+
+📩 Comment "LEADS" → poora setup guide + master prompt seedha DM mein.
+🔁 Us dost ko bhejo jo abhi bhi Excel + WhatsApp pe business chala raha hai.
+
+lead management system | real estate leads | WhatsApp automation | n8n automation | free CRM India | small business automation | Facebook leads follow up
+
+#n8n #whatsappautomation #realestate #smallbusiness #computerhub
+
+----- PINNED COMMENT -----
+Setup guide + master prompt chahiye? "LEADS" comment karo, DM mein aa jayega 📩 Aapki leads abhi kahan rehti hain: WhatsApp, Excel ya CRM? 👇
