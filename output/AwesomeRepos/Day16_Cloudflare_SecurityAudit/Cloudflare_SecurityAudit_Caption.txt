@@ -1,0 +1,33 @@
+Awesome Repos · Day 16 (Cloudflare Security Audit skill) — Instagram caption
+
+Facts checked 3 Dec 2026: github.com/cloudflare/security-audit-skill (MIT, 81.8K stars, 5.6K forks; README: 6 phases,
+"the agent that checks a finding is never the agent that found it", one run ≈ half of what repeated runs find);
+Cloudflare blog "Build your own vulnerability harness" (18 Jun 2026: 128 repos, 20,799 raw candidates → 7,245 actionable).
+
+----- CAPTION (copy from the next line) -----
+Cloudflare ne apni AI hacker team FREE kar di 🔐 Aapki app ke security bugs ab AI dhoondega 👇 SAVE karo 📌
+
+✅ Security Audit skill (open-source, MIT, 81,000+ stars)
+Apne coding agent ko bas bolo: "security audit this codebase"
+
+⚙️ 6 steps mein kaam:
+1️⃣ App ka naksha (login, API, database)
+2️⃣ AI hunters ka hamla: prompt injection, login bypass, users ke beech data leak
+3️⃣ Har bug ki jaanch: jo agent bug dhoondta hai, wo confirm nahi kar sakta. Ek fresh agent use galat saabit karne ki koshish karta hai
+4️⃣ Report: confirmed / abhi check karna hai / rejected
+
+📊 Cloudflare ne isi idea se 128 repos scan kiye: 20,799 possible bugs → 7,245 kaam ke
+
+💡 Pro tip: chhote project pe "quick" mode chalao (tokens bachenge) aur 2–3 baar run karo. Ek run mein lagbhag aadhe bugs hi milte hain.
+⚠️ Sirf apne code pe chalao. Fix karne se pehle khud review karo.
+
+📩 Comment "AUDIT" → repo link + install command + setup guide DM mein.
+
+Credit: Security Audit skill by Cloudflare (github.com/cloudflare/security-audit-skill, MIT). Idea: @princegupta.ai
+
+AI security audit | Claude Code security | open source security tool | prompt injection | vibe coding security | GitHub repo for developers | app security check free
+
+#cybersecurity #github #opensource #claudecode #computerhub
+
+----- PINNED COMMENT -----
+Aapne AI se app banayi hai? Pehle ye audit chalao 🔐 Repo + setup guide ke liye "AUDIT" comment karo 📩

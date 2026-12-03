@@ -1,0 +1,12 @@
+Awesome Repos · Day 16 — Cloudflare Security Audit skill — Voice script (Option B, plain Hinglish)
+About 40–45 seconds. ONE CTA: comment "AUDIT".
+
+Cloudflare ne apni AI hacker team open-source kar di… aur ye aapki app pe free mein kaam karti hai.
+Naam hai Security Audit skill. 81,000+ stars, MIT license.
+Aap bas likho: "security audit this codebase".
+6 steps mein kaam hota hai: pehle app ka naksha, phir AI hunters ka hamla, phir har bug ki jaanch.
+Hunters dhoondte hain: prompt injection, login bypass, aur users ke beech data leak.
+Aur sabse smart cheez: jo agent bug dhoondta hai, wo use confirm nahi kar sakta. Ek fresh agent use galat saabit karne ki koshish karta hai.
+Cloudflare ne isi idea ko bada karke 128 repos scan kiye: 20,000+ possible bugs mein se 7,000+ kaam ke nikle.
+Tip: chhote project pe "quick" mode chalao, tokens bachenge. Aur 2–3 baar run karo, har run naye bugs pakadta hai.
+Repo aur setup guide ke liye comment karo "AUDIT".

@@ -1,0 +1,9 @@
+[shocked, energetic] Cloudflare ने अपनी AI hacker team open-source कर दी… [short pause] और ये आपकी app पे free में काम करती है!
+[confident] नाम है Security Audit skill. 81,000 से ज़्यादा stars, MIT license.
+[fast-paced] आप बस लिखो: "security audit this codebase".
+[explaining] छह steps में काम होता है: पहले app का नक्शा, फिर AI hunters का हमला, फिर हर bug की जाँच।
+[fast-paced] Hunters ढूँढते हैं: prompt injection, login bypass, और users के बीच data leak।
+[curious, building up] और सबसे smart चीज़? [short pause] जो agent bug ढूँढता है, वो उसे confirm नहीं कर सकता। एक fresh agent उसे गलत साबित करने की कोशिश करता है।
+[impressed] Cloudflare ने इसी idea को बड़ा करके 128 repos scan किए: बीस हज़ार से ज़्यादा possible bugs में से, सात हज़ार से ज़्यादा काम के निकले।
+[friendly tip] Tip: छोटे project पे "quick" mode चलाओ, tokens बचेंगे। और दो-तीन बार run करो, हर run नए bugs पकड़ता है।
+[excited, direct] Repo और setup guide के लिए comment करो "AUDIT"!
