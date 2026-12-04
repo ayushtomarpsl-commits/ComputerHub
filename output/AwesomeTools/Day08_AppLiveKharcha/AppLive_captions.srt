@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:00,720
+Doston,
+
+2
+00:00:00,740 --> 00:00:02,200
+app ka idea mil gaya?
+
+3
+00:00:02,220 --> 00:00:03,220
+Ab live karne ka
+
+4
+00:00:03,240 --> 00:00:05,280
+poora kharcha sun lo.
+
+5
+00:00:05,300 --> 00:00:06,660
+Ek pizza se thoda
+
+6
+00:00:06,680 --> 00:00:08,320
+zyada aur end mein
+
+7
+00:00:08,340 --> 00:00:09,740
+wo ek galti bataunga
+
+8
+00:00:09,760 --> 00:00:11,100
+jo ye bill lakhon
+
+9
+00:00:11,120 --> 00:00:12,420
+ka bana deti hai.
+
+10
+00:00:12,440 --> 00:00:14,160
+Log sochte hain server,
+
+11
+00:00:14,180 --> 00:00:16,320
+developer lakhon ka kharcha.
+
+12
+00:00:16,340 --> 00:00:17,280
+Bilkul nahi.
+
+13
+00:00:17,300 --> 00:00:18,860
+Pehla: Claude se PRD
+
+14
+00:00:18,880 --> 00:00:19,980
+likhwao. Features,
+
+15
+00:00:20,000 --> 00:00:21,620
+user flow, payment.
+
+16
+00:00:21,640 --> 00:00:23,160
+Doosra: wahi PRD Claude
+
+17
+00:00:23,180 --> 00:00:24,280
+code mein daalo app
+
+18
+00:00:24,300 --> 00:00:25,080
+ban jayega.
+
+19
+00:00:25,100 --> 00:00:26,300
+Teesra: database aur
+
+20
+00:00:26,320 --> 00:00:27,840
+login ke liye Supabase.
+
+21
+00:00:27,860 --> 00:00:29,980
+Free plan 50,000 users tak.
+
+22
+00:00:30,000 --> 00:00:32,080
+Chautha: emails ke liye Resend.
+
+23
+00:00:32,100 --> 00:00:33,620
+Mahine ki 3,000 free.
+
+24
+00:00:33,640 --> 00:00:34,900
+Paanchva: hosting
+
+25
+00:00:34,920 --> 00:00:36,500
+Cloudflare Pages pe. Free.
+
+26
+00:00:36,520 --> 00:00:38,380
+Chhatha: payments Razorpay se.
+
+27
+00:00:38,400 --> 00:00:39,240
+Koi setup fee nahi
+
+28
+00:00:39,260 --> 00:00:41,240
+bas har sale pe 2%
+
+29
+00:00:41,260 --> 00:00:41,660
+Kharcha?
+
+30
+00:00:41,680 --> 00:00:43,520
+domain pehle saal ₹1,000
+
+31
+00:00:43,540 --> 00:00:44,600
+ke andar aur Claude
+
+32
+00:00:44,620 --> 00:00:46,160
+ka plan $20 mahina.
+
+33
+00:00:46,180 --> 00:00:47,060
+Play Store pe daalna
+
+34
+00:00:47,080 --> 00:00:48,260
+hai to $25
+
+35
+00:00:48,280 --> 00:00:49,300
+sirf ek baar.
+
+36
+00:00:49,320 --> 00:00:50,240
+Ab wo galti.
+
+37
+00:00:50,260 --> 00:00:51,600
+Apni API key kabhi
+
+38
+00:00:51,620 --> 00:00:52,380
+app ke code mein
+
+39
+00:00:52,400 --> 00:00:53,120
+mat daalo.
+
+40
+00:00:53,140 --> 00:00:54,320
+Leak hui to ek
+
+41
+00:00:54,340 --> 00:00:55,940
+raat mein bill lakhon ka.
+
+42
+00:00:55,960 --> 00:00:56,920
+App banane wale dost
+
+43
+00:00:56,940 --> 00:00:58,100
+ko ye reel bhejo.
+
+44
+00:00:58,120 --> 00:00:59,320
+Poori list free limits
+
+45
+00:00:59,340 --> 00:01:00,840
+aur PRD prompt chahiye?
+
+46
+00:01:00,860 --> 00:01:02,180
+Comment karo “APP”.
+
+47
+00:01:02,200 --> 00:01:03,550
+Link DM mein aa jayega.

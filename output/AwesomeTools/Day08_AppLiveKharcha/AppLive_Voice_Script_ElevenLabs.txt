@@ -1,0 +1,13 @@
+[friendly, energetic] दोस्तों, app का idea मिल गया? अब live करने का पूरा खर्चा सुन लो… [short pause] [playful] एक pizza से थोड़ा ज़्यादा।
+[suspenseful] और end में वो एक गलती बताऊँगा, जो ये bill लाखों का बना देती है।
+[relatable] लोग सोचते हैं: server, developer, लाखों का खर्चा। [confident] बिल्कुल नहीं।
+[fast-paced] पहला: Claude से PRD लिखवाओ। Features, user flow, payment।
+[fast-paced] दूसरा: वही PRD Claude Code में डालो, app बन जाएगा।
+[fast-paced] तीसरा: database और login के लिए Supabase। Free plan, पचास हज़ार users तक।
+[fast-paced] चौथा: emails के लिए Resend। महीने की तीन हज़ार free।
+[fast-paced] पाँचवाँ: hosting Cloudflare Pages पे। Free।
+[confident] छठा: payments Razorpay से। कोई setup fee नहीं, बस हर sale पे दो percent।
+[calm, honest] खर्चा? Domain पहले साल एक हज़ार रुपये के अंदर, और Claude का plan, बीस dollar महीना। Play Store पे डालना है तो पच्चीस dollar, सिर्फ एक बार।
+[serious, warning] अब वो गलती: अपनी API key कभी app के code में मत डालो। Leak हुई, तो एक रात में bill लाखों का।
+[friendly] App बनाने वाले दोस्त को ये reel भेजो।
+[excited, direct] पूरी list, free limits और PRD prompt चाहिए? Comment करो "APP"। Link DM में आ जाएगा!

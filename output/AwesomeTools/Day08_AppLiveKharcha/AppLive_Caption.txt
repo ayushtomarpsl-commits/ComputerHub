@@ -1,0 +1,57 @@
+Awesome Tools · Day 8 (App live karne ka poora kharcha) — Instagram caption v2 (SEO)
+
+Audience: developers / vibe coders AND small business owners (dukaan, grocery, coaching, salon) who want their own app.
+
+== KEYWORD RESEARCH (Google + YouTube autocomplete, India, 4 Dec 2026 — raw list in work/tool08/seo_suggest.json) ==
+What people actually type:
+- Business owners (Hinglish): "app banane me kitna kharcha aata hai", "app banane ka kharcha", "ek app banane ka kharcha",
+  "mobile app banane ka kharcha", "apna app kaise banaye", "apna business app kaise banaye", "dukan ka app kaise banaye",
+  "grocery app banane me kitna kharcha", "education app banane me kitna kharcha", "app kaise banaye free me",
+  "bina coding app kaise banaye", "app kaise banaye ai se", "apna app play store par kaise dale"
+- English / devs: "app development cost in india", "app launch cost in india", "how to make an app with ai",
+  "how to make an app with claude ai", "how to make an app without coding", "claude code app builder",
+  "vibe coding", "micro saas ideas 2026", "supabase vs firebase", "razorpay charges per transaction",
+  "play store developer account price in inr"
+Used below: the #1 phrase in line 1, 2–3 more in natural sentences, one short keyword line, 5 hashtags (Instagram
+allows max 5). Also paste the ALT TEXT (Advanced settings → Accessibility → Write alt text) and say the main phrase on
+screen (already in the video: "APP LIVE KA BILL").
+
+----- CAPTION (copy from the next line) -----
+App banane me kitna kharcha aata hai? Asli jawab: ek pizza se thoda zyada 🍕 (App development cost in India, 2026)
+
+Dukaan, coaching, grocery ya salon ke liye apna app chahiye? Ya developer ho aur apna micro SaaS launch karna hai? Ye 6 steps save karo 📌
+
+1️⃣ PRD → Claude se likhwao (features, user flow, payment)
+2️⃣ App → wahi PRD Claude Code mein (bina coding ke AI se app)
+3️⃣ Database + login → Supabase, free (50,000 users/month)
+4️⃣ Emails → Resend, 3,000/month free
+5️⃣ Hosting → Cloudflare Pages, free
+6️⃣ Payments → Razorpay: setup ₹0, har sale pe 2% + GST
+
+💸 Asli kharcha:
+• Domain: pehle saal ~₹1,000 ke andar (renewal ~₹1,500)
+• Claude plan: $20/month
+• Play Store pe daalna hai: $25, sirf ek baar
+
+⚠️ Wo 1 galti jo bill lakhon ka bana deti hai: API key kabhi app ke public code mein mat daalo.
+
+👉 Jis dost ko apna app banana hai, use bhejo.
+
+📩 Comment "APP" → 6 tools ki list + free limits + PRD prompt DM mein.
+
+App kaise banaye AI se | apna business app kaise banaye | mobile app banane ka kharcha | app launch cost India | vibe coding
+
+Hook idea: @turbantechguy
+
+#appdevelopment #apnaapp #smallbusinessindia #vibecoding #computerhub
+
+----- ALT TEXT (paste in Advanced settings) -----
+App banane me kitna kharcha aata hai: chalkboard bill showing the cost to launch an app in India in 2026 with Claude, Claude Code, Supabase, Resend, Cloudflare Pages and Razorpay, plus domain, Claude plan and Play Store fees.
+
+----- PINNED COMMENT -----
+Aapka app kis kaam ke liye hai: dukaan, coaching, ya apna SaaS? 1 line mein likho 👇 Full list + PRD prompt ke liye "APP" comment karo 📩
+
+----- POSTING TIPS (for reach) -----
+- Add a location (your city) and the topic tag if Instagram suggests "Technology".
+- Cover text: "App ka kharcha?" (short, keyword).
+- Don't edit the caption in the first hour after posting.

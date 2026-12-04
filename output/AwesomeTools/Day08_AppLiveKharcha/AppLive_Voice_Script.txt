@@ -1,0 +1,16 @@
+Awesome Tools · Day 8 — App live karne ka poora kharcha — Voice script (plain Hinglish, DRAFT for approval)
+About 60 seconds. ONE CTA: comment "APP".
+
+Doston, app ka idea mil gaya? Ab live karne ka poora kharcha sun lo… ek pizza se thoda zyada.
+Aur end mein wo ek galti bataunga, jo ye bill lakhon ka bana deti hai.
+Log sochte hain: server, developer, lakhon ka kharcha. Bilkul nahi.
+Pehla: Claude se PRD likhwao. Features, user flow, payment.
+Doosra: wahi PRD Claude Code mein daalo, app ban jayega.
+Teesra: database aur login ke liye Supabase. Free plan, 50,000 users tak.
+Chautha: emails ke liye Resend. Mahine ki 3,000 free.
+Paanchva: hosting Cloudflare Pages pe. Free.
+Chhatha: payments Razorpay se. Koi setup fee nahi, bas har sale pe 2%.
+Kharcha? Domain pehle saal ₹1,000 ke andar, aur Claude ka plan, $20 mahina. Play Store pe daalna hai to $25, sirf ek baar.
+Ab wo galti: apni API key kabhi app ke code mein mat daalo. Leak hui, to ek raat mein bill lakhon ka.
+App banane wale dost ko ye reel bhejo.
+Poori list, free limits aur PRD prompt chahiye? Comment karo "APP". Link DM mein aa jayega.
