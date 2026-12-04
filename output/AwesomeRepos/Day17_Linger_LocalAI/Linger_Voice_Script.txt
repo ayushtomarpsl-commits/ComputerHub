@@ -1,0 +1,14 @@
+Awesome Repos · Day 17 — Linger (free AI agent on your own laptop) — Voice script (Hook A, plain Hinglish)
+About 45–50 seconds. ONE CTA: comment "LOCAL".
+
+ChatGPT ko har mahine ₹1,999 de rahe ho? Aapka laptop ye kaam free mein kar sakta hai… agar end wala ek check pass kare.
+Aur ChatGPT sirf jawab deta hai. Kaam to phir bhi aap hi karte ho.
+Ab ek naya open-source AI agent aaya hai. GitHub pe sirf teen hafte mein 6,000 stars. Naam hai Linger.
+Ye poora aapke laptop pe chalta hai. Na token ka bill, na subscription, aur aapka data aapke laptop pe hi rehta hai.
+Aur ye sirf chat nahi karta. Aapke apps aur Chrome khud kholta hai, click karta hai, type karta hai.
+Inbox aur calendar dekh ke khud follow-up yaad dilata hai, aur jo aap batate ho, wo yaad rakhta hai.
+Setup bhi simple: ye khud aapka laptop check karke best AI model install kar deta hai.
+Ab wo ek check. Laptop mein NVIDIA graphics card chahiye, kam se kam 8 GB, saath mein 32 GB RAM. Ya phir Mac, 16 GB ya usse zyada.
+Maine apna laptop check kiya… Intel graphics. Fail. Normal laptop pe ye local nahi chalega.
+Laptop lene wale dost ko ye reel bhejo.
+Setup guide aur "kaunsa laptop, kaunsa model" table chahiye? Comment karo "LOCAL". Link DM mein aa jayega.

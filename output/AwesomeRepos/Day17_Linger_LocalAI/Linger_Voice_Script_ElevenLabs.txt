@@ -1,0 +1,11 @@
+[curious, slightly shocked] ChatGPT को हर महीने ₹1,999 दे रहे हो? [short pause] आपका laptop ये काम free में कर सकता है… [suspenseful] अगर end वाला एक check pass करे।
+[relatable] और ChatGPT सिर्फ जवाब देता है। काम तो फिर भी आप ही करते हो।
+[excited] अब एक नया open-source AI agent आया है। GitHub पे सिर्फ तीन हफ्ते में छह हज़ार stars। नाम है Linger।
+[confident] ये पूरा आपके laptop पे चलता है। ना token का bill, ना subscription, और आपका data आपके laptop पे ही रहता है।
+[fast-paced, impressed] और ये सिर्फ chat नहीं करता। आपके apps और Chrome खुद खोलता है, click करता है, type करता है।
+[fast-paced] Inbox और calendar देख के खुद follow-up याद दिलाता है, और जो आप बताते हो, वो याद रखता है।
+[confident] Setup भी simple: ये खुद आपका laptop check करके best AI model install कर देता है।
+[serious, building up] अब वो एक check। Laptop में NVIDIA graphics card चाहिए, कम से कम 8 GB, साथ में 32 GB RAM। या फिर Mac, 16 GB या उससे ज़्यादा।
+[honest, slightly disappointed] मैंने अपना laptop check किया… Intel graphics। Fail। Normal laptop पे ये local नहीं चलेगा।
+[friendly] Laptop लेने वाले दोस्त को ये reel भेजो।
+[excited, direct] Setup guide और "कौनसा laptop, कौनसा model" table चाहिए? Comment करो "LOCAL"! link DM mai aa jye ga

@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:00,820
+ChatGPT
+
+2
+00:00:00,840 --> 00:00:03,030
+ko har mahine ₹1,999
+
+3
+00:00:03,520 --> 00:00:04,720
+de rahe ho.
+
+4
+00:00:04,740 --> 00:00:05,740
+Aapka laptop ye kaam
+
+5
+00:00:05,760 --> 00:00:07,300
+free mein kar sakta hai,
+
+6
+00:00:07,320 --> 00:00:08,740
+agar end wala ek
+
+7
+00:00:08,760 --> 00:00:09,960
+check pass kare.
+
+8
+00:00:09,980 --> 00:00:10,920
+aur ChatGPT
+
+9
+00:00:10,940 --> 00:00:12,320
+sirf jawaab deta hai,
+
+10
+00:00:12,340 --> 00:00:13,000
+kaam to phir bhi
+
+11
+00:00:13,020 --> 00:00:14,200
+aap hi karte ho.
+
+12
+00:00:14,220 --> 00:00:15,220
+Ab ek naya open
+
+13
+00:00:15,240 --> 00:00:16,860
+source AI agent aaya hai.
+
+14
+00:00:16,880 --> 00:00:18,160
+GitHub pe sirf teen
+
+15
+00:00:18,180 --> 00:00:20,300
+hafte mein 6,000 stars.
+
+16
+00:00:20,320 --> 00:00:21,680
+Naam hai Linger.
+
+17
+00:00:21,700 --> 00:00:22,940
+Ye poora aapke laptop
+
+18
+00:00:22,960 --> 00:00:23,620
+pe chalta hai.
+
+19
+00:00:23,640 --> 00:00:24,700
+Na token ka bill,
+
+20
+00:00:24,720 --> 00:00:26,240
+na subscription aur aapka
+
+21
+00:00:26,260 --> 00:00:27,460
+data aapke laptop pe
+
+22
+00:00:27,480 --> 00:00:28,280
+hi rahta hai.
+
+23
+00:00:28,300 --> 00:00:29,020
+aur ye sirf chat
+
+24
+00:00:29,040 --> 00:00:29,980
+nahi karta.
+
+25
+00:00:30,000 --> 00:00:30,960
+Aapke apps aur Chrome
+
+26
+00:00:30,980 --> 00:00:31,920
+khud kholta hai,
+
+27
+00:00:31,940 --> 00:00:32,800
+click karta hai,
+
+28
+00:00:32,820 --> 00:00:33,740
+type karta hai.
+
+29
+00:00:33,760 --> 00:00:34,840
+Inbox aur calendar dekh
+
+30
+00:00:34,860 --> 00:00:35,860
+ke khud follow-up yaad
+
+31
+00:00:35,880 --> 00:00:36,780
+dilata hai aur jo
+
+32
+00:00:36,800 --> 00:00:37,880
+aap batate ho wo
+
+33
+00:00:37,900 --> 00:00:38,820
+yaad rakhta hai.
+
+34
+00:00:38,840 --> 00:00:39,960
+Setup bhi simple.
+
+35
+00:00:39,980 --> 00:00:40,940
+Ye khud aapka laptop
+
+36
+00:00:40,960 --> 00:00:42,240
+check karke best AI
+
+37
+00:00:42,260 --> 00:00:43,820
+model install kar deta hai.
+
+38
+00:00:43,840 --> 00:00:45,220
+Ab wo ek check.
+
+39
+00:00:45,240 --> 00:00:46,520
+Laptop mein NVIDIA graphics
+
+40
+00:00:46,540 --> 00:00:47,420
+card chahiye.
+
+41
+00:00:47,440 --> 00:00:48,880
+Kam se kam 8 GB.
+
+42
+00:00:48,900 --> 00:00:50,000
+saath mein 32 GB
+
+43
+00:00:50,020 --> 00:00:51,320
+RAM ya phir Mac
+
+44
+00:00:51,340 --> 00:00:53,340
+16 GB ya usse zyada.
+
+45
+00:00:53,360 --> 00:00:54,460
+Maine apna laptop check
+
+46
+00:00:54,480 --> 00:00:57,260
+kiya Intel graphics. Fail.
+
+47
+00:00:57,280 --> 00:00:58,460
+Normal laptop pe ye local
+
+48
+00:00:58,480 --> 00:00:58,960
+nahi chalega.
+
+49
+00:00:58,980 --> 00:01:00,380
+Laptop lene wale dost
+
+50
+00:01:00,400 --> 00:01:01,520
+ko ye reel bhejo.
+
+51
+00:01:01,540 --> 00:01:02,800
+Setup guide aur kaunsa
+
+52
+00:01:02,820 --> 00:01:04,200
+laptop kaunsa model table
+
+53
+00:01:04,220 --> 00:01:04,620
+chahiye?
+
+54
+00:01:04,640 --> 00:01:05,880
+Comment karo “LOCAL”
+
+55
+00:01:05,900 --> 00:01:07,650
+Link DM mein aa jayega.

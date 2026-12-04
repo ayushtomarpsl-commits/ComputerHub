@@ -1,0 +1,32 @@
+Awesome Repos · Day 17 (Linger — free AI agent on your own laptop) — Instagram caption
+
+Facts checked 3 Dec 2026: chatgpt.com/pricing (Plus ₹1,999/month, Go ₹399); github.com/simplexai-labs/linger (~6K stars,
+created 10 Nov 2026, custom "Linger Open Source License"); heylinger.com docs (local model needs an NVIDIA GPU with 8 GB+
+VRAM — 32 GB RAM reference — or an Apple-silicon Mac with 16 GB+; Windows app needs Windows 11 x64, Beta, unsigned).
+
+----- CAPTION (copy from the next line) -----
+ChatGPT ka ₹1,999/month bill… ya apne laptop pe FREE AI agent? Pehle ye 1 check karo 👇 SAVE karo 📌
+
+🤖 Linger (open-source, GitHub pe 3 hafte mein 6,000+ stars)
+• Poora aapke laptop pe chalta hai: na token bill, na subscription
+• Aapke apps aur Chrome khud kholta hai, click karta hai, type karta hai
+• Inbox + calendar dekh ke follow-up yaad dilata hai, aur jo batao wo yaad rakhta hai
+• Setup khud check karta hai kaunsa AI model aapke laptop pe chalega
+
+✅ THE 1 CHECK (Ctrl + Shift + Esc → Performance → GPU)
+• NVIDIA graphics card, 8 GB+ + 32 GB RAM → chalega
+• Ya Mac (Apple chip), 16 GB+ → chalega
+• Sirf Intel / AMD integrated graphics → local nahi chalega (mera laptop: Intel Iris Xe = FAIL 😅)
+
+👉 Laptop lene wale dost ko ye reel bhejo.
+
+📩 Comment "LOCAL" → setup guide + "kaunsa laptop, kaunsa model" table DM mein.
+
+Credit: Linger by SimplexAI Labs (github.com/simplexai-labs/linger). Price: chatgpt.com/pricing, 3 Dec 2026.
+
+free AI agent | local AI laptop | ChatGPT alternative free | run AI on laptop | AI laptop kaunsa le | open source AI agent | NVIDIA laptop AI
+
+#aiagent #localai #opensource #chatgpt #computerhub
+
+----- PINNED COMMENT -----
+Aapke laptop mein kaunsa GPU hai? Neeche likho, main bataunga Linger chalega ya nahi 👇 Guide ke liye "LOCAL" comment karo 📩
