@@ -1,0 +1,57 @@
+Vyora (SaaSance) promo — Instagram caption. Turn ON "Paid partnership" (tag the brand's account).
+Facts from the repo code + saasance.com/vyora (5 Dec 2026). Razorpay's own fee still applies; hosting + domain are yours.
+
+----- SHORT HUMAN CAPTION v2 (use this one) -----
+Style learned from real creator captions we read this week (@turbantechguy, @princegupta.ai): 1 hook line, 2–4 short
+lines, talk like a friend, one CTA, few emojis, no long bullet list. Our own words, nothing copied.
+
+Option A (recommended) — ✅ PICKED BY AYUSH (5 Dec)
+Ye store maine khud banaya hai, aur software pe ek rupaya nahi lagaya 😅
+Vyora open-source hai: products, orders, Razorpay, WhatsApp updates… sab ek jagah.
+Na monthly fees, na har sale pe commission (bas Razorpay ki normal fee).
+Comment karo "STORE", repo DM kar deta hoon 📩
+
+#ecommerce #onlinestore #opensource #smallbusinessindia #computerhub
+
+Option B (shorter)
+Online dukaan kholni hai par monthly fees se darr lagta hai? Ye dekho 👆
+Free, open-source, aur poora control aapka.
+"STORE" comment karo, link bhejta hoon.
+
+#ecommerce #opensource #onlinestore #computerhub
+
+Option C (for developers)
+Client ke liye e-commerce site chahiye thi, maine ye open-source repo try kiya.
+Laravel + React, admin panel, Razorpay, WhatsApp, sab ready. Bas apna design daalo.
+"STORE" likho, GitHub link DM mein.
+
+#webdeveloper #opensource #ecommerce #computerhub
+
+----- OLD LONG CAPTION v1 (kept for reference) -----
+E-commerce website kaise banaye bina monthly fees ke? Ye poora online store maine open-source software se banaya 🛒 SAVE karo 📌
+
+✅ Vyora — free, open-source (MIT) e-commerce suite
+• Products, inventory, orders: sab ek admin panel se
+• Website customize: sections, colors, fonts
+• Razorpay payment gateway (UPI, cards, netbanking)
+• WhatsApp pe login OTP + order updates + abandoned cart reminders
+• Meta Conversion API, Google Analytics, Zoho Books, Shiprocket built-in
+• Na monthly subscription, na Vyora ka har sale pe commission (Razorpay ki apni fee lagti hai)
+• Updates free, admin panel se
+
+👨‍💻 Developer ho? Apne server pe host karo, poora code customize karo.
+🏪 Developer nahi hai? Vyora ki team se apne business ke liye setup karwao.
+
+👉 Jis dost ko apni online dukaan / brand store chahiye, use bhejo.
+
+📩 Comment "STORE" → Vyora GitHub repo link DM mein.
+
+Online store kaise banaye | e-commerce website free | Shopify alternative India | open source e-commerce | WhatsApp order updates
+
+#ecommerce #onlinestore #opensource #smallbusinessindia #computerhub
+
+----- ALT TEXT -----
+An online clothing store built with Vyora, a free open-source e-commerce suite, with admin panel, Razorpay payments, WhatsApp order updates and built-in integrations like Meta Conversion API, Google Analytics, Zoho Books and Shiprocket.
+
+----- PINNED COMMENT -----
+Aap kya bechna chahte ho online? 👇 GitHub repo ke liye "STORE" comment karo 📩

@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:01,140
+Ye website dekh rahe
+
+2
+00:00:01,160 --> 00:00:03,060
+ho Products, cart,
+
+3
+00:00:03,080 --> 00:00:05,240
+checkout sab kuch ye
+
+4
+00:00:05,260 --> 00:00:06,360
+maine banayi hai aur
+
+5
+00:00:06,380 --> 00:00:07,580
+software ka ek bhi
+
+6
+00:00:07,600 --> 00:00:08,520
+rupaya nahi diya.
+
+7
+00:00:08,540 --> 00:00:09,880
+Na koi monthly bill,
+
+8
+00:00:09,900 --> 00:00:10,680
+na har sale pe
+
+9
+00:00:10,700 --> 00:00:12,560
+commission. Kaise?
+
+10
+00:00:12,580 --> 00:00:14,440
+Ek open source repository se.
+
+11
+00:00:14,460 --> 00:00:16,020
+Naam end mein bataata hoon.
+
+12
+00:00:16,040 --> 00:00:17,140
+Isme milta hai poora
+
+13
+00:00:17,160 --> 00:00:19,080
+e-commerce core. Products,
+
+14
+00:00:19,100 --> 00:00:20,540
+inventory aur orders
+
+15
+00:00:20,560 --> 00:00:22,220
+sab ek admin panel se.
+
+16
+00:00:22,240 --> 00:00:23,860
+Aur poori website apne
+
+17
+00:00:23,880 --> 00:00:25,380
+hisaab se customize karo.
+
+18
+00:00:25,400 --> 00:00:26,720
+Sections, colors,
+
+19
+00:00:26,740 --> 00:00:28,420
+fonts sab kuch.
+
+20
+00:00:28,440 --> 00:00:29,440
+Lekin ye sirf website
+
+21
+00:00:29,460 --> 00:00:29,960
+builder nahi hai.
+
+22
+00:00:29,980 --> 00:00:32,300
+Indian payment gateway Razorpay,
+
+23
+00:00:32,320 --> 00:00:33,740
+WhatsApp pe login OTP
+
+24
+00:00:33,760 --> 00:00:35,060
+aur order updates aur
+
+25
+00:00:35,080 --> 00:00:36,480
+abandoned cart reminders
+
+26
+00:00:36,500 --> 00:00:37,920
+sab automatic.
+
+27
+00:00:37,940 --> 00:00:39,700
+Saath mein Meta conversion API,
+
+28
+00:00:39,720 --> 00:00:40,920
+Google analytics,
+
+29
+00:00:40,940 --> 00:00:42,280
+Zoho Books aur Shiprocket
+
+30
+00:00:42,300 --> 00:00:43,320
+jaise integrations bhi
+
+31
+00:00:43,340 --> 00:00:44,760
+built-in aur updates
+
+32
+00:00:44,780 --> 00:00:46,220
+bhi free seedha admin
+
+33
+00:00:46,240 --> 00:00:47,080
+panel se.
+
+34
+00:00:47,100 --> 00:00:48,040
+Developer ho,
+
+35
+00:00:48,060 --> 00:00:49,020
+apne server pe host
+
+36
+00:00:49,040 --> 00:00:50,280
+karo aur jaisa chaho
+
+37
+00:00:50,300 --> 00:00:51,240
+customize karo.
+
+38
+00:00:51,260 --> 00:00:52,460
+Developer nahi hai,
+
+39
+00:00:52,480 --> 00:00:53,560
+inki team se contact
+
+40
+00:00:53,580 --> 00:00:54,900
+karo wo aapke business
+
+41
+00:00:54,920 --> 00:00:56,260
+ke liye setup kar denge.
+
+42
+00:00:56,280 --> 00:00:57,140
+To naam yaad kar
+
+43
+00:00:57,160 --> 00:00:58,700
+lo Vyora.
+
+44
+00:00:58,720 --> 00:01:00,360
+Ek platform saare features
+
+45
+00:01:00,380 --> 00:01:02,420
+aur poora control aapka.
+
+46
+00:01:02,440 --> 00:01:03,600
+Repo ka link chahiye?
+
+47
+00:01:03,620 --> 00:01:04,960
+Comment karo “STORE”.
+
+48
+00:01:04,980 --> 00:01:06,350
+Link DM mein aa jayega.

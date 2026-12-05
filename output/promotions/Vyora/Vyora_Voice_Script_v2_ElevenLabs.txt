@@ -1,0 +1,12 @@
+[curious, proud] ये website देख रहे हो? Products, cart, checkout, सब कुछ… [short pause] ये मैंने बनाई है, और software का एक भी रुपया नहीं दिया। ना कोई monthly bill, ना हर sale पे commission।
+[curious] कैसे? एक open-source repository से… नाम end में बताता हूँ।
+[confident] इसमें मिलता है पूरा e-commerce core: products, inventory और orders, सब एक admin panel से।
+[excited] और पूरी website अपने हिसाब से customize करो: sections, colors, fonts, सब कुछ।
+[building up] लेकिन ये सिर्फ website builder नहीं है।
+[fast-paced] Indian payment gateway Razorpay, WhatsApp पे login OTP और order updates, और abandoned cart reminders, सब automatic।
+[fast-paced, impressed] साथ में Meta Conversion API, Google Analytics, Zoho Books और Shiprocket जैसे integrations भी built-in।
+[confident] और updates भी free, सीधा admin panel से।
+[friendly] Developer हो? अपने server पे host करो और जैसा चाहो customize करो।
+[warm] Developer नहीं है? इनकी team से contact करो, वो आपके business के लिए setup कर देंगे।
+[building up, proud] तो नाम याद कर लो… [short pause] Vyora। एक platform, सारे features, और पूरा control आपका।
+[excited, direct] Repo का link चाहिए? Comment करो "STORE"। Link DM में आ जाएगा!

@@ -1,0 +1,27 @@
+Vyora (SaaSance) — promo voice script v1 (DRAFT for Ayush to modify). Plain Hinglish, about 50 s.
+Hook = Ayush's own: showing his screen recording of the store built with Vyora. ONE CTA: comment "STORE".
+Paid partnership label ON when posting.
+
+Ye website dekh rahe ho? Products, cart, checkout, sab kuch… ye maine banayi hai, aur software ka ek bhi rupaya nahi diya.
+Kaise? Ek open-source repository se. Naam hai Vyora.
+Isme milta hai poora e-commerce core: products, inventory aur orders, sab ek admin panel se.
+Aur poori website apne hisaab se customize karo: sections, colors, fonts, sab kuch.
+Lekin ye sirf website builder nahi hai.
+Indian payment gateway Razorpay, WhatsApp pe login OTP aur order updates, aur abandoned cart reminders, sab automatic.
+Saath mein Meta Conversion API, Google Analytics, Zoho Books aur Shiprocket jaise integrations bhi built-in.
+Na koi monthly subscription, na har sale pe platform ka commission. Aur updates bhi free, seedha admin panel se.
+Developer ho? Apne server pe host karo aur jaisa chaho customize karo.
+Developer nahi hai? Vyora ki team se contact karo, wo aapke business ke liye setup kar denge.
+Ek platform, saare features, aur poora control aapka.
+Repo ka link chahiye? Comment karo "STORE". Link DM mein aa jayega.
+
+---
+What changed from the two references (and why):
+- "Zoho SalesIQ" removed: not in the repo (searched the code, 4 Dec). Added Shiprocket (it is in the code).
+- "Velora" / "FreeCodeCamp" → Vyora (speech-to-text slips).
+- "Bilkul free mein banayi" → "software ka ek bhi rupaya nahi diya": hosting + domain still cost money.
+- "Bina platform fees" kept as "na har sale pe platform ka commission": Razorpay's own 2% + GST still applies (say it
+  in the caption).
+- "Lifetime free updates" → "updates bhi free, admin panel se": the code has an updater that pulls free GitHub releases.
+  "Lifetime" is a promise only the client can make — ask them before saying it.
+- "Team se contact karo" kept: please confirm with the client that this service exists, and get the contact link.
