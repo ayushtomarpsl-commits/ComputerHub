@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:01,480
+Dekho main kuch nahi
+
+2
+00:00:01,500 --> 00:00:02,880
+kar raha aur mera
+
+3
+00:00:02,900 --> 00:00:04,080
+WhatsApp khud clients
+
+4
+00:00:04,100 --> 00:00:05,660
+ko message bhej raha hai.
+
+5
+00:00:05,680 --> 00:00:07,160
+Har message mein unka naam,
+
+6
+00:00:07,180 --> 00:00:08,660
+unke Google reviews aur
+
+7
+00:00:08,680 --> 00:00:10,460
+meri website ka demo.
+
+8
+00:00:10,480 --> 00:00:12,060
+Ye free mein kaise milega?
+
+9
+00:00:12,080 --> 00:00:13,460
+End mein bataata hoon.
+
+10
+00:00:13,480 --> 00:00:14,660
+Ye extension maine khud
+
+11
+00:00:14,680 --> 00:00:16,700
+banaya hai. SendPilot.
+
+12
+00:00:16,720 --> 00:00:17,620
+Pehle ek Google Maps
+
+13
+00:00:17,640 --> 00:00:18,800
+scraper tool se business
+
+14
+00:00:18,820 --> 00:00:19,840
+leads nikaali.
+
+15
+00:00:19,860 --> 00:00:21,080
+Phir CSV file upload
+
+16
+00:00:21,100 --> 00:00:22,900
+ki aur send par click.
+
+17
+00:00:22,920 --> 00:00:24,140
+Bas ek ek karke
+
+18
+00:00:24,160 --> 00:00:25,200
+chat khulti hai,
+
+19
+00:00:25,220 --> 00:00:26,260
+message jaata hai.
+
+20
+00:00:26,280 --> 00:00:28,000
+Ye mera live test hai.
+
+21
+00:00:28,020 --> 00:00:28,820
+Solah numbers,
+
+22
+00:00:28,840 --> 00:00:29,980
+chaudah messages,
+
+23
+00:00:30,000 --> 00:00:31,520
+do fail aur fail
+
+24
+00:00:31,540 --> 00:00:32,340
+kyun hue wo bhi
+
+25
+00:00:32,360 --> 00:00:33,280
+likha aata hai.
+
+26
+00:00:33,300 --> 00:00:34,420
+Number WhatsApp par tha
+
+27
+00:00:34,440 --> 00:00:35,140
+hi nahi.
+
+28
+00:00:35,160 --> 00:00:36,460
+Isme attachment bhejo,
+
+29
+00:00:36,480 --> 00:00:37,860
+poora campaign chalao,
+
+30
+00:00:37,880 --> 00:00:38,780
+har customer ke liye
+
+31
+00:00:38,800 --> 00:00:39,920
+alag message banao.
+
+32
+00:00:39,940 --> 00:00:40,960
+Messages ke beech mein
+
+33
+00:00:40,980 --> 00:00:42,240
+delay aur daily limit
+
+34
+00:00:42,260 --> 00:00:42,940
+bhi hai.
+
+35
+00:00:42,960 --> 00:00:44,380
+Par ek baat saaf.
+
+36
+00:00:44,400 --> 00:00:45,400
+Delay se ban ka
+
+37
+00:00:45,420 --> 00:00:46,720
+risk kam hota hai,
+
+38
+00:00:46,740 --> 00:00:47,480
+khatm nahi.
+
+39
+00:00:47,500 --> 00:00:48,660
+Anjaan logon ko spam
+
+40
+00:00:48,680 --> 00:00:49,880
+kiya to number block
+
+41
+00:00:49,900 --> 00:00:50,720
+ho sakta hai.
+
+42
+00:00:50,740 --> 00:00:51,900
+WhatsApp ki official
+
+43
+00:00:51,920 --> 00:00:53,480
+API har marketing message
+
+44
+00:00:53,500 --> 00:00:54,620
+ka lagabhag ek rupaya
+
+45
+00:00:54,640 --> 00:00:55,500
+leti hai.
+
+46
+00:00:55,520 --> 00:00:57,640
+Isme per message charge ZERO.
+
+47
+00:00:57,660 --> 00:00:58,760
+aur agle kuch din
+
+48
+00:00:58,780 --> 00:00:59,580
+ye main free de
+
+49
+00:00:59,600 --> 00:00:59,960
+raha hoon.
+
+50
+00:00:59,980 --> 00:01:01,460
+Mujhe follow karo aur
+
+51
+00:01:01,480 --> 00:01:02,880
+comment karo SEND.
+
+52
+00:01:02,900 --> 00:01:03,960
+Code aur setup guide
+
+53
+00:01:03,980 --> 00:01:05,650
+main DM mein bhejoonga.

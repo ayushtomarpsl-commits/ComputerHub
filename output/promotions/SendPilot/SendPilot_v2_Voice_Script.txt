@@ -1,0 +1,28 @@
+SendPilot v2 (live test reel) — voice script, 5 Dec 2026. Hook picked by Ayush ("देखो, मैं कुछ नहीं कर रहा…").
+ElevenLabs paste version: SendPilot_v2_Voice_Script_ElevenLabs.txt. Do NOT generate voice before Ayush says yes.
+
+----- PLAIN -----
+देखो, मैं कुछ नहीं कर रहा… और मेरा WhatsApp खुद clients को message भेज रहा है।
+हर message में उनका नाम, उनके Google reviews, और मेरे website का demo। ये free में कैसे मिलेगा, end में बताता हूँ।
+ये extension मैंने खुद बनाया है: SendPilot।
+पहले एक Google Maps scraper tool से business leads निकालीं। फिर CSV file upload की, और Send पर click। बस।
+एक-एक करके chat खुलती है, message जाता है।
+ये मेरा live test है: सोलह numbers, चौदह message पहुँचे, दो fail। और fail क्यों हुए, वो भी लिखा आता है: number WhatsApp पर था ही नहीं।
+इसमें attachment भेजो, पूरा campaign चलाओ, हर customer के लिए अलग message बनाओ।
+Messages के बीच में delay और daily limit भी है।
+पर एक बात साफ़: delay से ban का risk कम होता है, खत्म नहीं। अनजान लोगों को spam किया तो number block हो सकता है।
+WhatsApp की official API हर marketing message का लगभग एक रुपया लेती है। इसमें per message charge zero।
+और अगले कुछ दिन ये मैं free दे रहा हूँ।
+मुझे follow करो और comment करो "SEND"। Code और setup guide मैं DM में भेजूँगा।
+
+----- OTHER HOOKS (swap line 1) -----
+B: Client ढूँढने में पूरा दिन जाता है? मेरा ये काम तीन मिनट में हुआ।
+C: WhatsApp पर customers को एक-एक करके message करना बंद करो।
+
+----- NOTES -----
+- Facts from the recording: 16 rows, 14 sent, 2 failed (invalid / not on WhatsApp), about 3 minutes, gap 3-6 s,
+  daily limit 200. "sent" = sent by the tool; delivery ticks are per chat.
+- API price: about Rs 0.86-1.09 per marketing message in India + GST (checked 27 Nov 2026, SendPilot_Script_Kit.md).
+- B hook "teen minute" = sending time only, not lead finding.
+- Name the Google Maps scraper tool and its developer in the caption (Ayush to confirm which repo).
+- Clips: work/sp2/clips/ (client data hidden, no audio).

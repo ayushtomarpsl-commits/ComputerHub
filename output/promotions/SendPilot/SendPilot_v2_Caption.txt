@@ -1,0 +1,51 @@
+SendPilot v2 (live test reel) — Instagram caption, 5 Dec 2026. Own product, so no "Paid partnership".
+Before posting: put the Google Maps scraper repo + its developer in the credit line (Ayush to send the name).
+
+----- SEO CAPTION v2 (use this one, 5 Dec) -----
+WhatsApp pe bulk message kaise bheje, bina API ke? 📲 Maine khud ek free WhatsApp automation extension banaya: SendPilot.
+
+CSV / Excel se contacts daalo, har customer ko uske naam ke saath personalised message, aur Send dabao. Baaki kaam extension karta hai:
+✅ Ek-ek karke automatic WhatsApp message
+✅ Photo / PDF attachment
+✅ Poora campaign + follow-up
+✅ Messages ke beech delay + daily limit
+✅ Failed number ka reason (number WhatsApp pe hai ya nahi)
+
+Live test: 16 numbers, 14 sent, 2 fail.
+WhatsApp Business API har marketing message ka ~₹1 + GST leti hai. Isme per message charge ₹0.
+
+⚠️ Sirf unko bhejo jo aapko jaante hain. Spam kiya to number block ho sakta hai.
+
+Follow karo aur comment karo "SEND", code + setup guide DM mein bhejta hoon 📩
+Jis dost ka business WhatsApp pe chalta hai, use bhejo.
+
+Leads: [scraper repo] by @[developer] 🙌
+
+WhatsApp bulk message | WhatsApp marketing tool free | WhatsApp automation | bulk WhatsApp sender | Chrome extension for WhatsApp | small business marketing India | lead generation
+
+#whatsappmarketing #whatsappautomation #bulkwhatsapp #smallbusinessindia #computerhub
+
+----- CAPTION v1 (short, kept) -----
+Main kuch nahi kar raha tha, aur WhatsApp khud 16 logon ko message bhej raha tha 😅
+Ye extension maine khud banaya: SendPilot. CSV daalo, Send dabao, baaki ye karta hai.
+Live test: 14 sent, 2 fail (wo number WhatsApp pe the hi nahi).
+Sirf unko bhejo jo aapko jaante hain. Spam kiya to number block ho sakta hai 🙏
+
+Follow karo aur comment karo "SEND", code + setup guide DM mein bhejta hoon 📩
+
+Leads: [scraper repo] by @[developer] 🙌
+
+#whatsappmarketing #smallbusinessindia #chromeextension #automation #computerhub
+
+----- SHORTER OPTION -----
+WhatsApp ne khud 14 clients ko message bheja. Maine bas Send dabaya 😅
+Extension maine banaya hai, kuch din FREE.
+"SEND" comment karo (follow zaroori), DM mein bhejta hoon 📩
+
+#whatsappmarketing #smallbusinessindia #computerhub
+
+----- PINNED COMMENT -----
+Aap kisko message bhejte ho: customers, clients ya leads? 👇 Code ke liye "SEND" likho 📩
+
+----- ALT TEXT -----
+Screen recording of a Chrome extension called SendPilot sending personalised WhatsApp messages one by one from a CSV file. A live test shows 16 numbers, 14 sent and 2 failed because those numbers were not on WhatsApp. Client details are hidden.
