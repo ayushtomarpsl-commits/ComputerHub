@@ -1,0 +1,49 @@
+GST Helper — free month reel (Hook A, 100 sellers) — VOICE SCRIPT v2 (plain Hinglish, ~60 s)
+v2 (8 Dec 2026): added the open-source line + "follow first" note (Ayush), trimmed the problem part, more facts
+(B2C / HSN / document tables, portal rule check). Ayush will try a NEW ElevenLabs voice for this one.
+
+Frame-0 text (on screen, 0-3 s):  GST filing pe ₹24,000/saal?
+
+[0-5 s · HOOK, ₹ loss]
+Amazon, Flipkart ya Meesho pe bechte ho? To sirf GST return banwane ke… har mahine ₹1,000 se ₹2,000 ja rahe hain… saal ke ₹24,000 tak!
+
+[5-8 s · OPEN LOOP, paid at the end]
+END mein bataunga ye kaam FREE kaise hoga… par sirf pehle 100 sellers ke liye.
+
+[8-16 s · PROBLEM]
+Problem GST nahi, reports hain. Amazon ki CSV, Flipkart ki Excel, Meesho ki zip… aur GST portal inme se ek bhi seedha nahi leta.
+
+[16-33 s · SOLUTION, 3 steps (save-worthy)]
+Isliye maine ek tool banaya. Sirf 3 steps.
+Ek: teeno marketplace ki tax report download karo.
+Do: poora folder drop karo. Tool khud pehchaanta hai kaunsi file kya hai… aur galat mahine ki file hata deta hai.
+Teen: ek click! GSTR-1 aur 3B ki portal-ready JSON… B2C, HSN, document tables sab taiyaar… aur check karne ke liye Excel.
+
+[33-42 s · TRUST (re-hook)]
+Upload se pehle ye portal ke rules bhi check karta hai… galat state code, galat rate, pehle hi pakad leta hai.
+Aur aapki report kahin upload nahi hoti… sab aapke browser ke andar.
+
+[42-46 s · PAYOFF]
+Naam hai GST Helper… pehle 100 sellers ko poora 1 mahina FREE!
+
+[46-50 s · DEVELOPERS]
+Aur developers ke liye… iska poora code maine GitHub pe OPEN SOURCE kar diya hai.
+
+[50-53 s · SHARE LINE]
+Jo dost Meesho ya Amazon pe bechta hai, use ye reel bhejo.
+
+[53-60 s · ONE CTA]
+Comment karo "GST"… free code aur GitHub link, dono DM mein. Bas pehle follow kar lena… warna automation DM nahi bhej payega.
+
+On-screen small print (last 10 s): Tool return file nahi karta, portal-ready JSON banata hai. File karne se pehle numbers check karo. Not affiliated with GSTN.
+
+----- Review notes (v2) -----
+- Cut ~5 s: "Asli problem…", the "portal error de deta hai" line, and repeats; merged the two trust lines.
+- More informative: names the GSTR-1 parts the tool fills (B2C, HSN, documents) and the pre-upload rule check.
+- Still ONE CTA (comment "GST"); the GitHub link rides in the same DM, the follow note is part of it.
+- Every claim matches the live app (gst-helper.pages.dev, checked 8 Dec): folder drop, auto-detect, wrong-month
+  files removed, GSTR-1 + 3B JSON + B2CS CSV + Excel, portal rules check, files never leave the browser.
+- BEFORE POSTING (open-source line): GitHub (ayushtomarpsl-commits/GST-Filing-E-Com) is public but its last push is
+  10 Oct 2026 (old Flask version), the new browser app + access-code system are NOT pushed, and there is NO LICENSE
+  file. Without a license it is "public code", not legally open source. Push the new version + add a LICENSE (MIT)
+  before the reel goes out, or change the line to "code GitHub pe public hai".

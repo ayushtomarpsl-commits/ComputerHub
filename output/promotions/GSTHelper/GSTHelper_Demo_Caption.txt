@@ -1,0 +1,70 @@
+GST Helper — demo reel caption package (8 Dec 2026)
+Reel: ComputerHub_GSTHelper_Demo.mp4 · keyword: GST · offer: first 100 sellers, 1 month free (offer code via DM)
+
+=====================================================================
+A. CAPTION (paste this)
+=====================================================================
+Amazon, Flipkart, Meesho seller? GSTR-1 aur GSTR-3B ki JSON ab 3 steps mein, apne browser mein 🧾
+
+GST return ka asli jhanjhat GST nahi, reports hain. Amazon ki CSV, Flipkart ki Excel, Meesho ki ZIP… aur GST portal inme se ek bhi seedha nahi leta. Isliye maine GST Helper banaya 👇
+
+1️⃣ Download: Amazon se MTR B2C + GST Ready-to-File, Flipkart se GSTR return report + Sales Report, Meesho se GST Report zip, portal se GSTR-2B JSON
+2️⃣ Drop: poora folder ek saath. Tool khud pehchanta hai kaun si file kya hai, galat mahine ki file hata deta hai
+3️⃣ Click: GSTR-1 + 3B portal-ready JSON, B2CS, HSN, Table 13 documents, aur cross-check ke liye Excel
+✅ Upload se pehle portal rules check: galat state code, galat tax rate pehle hi pakad leta hai
+🔒 Aapki report kahin upload nahi hoti, sab aapke browser ke andar
+
+Honest note: ye filing tool hai, CA ki advice nahi. File karne se pehle numbers ek baar check zaroor karo. GSTN se affiliated nahi.
+
+🎁 Pehle 100 sellers ko poora 1 mahina FREE.
+💬 Comment "GST" → free access code + GitHub link DM mein (pehle follow karna, warna automation DM nahi bhej payega)
+🔖 Save karo, agle mahine filing ke time kaam aayega.
+
+Meesho seller GST filing, Amazon seller GSTR-1, Flipkart seller GST return, e-commerce GST JSON, GSTR-3B tool
+
+➡️ Follow @computer__hub
+
+#GSTFiling #MeeshoSeller #AmazonSeller #EcommerceIndia #ComputerHub
+
+=====================================================================
+B. 3 HOOK VARIANTS (line 1 A/B tests)
+=====================================================================
+1. Meesho / Amazon / Flipkart seller? GST return ki JSON 1 click mein, browser ke andar 🧾
+2. GST filing pe har mahine ₹1,000–2,000? E-commerce sellers ke liye 3-step GSTR-1 + 3B tool
+3. Amazon CSV + Flipkart Excel + Meesho ZIP → GST portal-ready JSON. Bina upload kiye 🔒
+
+=====================================================================
+C. COVER TEXT
+=====================================================================
+GST filing pe ₹24,000/saal?   (already on frame 0 / cover image)
+
+=====================================================================
+D. ALT TEXT
+=====================================================================
+Demo of GST Helper, a browser tool for Amazon, Flipkart and Meesho sellers that turns marketplace tax reports into GSTR-1 and GSTR-3B JSON files for the GST portal.
+
+=====================================================================
+E. PINNED COMMENT
+=====================================================================
+Comment "GST" → free access code + GitHub link DM mein 📩 (pehle follow kar lena 🙏)
+Aap kaun se marketplace pe bechte ho: Amazon, Flipkart ya Meesho?
+
+=====================================================================
+F. 3 REPLY TEMPLATES (first 30 minutes)
+=====================================================================
+1. DM check karo, code bhej diya 📩 Aap kis marketplace pe sabse zyada bechte ho?
+2. DM mein link aa gaya 🙌 Abhi GST filing khud karte ho ya CA se?
+3. Bhej diya! Pehli filing ke baad batana kaisa laga? Koi file miss ho to kaunsi?
+
+=====================================================================
+G. SEO KEYWORDS USED
+=====================================================================
+GST filing, GSTR-1, GSTR-3B, GST return, GST JSON, GST portal, Meesho seller, Amazon seller, Flipkart seller, e-commerce GST, MTR B2C, GST Ready-to-File, GSTR-2B, HSN, B2CS, Table 13
+
+=====================================================================
+NOTES (do not paste)
+=====================================================================
+- GitHub: code pushed 8 Dec 2026 with MIT license (commit eb134dd). Link for the DM:
+  https://github.com/ayushtomarpsl-commits/GST-Filing-E-Com
+- Do not show the offer code (GSTHUB) in the caption or comments; it goes only in the DM.
+- The ₹1,000–2,000/month figure is the typical online filing plan price checked on 8 Dec (₹998–1,299/month plans).

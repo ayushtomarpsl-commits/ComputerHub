@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:02,480
+Amazon Flipkart ya Meesho pe bechte ho,
+
+2
+00:00:02,480 --> 00:00:04,740
+to sirf GST return banwane ke har
+
+3
+00:00:04,740 --> 00:00:06,380
+mahine ek se do hazaar rupaye ja
+
+4
+00:00:06,380 --> 00:00:09,060
+rahe hain, saal ke chaubees hazaar tak.
+
+5
+00:00:09,060 --> 00:00:10,980
+END mein bataunga ye kaam FREE kaise
+
+6
+00:00:10,980 --> 00:00:11,520
+hoga?
+
+7
+00:00:11,520 --> 00:00:13,580
+Par sirf pehle sau sellers ke liye.
+
+8
+00:00:13,580 --> 00:00:15,220
+Problem GST nahi,
+
+9
+00:00:15,220 --> 00:00:16,140
+reports hain.
+
+10
+00:00:16,140 --> 00:00:17,500
+Amazon ki CSV,
+
+11
+00:00:17,500 --> 00:00:18,780
+Flipkart ki Excel,
+
+12
+00:00:18,780 --> 00:00:21,120
+Meesho ki ZIP aur GST portal inme
+
+13
+00:00:21,120 --> 00:00:23,180
+se ek bhi seedha nahi leta.
+
+14
+00:00:23,180 --> 00:00:24,980
+Isliye maine ek tool banaya,
+
+15
+00:00:24,980 --> 00:00:26,500
+sirf teen steps.
+
+16
+00:00:26,500 --> 00:00:27,080
+Ek:
+
+17
+00:00:27,080 --> 00:00:29,940
+teeno marketplace ki tax report download karo.
+
+18
+00:00:32,840 --> 00:00:33,920
+Do:
+
+19
+00:00:33,920 --> 00:00:35,540
+poora folder drop karo.
+
+20
+00:00:35,540 --> 00:00:37,480
+Tool khud pehchanta hai kaun si file
+
+21
+00:00:37,480 --> 00:00:39,440
+kya hai aur galat mahine ki file
+
+22
+00:00:39,440 --> 00:00:40,560
+hata deta hai.
+
+23
+00:00:40,560 --> 00:00:41,180
+Teen:
+
+24
+00:00:41,180 --> 00:00:44,100
+ek click GSTR-1 aur 3B ki portal
+
+25
+00:00:44,100 --> 00:00:45,880
+ready JSON, B2C,
+
+26
+00:00:45,880 --> 00:00:48,640
+HSN, document table sab taiyaar aur check
+
+27
+00:00:48,640 --> 00:00:50,120
+karne ke liye Excel.
+
+28
+00:00:50,120 --> 00:00:51,860
+Upload se pehle ye portal ke rules
+
+29
+00:00:51,860 --> 00:00:53,020
+bhi check karta hai.
+
+30
+00:00:53,020 --> 00:00:54,000
+Galat state code,
+
+31
+00:00:54,000 --> 00:00:56,120
+galat rate pehle hi pakad leta hai
+
+32
+00:00:56,120 --> 00:00:58,560
+aur aapki report kahin upload nahi hoti.
+
+33
+00:00:58,560 --> 00:00:59,740
+Sab aapke browser ke andar.
+
+34
+00:00:59,740 --> 00:01:02,120
+Naam hai GST Helper.
+
+35
+00:01:02,120 --> 00:01:04,340
+Pehle sau sellers ko poora ek mahina
+
+36
+00:01:04,340 --> 00:01:07,120
+FREE aur developers ke liye iska poora
+
+37
+00:01:07,120 --> 00:01:09,020
+code maine GitHub pe open source kar
+
+38
+00:01:09,020 --> 00:01:09,820
+diya hai.
+
+39
+00:01:09,820 --> 00:01:11,740
+Jo dost Meesho ya Amazon pe bechta
+
+40
+00:01:11,740 --> 00:01:13,340
+hai use ye reel bhejo.
+
+41
+00:01:13,340 --> 00:01:14,940
+Comment karo "GST".
+
+42
+00:01:14,940 --> 00:01:17,000
+Free code aur GitHub link dono DM
+
+43
+00:01:17,000 --> 00:01:17,520
+mein.
+
+44
+00:01:17,520 --> 00:01:20,020
+Bas pehle follow kar lena warna automation
+
+45
+00:01:20,020 --> 00:01:21,860
+DM nahi bhej payega.

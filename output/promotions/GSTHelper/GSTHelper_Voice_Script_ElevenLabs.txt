@@ -1,0 +1,21 @@
+GST Helper — free month reel — ElevenLabs v4 version (v2, 8 Dec 2026: + open-source line + follow note, trimmed)
+Settings: Eleven v4 · Ayush's NEW voice (test) · stability 40-45% · similarity 75% · speed 1.0 (try 1.05 if over 62 s)
+ONE Generate only, use Generation 1. Target length about 58-62 s.
+Copy from the next line:
+
+[shocked, fast-paced] ऐमज़ॉन, फ्लिपकार्ट या मीशो पे बेचते हो? तो सिर्फ़ GST रिटर्न बनवाने के… हर महीने एक से दो हज़ार रुपये जा रहे हैं… साल के चौबीस हज़ार तक!
+[lowers voice, secretive] END में बताऊँगा, ये काम FREE कैसे होगा… पर सिर्फ़ पहले सौ सेलर्स के लिए।
+[serious] प्रॉब्लम GST नहीं, रिपोर्ट्स हैं। ऐमज़ॉन की CSV, फ्लिपकार्ट की एक्सेल, मीशो की ज़िप… और GST पोर्टल इनमें से एक भी सीधा नहीं लेता।
+[confident] इसलिए मैंने एक टूल बनाया। सिर्फ़ तीन स्टेप्स।
+[confident, clear] एक: तीनों मार्केटप्लेस की टैक्स रिपोर्ट डाउनलोड करो।
+[confident, clear] दो: पूरा फ़ोल्डर ड्रॉप करो। टूल ख़ुद पहचानता है कौन सी फ़ाइल क्या है… और ग़लत महीने की फ़ाइल हटा देता है।
+[excited, building up] तीन: एक क्लिक! GSTR-वन और थ्री-बी की पोर्टल-रेडी JSON… B2C, HSN, डॉक्यूमेंट टेबल सब तैयार… और चेक करने के लिए एक्सेल।
+[informative] अपलोड से पहले ये पोर्टल के रूल्स भी चेक करता है… ग़लत स्टेट कोड, ग़लत रेट, पहले ही पकड़ लेता है।
+[lowers voice, reassuring] और आपकी रिपोर्ट कहीं अपलोड नहीं होती… सब आपके ब्राउज़र के अंदर।
+[excited, building up] नाम है GST हेल्पर… पहले सौ सेलर्स को पूरा एक महीना FREE!
+[confident] और developers के लिए… इसका पूरा कोड मैंने GitHub पे OPEN SOURCE कर दिया है।
+[warm, direct] जो दोस्त मीशो या ऐमज़ॉन पे बेचता है, उसे ये रील भेजो।
+[warm, direct] कमेंट करो "GST"… फ़्री कोड और GitHub लिंक, दोनों DM में। बस पहले फ़ॉलो कर लेना… वरना ऑटोमेशन DM नहीं भेज पाएगा।
+
+RECORDED 8 Dec 2026: ElevenLabs voice "Bunty - Punchy, Crisp and Reel King" (77.9 s), text exactly as above.
+Used in ComputerHub_GSTHelper_Demo.mp4 with a 3.6 s voice-free gap after the Step 1 line (download demo).
