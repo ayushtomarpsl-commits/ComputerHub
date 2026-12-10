@@ -1,0 +1,57 @@
+OFFLINE AI: CAPTION PACKAGE (10 Dec 2026)
+Reel: ComputerHub_OfflineAI.mp4 (66.3 s). Goal = shares + comments. ONE CTA = comment "AI" → link DM.
+Auto-DM (SuperProfile, after posting): ANY comment → DM with the app link + the 3-step setup. Run /autodm after the reel is live.
+Facts checked 9-10 Dec 2026:
+- Play Store India: "Google AI Edge Gallery", developer "Research at Google", 10L+ downloads, free, text "fully offline, private".
+- Google blog "Gemma 4": E2B / E4B "run completely offline" on phones; "natively trained on over 140 languages".
+- Google AI Edge model page (LiteRT-LM, Gemma 4): Gemma-4-E2B model size 2.58 GB, Gemma-4-E4B 3.65 GB.
+
+======== CAPTION (paste this) ========
+Bina internet chalne wala AI, ₹0 ✈️ Google ka free app: AI Edge Gallery (Gemma 4)
+
+✅ Flight mode ON, phir bhi AI chat chalti hai
+✅ Photo dikhao, uske baare mein poocho (Ask Image)
+✅ Awaaz record karo → text + translate (Audio Scribe)
+✅ Gallery mein likh ke photo dhoondo, sab phone ke andar 🔒
+
+Kaise:
+1. Play Store pe "AI Edge Gallery" search karo (developer: Research at Google)
+2. AI Chat kholo → Gemma 4 model ek baar Wi-Fi pe download karo
+   Normal phone: E2B (2.58 GB) · Mehenga phone: E4B (3.65 GB)
+3. Flight mode ON karo aur poocho
+
+⚠️ Catch: ChatGPT jitna smart nahi, aaj ki news nahi jaanta, aur model ke liye 3-4 GB jagah chahiye.
+
+Comment karo "AI", link + setup DM mein 📩
+
+#offlineai #gemma4 #googleai #aitools #computerhub
+
+======== ON-SCREEN COVER TEXT ========
+OFFLINE AI ✈️ · No internet · ₹0 · Private · 3 STEPS · FULL SETUP
+(cover file: OfflineAI_Cover.jpg)
+
+======== ALT TEXT ========
+Reel showing Google's free AI Edge Gallery app answering with flight mode on. Steps: install AI Edge Gallery from the
+Play Store, download the Gemma 4 model once on Wi-Fi (E2B 2.58 GB for normal phones, E4B 3.65 GB for flagship phones),
+turn on flight mode and ask. Also shows Ask Image, Audio Scribe and searching gallery photos by a word. Honest limit:
+it is less smart than ChatGPT and does not know today's news.
+
+======== PINNED COMMENT ========
+App: Google AI Edge Gallery (Play Store, developer "Research at Google"). Model: Gemma 4 E2B (2.58 GB) ya E4B (3.65 GB), Wi-Fi pe ek baar download. Comment "AI" → full setup DM mein 📩
+
+======== REPLIES (for common questions) ========
+- "iPhone pe?" → Haan, App Store pe bhi hai (iOS 17+). Android 12+ chahiye.
+- "Kitni jagah chahiye?" → Model E2B 2.58 GB, E4B 3.65 GB (Google ka page). Download se pehle itni jagah free rakho.
+- "Phone slow hai" → E2B lo, wo halka aur fast hai. Pehla jawab aane mein kuch second lag sakte hain.
+- "Data safe hai?" → Model phone ke andar chalta hai. Play Store ke Data safety mein likha hai: third parties ke saath data share nahi hota.
+- "Hindi aati hai?" → Gemma 4 ko Google ne 140+ languages pe train kiya hai. Try karke batao kaisa laga 🙌
+- "ChatGPT se better?" → Nahi. Smart kam hai aur news nahi jaanta. Par bina internet aur private hai, trip / train mein kaam ka.
+
+======== NOTES (for Ayush, do not paste) ========
+- The phone screens in the reel are animated recreations (layout copied from Google's own Play Store screenshots).
+  The real captures are: the Play Store page, the Gemma 4 blog lines and the model-size page.
+- NOT yet checked on a real phone (the voice says these): Hindi answers, English notice photo → Hindi, Hindi voice →
+  English text, gallery search "bill", the "aaj ka match" answer. Test them (10 min) before posting. If the gallery
+  search does not find bills, tell me: Plan B changes the payoff lines (see OfflineAI_Script_Kit.md).
+- Instant Media Search may need its own small model download first.
+- Judge at 24 h: shares ÷ views ≥ 1-2%, non-followers ≥ 80%, avg watch ≥ 12 s.
