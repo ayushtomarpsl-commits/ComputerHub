@@ -1,0 +1,32 @@
+Purane laptop ka kiraya ₹2,287 mahina 😳 Ghar ka bekaar laptop = side business idea 💻
+Day 6 of building Plan B for Software Engineers 🚀
+
+Scooty kiraye pe milti hai, gaadi bhi… to laptop kyun nahi?
+Ek rental site pe aaj purana i5 (8th Gen) laptop ₹2,287/mahina pe hai = saal ka ₹27,444.
+Aur bahut gharon mein ek laptop bekaar pada hai.
+
+💡 Idea: local laptop rental app
+• Student ko kam kiraye pe laptop
+• Owner ko har mahine kamai
+
+🛠 MVP sirf 4 cheezein:
+1. Listing
+2. Booking
+3. Deposit
+4. Return checklist
+
+⚠️ Sabse bada risk: laptop wapas na aaye. 3 rules:
+1. ID verify (dono ka)
+2. Refundable deposit
+3. Dete-lete waqt photo checklist
++ owner pehle apna data poora reset kare
+
+Prototype mein sample data hai, asli booking nahi.
+
+👇 Poora build guide + tech stack chahiye? Comment karo "RENT", DM mein bhej dunga.
+
+#sideincome #softwareengineer #startupideas #techinhindi #computerhub
+
+---
+PINNED COMMENT:
+Comment "RENT" 👇 build guide (features + tech stack + MVP steps) DM mein aayega 📩

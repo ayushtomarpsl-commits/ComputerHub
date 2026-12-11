@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:01,980
+Plan B for Software Engineers
+
+2
+00:00:02,000 --> 00:00:02,990
+Day 6 🚀
+
+3
+00:00:03,010 --> 00:00:04,690
+Scooty kiraye pe…
+
+4
+00:00:04,710 --> 00:00:05,540
+Gaadi bhi…
+
+5
+00:00:05,560 --> 00:00:06,870
+To laptop kyun nahi?
+
+6
+00:00:06,890 --> 00:00:08,500
+Purane i5 ka kiraya…
+
+7
+00:00:08,520 --> 00:00:10,680
+₹2,287 mahina!
+
+8
+00:00:10,700 --> 00:00:11,940
+Saal ka ₹27,000!
+
+9
+00:00:11,960 --> 00:00:15,010
+Aur ghar mein bekaar pada laptop…
+
+10
+00:00:15,030 --> 00:00:17,610
+Yahin hai market ki need
+
+11
+00:00:17,630 --> 00:00:19,580
+Local laptop rental app banao!
+
+12
+00:00:19,600 --> 00:00:21,330
+Student ko sasta laptop
+
+13
+00:00:21,350 --> 00:00:23,250
+Owner ko har mahine kamai
+
+14
+00:00:23,270 --> 00:00:25,190
+MVP sirf 4 cheezein
+
+15
+00:00:25,210 --> 00:00:25,900
+Listing
+
+16
+00:00:25,920 --> 00:00:26,340
+Listing, Booking
+
+17
+00:00:26,360 --> 00:00:27,200
+Booking, Deposit
+
+18
+00:00:27,220 --> 00:00:28,270
+Return checklist ✓
+
+19
+00:00:28,290 --> 00:00:30,380
+Par laptop wapas hi na aaye to? 😱
+
+20
+00:00:30,400 --> 00:00:31,010
+3 rules
+
+21
+00:00:31,030 --> 00:00:31,890
+1. ID verify
+
+22
+00:00:31,910 --> 00:00:33,350
+2. Refundable deposit
+
+23
+00:00:33,370 --> 00:00:34,730
+3. Photo checklist
+
+24
+00:00:34,750 --> 00:00:36,930
+Aur owner ka data RESET!
+
+25
+00:00:36,950 --> 00:00:38,700
+Poora build guide + tech stack?
+
+26
+00:00:38,720 --> 00:00:41,100
+Comment karo RENT

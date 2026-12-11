@@ -1,0 +1,8 @@
+Scooty kiraye pe milti hai, gaadi bhi… to laptop kyun nahi? Aaj ek purane i5 laptop ka kiraya hai… ₹2,287 mahina. Saal ka sattais hazaar.
+Aur aapke ghar mein shayad ek aisa laptop bekaar pada hai.
+Maine iska prototype bana diya… par ek problem hai jo is idea ko khatam kar sakti hai. Uska solution end mein.
+Idea simple hai. Jiske paas free laptop hai, wo list kare. Student apne hi shehar se, kam kiraye pe le. Owner ko har mahine kamai… student ko laptop.
+Ye dekho. City chuno, laptop dekho… kiraya, deposit, aur verified owner.
+Software engineer ho? Iska MVP chaar cheezon se banta hai: listing, booking, deposit… aur return checklist.
+Ab wo problem: laptop wapas hi na aaye to? Isliye teen rule. ID verify. Refundable deposit. Aur dete-lete waqt photo checklist. Aur owner apna data pehle poora reset kare.
+Poora build guide chahiye? Features, tech stack, sab? Comment karo RENT.

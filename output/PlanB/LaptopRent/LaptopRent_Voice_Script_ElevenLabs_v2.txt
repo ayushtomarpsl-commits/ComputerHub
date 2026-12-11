@@ -1,0 +1,11 @@
+[curious] Scooty किराये पे मिलती है, गाड़ी भी… तो laptop क्यों नहीं? [short pause] एक rental company आज पुराना i5 laptop दो हज़ार दो सौ सत्तासी रुपये महीने पे दे रही है… साल का सत्ताईस हज़ार।
+[excited] और मज़ेदार बात: वो laptop 8th Gen i5 है… 2017-18 का processor। आपके घर का laptop अगर उससे नया है… तो आप इस company को टक्कर दे सकते हो।
+[excited] Day [N] of Building Plan B for Software Engineers. [short pause] आज का idea: laptop किराये पे। [serious] पर एक problem है जो इस idea को खत्म कर सकती है… उसका solution end में।
+[informative] Idea simple है। जिसके घर laptop बेकार पड़ा है, वो list करे। Student अपने ही शहर से, कम किराये पे ले। Owner को हर महीने कमाई… student को laptop।
+[excited] मैंने इसका prototype बना दिया। ये देखो: city चुनो, laptop देखो… किराया, deposit, verified owner। और owner के लिए कमाई calculator।
+[thoughtful] As a software engineer, इसका पहला version एक weekend में बन जाता है। [fast] चार चीज़ें: listing, booking, deposit… और return checklist।
+[informative] कमाई कहाँ से? हर booking पे छोटा commission। मैं दस percent से test करूँगा।
+[friendly] पहला customer? Website का wait मत करो। अपने college में पाँच laptop owners और पाँच students ढूँढो… पहली booking WhatsApp पे ही।
+[serious] अब वो problem: laptop वापस ही ना आए तो? [short pause] तीन rule। ID verify। Refundable deposit। और देते-लेते वक़्त photo checklist। और owner अपना data पहले पूरा reset करे।
+[thoughtful] और यहीं छुपा है आपका Plan B।
+[friendly] पूरा build guide चाहिए? Features, tech stack, पहले customer का plan? Comment करो RENT।

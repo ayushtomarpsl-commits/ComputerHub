@@ -1,0 +1,11 @@
+Scooty kiraye pe milti hai, gaadi bhi… to laptop kyun nahi? Ek rental company aaj purana i5 laptop ₹2,287 mahine pe de rahi hai… saal ka sattais hazaar.
+Aur mazedaar baat: wo laptop 8th Gen i5 hai… 2017-18 ka processor. Aapke ghar ka laptop agar usse naya hai… to aap is company ko takkar de sakte ho.
+Day [N] of Building Plan B for Software Engineers. Aaj ka idea: laptop kiraye pe. Par ek problem hai jo is idea ko khatam kar sakti hai… uska solution end mein.
+Idea simple hai. Jiske ghar laptop bekaar pada hai, wo list kare. Student apne hi shehar se, kam kiraye pe le. Owner ko har mahine kamai… student ko laptop.
+Maine iska prototype bana diya. Ye dekho: city chuno, laptop dekho… kiraya, deposit, verified owner. Aur owner ke liye kamai calculator.
+As a software engineer, iska pehla version ek weekend mein ban jaata hai. Chaar cheezein: listing, booking, deposit… aur return checklist.
+Kamai kahan se? Har booking pe chhota commission. Main das percent se test karunga.
+Pehla customer? Website ka wait mat karo. Apne college mein paanch laptop owners aur paanch students dhoondo… pehli booking WhatsApp pe hi.
+Ab wo problem: laptop wapas hi na aaye to? Teen rule. ID verify. Refundable deposit. Aur dete-lete waqt photo checklist. Aur owner apna data pehle poora reset kare.
+Aur yahin chhupa hai aapka Plan B.
+Poora build guide chahiye? Features, tech stack, pehle customer ka plan? Comment karo RENT.
