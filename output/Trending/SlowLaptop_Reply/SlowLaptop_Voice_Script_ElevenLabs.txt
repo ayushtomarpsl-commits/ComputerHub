@@ -1,0 +1,7 @@
+[curious] ये comment आया है: पुराना i5 laptop, आठ GB RAM… बहुत slow. [confident] नया laptop लेने से पहले… ये एक चीज़ check करो।
+[lowers voice, secretive] और एक catch भी है जो दुकान वाला नहीं बताएगा… वो end में।
+[confident, fast-paced] Keyboard पे Control, Shift, Escape दबाओ। Task Manager खुलेगा। Performance, फिर Disk zero.
+[excited] वहाँ HDD लिखा है? बस… यही आपकी असली problem है।
+[informative] तीन हज़ार से कम में दो सौ छप्पन GB SSD आ जाता है। पहले data का backup लो, फिर किसी computer दुकान पे लगवा लो। वही laptop काफ़ी fast चलने लगेगा।
+[serious] अब catch. इस processor पे Windows ग्यारह officially नहीं चलता… और Windows दस का support October दो हज़ार पच्चीस में खत्म हो चुका है। [reassuring] तो SSD लगाओ, पर browser हमेशा update रखो।
+[warm, direct] आपका laptop कौनसा है? Model comment में लिखो… अगली reel में जवाब दूँगा।

@@ -1,0 +1,17 @@
+Laptop slow hai? Naya mat lo ✋ Pehle Task Manager mein ye 1 cheez check karo (₹3,000 ka fix)
+
+Comment aaya: "i5-7200, 8 GB RAM, bahut slow, Windows 10."
+1️⃣ Ctrl + Shift + Esc → Task Manager
+2️⃣ Performance → Disk 0
+3️⃣ Wahan HDD likha hai? Yahi asli problem hai.
+4️⃣ 256 GB SSD ₹3,000 se kam (Flipkart, 11 Dec 2026). Pehle data backup lo, phir computer shop pe lagwa lo (2.5" SATA slot hai ya nahi, dukaan wale se confirm karo).
+
+⚠ Catch: 7th gen i5 pe Windows 11 officially nahi chalta, aur Windows 10 support 14 Oct 2025 ko khatam ho chuka hai. SSD lagao, par browser hamesha update rakho.
+
+💬 Aapka laptop kaunsa hai? Model comment mein likho, agli reel mein jawab dunga.
+
+#laptop #slowlaptop #ssd #laptoptips #computerhub
+
+---
+PINNED COMMENT:
+Apna laptop model + RAM comment karo 👇 sabse common wale ka jawab agli reel mein.
