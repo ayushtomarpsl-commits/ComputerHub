@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:06,170
+Is ad ka paisa KISKA? 💸
+
+2
+00:00:06,190 --> 00:00:07,890
+Developer ke paas 💻
+
+3
+00:00:07,910 --> 00:00:08,750
+Aur developer… TUM ban sakte ho 👉
+
+4
+00:00:08,770 --> 00:00:10,420
+Coding ke bina ❌
+
+5
+00:00:10,440 --> 00:00:11,990
+Bas 1 rule pe sab atakte hain…
+
+6
+00:00:12,010 --> 00:00:12,680
+End mein bataunga 👀
+
+7
+00:00:12,700 --> 00:00:14,980
+Step 1: Claude ko likho ✍
+
+8
+00:00:15,000 --> 00:00:17,170
+"Simple, addictive HTML5 game banao"
+
+9
+00:00:17,190 --> 00:00:18,420
+2-3 baar badlaav…
+
+10
+00:00:18,440 --> 00:00:19,110
+Game READY ✓
+
+11
+00:00:19,130 --> 00:00:21,980
+Step 2: developer.crazygames.com
+
+12
+00:00:22,000 --> 00:00:23,090
+Google se account banao
+
+13
+00:00:23,110 --> 00:00:25,270
+Step 3: file upload karo ⬆
+
+14
+00:00:25,290 --> 00:00:27,160
+Naam, description, controls
+
+15
+00:00:27,180 --> 00:00:27,830
++ Cover images 🖼
+
+16
+00:00:27,850 --> 00:00:29,160
+Team check karegi 🔍
+
+17
+00:00:29,180 --> 00:00:31,110
+Basic Launch: thode players
+
+18
+00:00:31,130 --> 00:00:32,030
+Aur paisa: ZERO ❌
+
+19
+00:00:32,050 --> 00:00:33,440
+Ye hai woh rule 🔓
+
+20
+00:00:33,460 --> 00:00:36,460
+7 din + 500 plays
+
+21
+00:00:36,480 --> 00:00:37,710
+Log kitni der khele? 🎮
+
+22
+00:00:37,730 --> 00:00:38,770
+Wapas aaye ya nahi? 🤔
+
+23
+00:00:38,790 --> 00:00:40,980
+Numbers achhe? → FULL LAUNCH ✅
+
+24
+00:00:41,000 --> 00:00:43,140
+Last step: Claude se SDK lagwao 🔌
+
+25
+00:00:43,160 --> 00:00:44,670
+Ads ON 📺
+
+26
+00:00:44,690 --> 00:00:45,420
+Kamai ka hissa tumhara 💸
+
+27
+00:00:45,440 --> 00:00:46,620
+Prompt + checklist chahiye?
+
+28
+00:00:46,640 --> 00:00:47,840
+GAME comment karo 👇
+
+29
+00:00:47,860 --> 00:00:49,300
+DM mein bhej dunga 📩
