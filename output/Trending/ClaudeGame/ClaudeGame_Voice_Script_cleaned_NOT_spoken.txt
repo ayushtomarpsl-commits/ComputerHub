@@ -1,0 +1,9 @@
+Roz ghanta bhar game khelte ho? Ek game khud banao. Log khelenge, to ads ki kamai ka hissa aapko mil sakta hai.
+Par paisa aane se pehle ek rule paas karna padta hai… end mein bataunga.
+Coding nahi aati? Claude ko bolo: ek mazedaar game banao, ek hi HTML file mein. Do minute mein game ready.
+Ab CrazyGames ka developer portal kholo, Google se login karo, aur Submit my game dabao.
+File upload karo. Naam, description, controls, aur cover images daalo.
+Team check karegi, phir Basic Launch: thode players ko dikhega. Abhi paisa nahi milta.
+Aur ye hai woh rule: saat din aur paanch sau plays ke baad wo dekhte hain… log kitni der khele, wapas aaye ya nahi.
+Numbers achhe, tabhi Full Launch. SDK lagao, aur ads ki kamai ka hissa aapka.
+Prompt aur poori checklist chahiye? Comment karo GAME… DM mein bhej dunga.

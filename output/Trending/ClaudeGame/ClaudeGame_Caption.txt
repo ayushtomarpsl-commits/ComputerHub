@@ -1,0 +1,18 @@
+CAPTION
+Claude se game banao aur CrazyGames pe free publish karo 🎮 Ads ka paisa tabhi milta hai jab ek rule paas ho.
+
+Steps:
+1. Claude ko bolo: ek original game, ek hi HTML file mein
+2. developer.crazygames.com → Google login → Submit my game
+3. Files + naam, description, controls, cover images
+4. Basic Launch: 7 din + 500 plays (is time paisa nahi)
+5. Log der tak khele aur wapas aaye → Full Launch → SDK + ads → revenue share
+
+Har game pass nahi hota. Copy game reject ho jaata hai, aur payout €100 hone pe hi aata hai.
+
+Prompt + poori checklist chahiye? Comment karo GAME, DM mein bhej dunga.
+
+#claudeai #gamedev #sidehustle #aitools #computerhub
+
+PINNED COMMENT
+Comment karo GAME, Claude wala prompt aur 6 step ki checklist DM mein aa jayegi. DM na aaye to "Hi" bhejo.
