@@ -1,0 +1,18 @@
+CAPTION
+Website ki free hosting: Cloudflare Pages pe site chalao aur har saal ka hosting bill bachao 💸
+
+Sasti hosting ₹69/mahina se shuru hoti hai, par renew pe ₹289/mahina, yaani ₹3,468 har saal. Hamari GST Helper website Cloudflare Pages pe chal rahi hai aur bill ₹0 hai.
+
+Steps:
+1. Website files GitHub pe daalo
+2. Cloudflare pe free account → Workers & Pages → GitHub connect
+3. Repo chuno → Save and Deploy → ek minute mein yoursite.pages.dev link
+
+Free plan: 500 builds har mahine, ek site mein 20,000 files tak. Limit: WordPress ya PHP site nahi chalti, aur .com domain alag se kharidna padta hai.
+
+Steps aur free hosting ki list chahiye? Comment karo HOST, DM mein bhej dunga.
+
+#webhosting #cloudflare #website #freehosting #computerhub
+
+PINNED COMMENT
+Comment karo HOST, poore steps aur apna domain jodne ka tareeka DM mein aa jayega. DM na aaye to "Hi" bhejo.

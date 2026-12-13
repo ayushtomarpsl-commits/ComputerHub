@@ -1,0 +1,11 @@
+Sasti hosting ₹69 mahine mein milti hai. Par renew hote hi ₹289 mahina, yaani ₹3,468 har saal.
+Hamari website ka hosting bill zero hai. Kaise, wo dikhata hoon. End mein ek limit bhi bataunga, jo free hosting wale nahi batate.
+Step one: apni website ki files GitHub pe daalo.
+Step two: Cloudflare pe free account banao. Workers and Pages kholo aur GitHub connect karo.
+Step three: repo choose karo, Save and Deploy dabao. Ek minute mein link mil jaata hai, dot pages dot dev wala.
+Ab jab bhi code badal ke git push karoge, site apne aap update ho jaayegi. HTTPS free hai, aur apna domain bhi jod sakte ho.
+Ye hamari GST Helper website hai. Isi pe chal rahi hai, aur bill abhi tak zero.
+Free plan mein mahine ke 500 builds milte hain, aur ek site mein 20,000 files tak.
+Ab wo limit. WordPress ya PHP wali site ye nahi chalata. Ye HTML aur React jaisi sites ke liye hai. Aur dot com domain chahiye to wo alag se kharidna padega.
+Jo dost har saal hosting bill bharta hai, use ye reel bhejo.
+Steps aur free hosting ki list chahiye? HOST comment karo, DM mein bhej dunga.

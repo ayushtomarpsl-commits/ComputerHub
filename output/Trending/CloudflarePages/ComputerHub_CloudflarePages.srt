@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:02,720
+Har saal ₹3,468 hosting bill? 😳
+
+2
+00:00:02,740 --> 00:00:05,560
+Renew hote hi ₹289/mahina
+
+3
+00:00:05,580 --> 00:00:08,150
+Yaani ₹3,468 har saal 💸
+
+4
+00:00:08,170 --> 00:00:10,270
+Hamara hosting bill: ₹0 ✅
+
+5
+00:00:10,290 --> 00:00:12,060
+Kaise? Dikhata hoon 👇
+
+6
+00:00:12,080 --> 00:00:14,660
+End mein 1 limit 🔒
+
+7
+00:00:14,680 --> 00:00:17,340
+Step 1: website files GitHub pe daalo
+
+8
+00:00:17,360 --> 00:00:19,770
+Step 2: Cloudflare pe free account
+
+9
+00:00:19,790 --> 00:00:21,380
+Workers & Pages kholo
+
+10
+00:00:21,400 --> 00:00:22,100
+GitHub connect karo 🔗
+
+11
+00:00:22,120 --> 00:00:23,790
+Step 3: repo choose karo
+
+12
+00:00:23,810 --> 00:00:24,950
+Save and Deploy 🚀
+
+13
+00:00:24,970 --> 00:00:26,310
+1 minute mein link ✓
+
+14
+00:00:26,330 --> 00:00:28,250
+yoursite.pages.dev
+
+15
+00:00:28,270 --> 00:00:30,780
+Code badlo → git push
+
+16
+00:00:30,800 --> 00:00:31,750
+Site apne aap update ✓
+
+17
+00:00:31,770 --> 00:00:32,950
+HTTPS free 🔒
+
+18
+00:00:32,970 --> 00:00:34,430
++ Apna domain bhi
+
+19
+00:00:34,450 --> 00:00:37,340
+Ye hamari GST Helper website hai 👇
+
+20
+00:00:37,360 --> 00:00:38,560
+Bill abhi tak: ₹0 ✅
+
+21
+00:00:38,580 --> 00:00:40,040
+Free plan mein…
+
+22
+00:00:40,060 --> 00:00:42,070
+500 builds har mahine
+
+23
+00:00:42,090 --> 00:00:43,190
+Ek site mein 20,000 files tak
+
+24
+00:00:43,210 --> 00:00:44,460
+Ab woh limit 🔓
+
+25
+00:00:44,480 --> 00:00:47,240
+WordPress / PHP site nahi chalti ❌
+
+26
+00:00:47,260 --> 00:00:49,560
+HTML, React jaisi sites ke liye ✅
+
+27
+00:00:49,580 --> 00:00:51,920
+.com domain alag se kharido 🛒
+
+28
+00:00:51,940 --> 00:00:55,290
+Hosting bill bharne wale dost ko bhejo 📤
+
+29
+00:00:55,310 --> 00:00:57,080
+Steps + free hosting list chahiye?
+
+30
+00:00:57,100 --> 00:00:58,210
+HOST comment karo 👇
+
+31
+00:00:58,230 --> 00:00:59,600
+DM mein bhej dunga 📩
