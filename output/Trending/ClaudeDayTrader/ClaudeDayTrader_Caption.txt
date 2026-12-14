@@ -1,0 +1,23 @@
+CAPTION
+Claude se trading karoge? Pehle ye number dekho 📉
+
+SEBI ki study (Aug 2026) kehti hai: F&O mein 87.7% log paisa haare, average loss ₹1.17 lakh.
+
+Claude ki free Day Trader skill GitHub pe hai (MIT, signup nahi, API key nahi). Ye hazaaron charts scan karti hai aur entry se pehle stop loss aur target likh deti hai. Iska Time Machine trade ko 10,000 baar replay karta hai. Order apne aap nahi lagta, default paper trading hai.
+
+Creator ke apne Tesla example mein Time Machine ka jawab: target pehle 29.4%, stop loss pehle 25.5%. Uske hi shabdon mein, "close to a coin flip".
+
+Limit: ye US stocks ke data pe chalta hai.
+
+Follow karo aur TRADE comment karo, install steps DM mein aa jayenge.
+
+Educational video hai, financial advice nahi. Hum SEBI registered advisor nahi hain.
+
+#claudeai #trading #stockmarketindia #aitools #computerhub
+
+PINNED COMMENT
+Follow karke TRADE comment karo, install steps aur paper trading setup DM mein aa jayega. DM na aaye to "Hi" bhejo.
+
+SOURCES (for us, not for the caption)
+SEBI: sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf (p.5, FY26)
+Skill: github.com/Jakeschincariol/day-trader-skill (README, checked 14 Dec 2026)

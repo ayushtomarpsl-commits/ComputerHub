@@ -1,0 +1,10 @@
+Claude tumhare liye trading kar sakta hai. Haan, par F&O trading mein 100 mein se lagbhag 88 log paisa haarte hain. Average loss, ₹1.17 lakh.
+To Claude ki free skill ne apne hi trade ko kya bola? Wo end mein dikhata hoon.
+Naam hai Day Trader skill. GitHub pe free hai, signup ya API key nahi lagti.
+Ye hazaaron charts scan karta hai. Entry se pehle hi stop loss aur target likh deta hai.
+Asli kaam ka part hai Time Machine. Paisa lagane se pehle ye trade ko 10,000 baar replay karta hai.
+Order apne aap nahi lagta. Default mein paper trading hai, yaani nakli paisa.
+Ab jawab. Creator ke Tesla trade pe Time Machine bola: target pehle, 29 percent. Stop loss pehle, 25 percent. Matlab, sikka uchhalna.
+Limit bhi sun lo. Ye US stocks pe chalta hai. NSE wali copies pehle paper trading pe hi chalao.
+Jo dost roz "bas ek aur trade" bolta hai, use ye reel bhejo.
+Follow karo aur TRADE comment karo. Link seedha DM mein aa jaayega.

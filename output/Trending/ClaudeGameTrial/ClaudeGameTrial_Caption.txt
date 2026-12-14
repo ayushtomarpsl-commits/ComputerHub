@@ -20,3 +20,9 @@ Comment karo GAME, Claude wala prompt aur 6 step ki checklist DM mein aa jayegi.
 POSTING NOTE
 Post as an Instagram TRIAL reel (Share to: Trial). The GAME auto-DM in SuperProfile is bound to reel Dg4zGwsy0EV only,
 so this post needs its own automation after it is live (same DM text, any comment).
+
+PINNED COMMENT FOR THE TRIAL REEL (use this one, trial reels have no auto-DM yet)
+Prompt + poori checklist bio ke link mein hai 👆 computerhub-studio.web.app/links/claude-game-guide.html
+
+BIO LINK
+https://computerhub-studio.web.app/links/claude-game-guide.html (also the top card on computerhub-studio.web.app/links)
