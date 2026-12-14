@@ -1,0 +1,13 @@
+LinkedIn Clients reel - voice script FINAL (11 lines, hook H1 picked by Ayush 14 Dec). Voiced in ElevenLabs.
+
+1. LinkedIn pe client dhoondhne wala ek AI tool lagbhag ₹8,000 mahina leta hai. Wahi kaam Claude se free mein ho jaata hai.
+2. Log khud LinkedIn pe likhte hain ki unhe kya chahiye. Jaise "website banwani hai, koi developer batao".
+3. LinkedIn search mein apna kaam likho. Phir Posts filter lagao, aur Date posted mein Past 24 hours.
+4. Ab list mein wo log hain jo aaj hi bol rahe hain, mujhe ye chahiye.
+5. Comments bhi padho. Jo likhta hai "humein bhi chahiye", wo bhi buyer hai.
+6. Ye posts Claude mein paste karke poocho: in mein asli buyer kaun hai?
+7. Claude har post ko 10 mein se score dega, aur students ya doosre sellers ko hata dega.
+8. Phir har buyer ke liye message likhega, jo unki hi post ki line se shuru hota hai.
+9. Cold message pe koi reply nahi karta. Yahan aap pehle insaan ho jo unki maang ka jawab de raha hai.
+10. Jo freelancer dost bolta hai "client nahi milta", use ye reel bhejo.
+11. Follow karo aur CLIENT comment karo. Poora prompt seedha DM mein aa jaayega.
