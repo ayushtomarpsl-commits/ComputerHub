@@ -1,0 +1,13 @@
+Claude copies any website animation (reanimate skill) - voice script DRAFT v1 (11 lines, hook H1). Waiting for Ayush's hook pick.
+
+1. Client ne kisi website ka animation dikha ke bola, mujhe bilkul aisa chahiye? Use copy karne mein poora din nikal jaata hai.
+2. End mein bataunga ye kaise saabit karta hai ki copy bilkul same chal rahi hai.
+3. Claude Code ki ek free skill hai, naam hai reanimate.
+4. Aap website ka link do, ya uski screen recording.
+5. Ye animation ko frame by frame record karta hai, aur har element ki position note karta hai.
+6. Phir aapke project ke hisaab se code likhta hai. CSS ho ya GSAP, jo aap pehle se use karte ho.
+7. Phir apni copy ki bhi video banata hai.
+8. Ab jawab: dono videos ko frame by frame milaata hai, aur timing ka farak number mein dikhata hai.
+9. Install ek command se hota hai, Claude Code ke andar.
+10. Jo dost website banata hai aur client ki demands se pareshaan hai, use ye reel bhejo.
+11. Follow karo aur ANIMATION comment karo. Skill ka link DM mein.

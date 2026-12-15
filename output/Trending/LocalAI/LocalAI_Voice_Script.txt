@@ -1,0 +1,13 @@
+Free AI on your own laptop (Magnitude) - voice script DRAFT v1 (11 lines, hook H1). Waiting for Ayush's hook pick.
+
+1. ChatGPT Plus ke ₹1,999 har mahine de rahe ho? Aapke 16 GB laptop pe ab ek free AI chal sakta hai.
+2. End mein ek baat bataunga jo install se pehle jaanna zaroori hai.
+3. Tool ka naam hai Magnitude. GitHub pe free hai, aur 19 hazaar se zyada log ise star kar chuke hain.
+4. Bade AI model chhote chhote hisson mein bane hote hain. Har word pe unme se thode hi kaam karte hain.
+5. Magnitude kaam ke hisse RAM mein rakhta hai, baaki SSD pe. Jab zaroorat ho, tab utha leta hai.
+6. Isliye jo model pehle bade server pe chalta tha, wo ab aam laptop pe chal jaata hai.
+7. Windows ka installer hai. Install karte hi ye laptop check karta hai aur sahi model suggest karta hai.
+8. Model download hone ke baad internet nahi chahiye. Aapki files laptop se bahar nahi jaati.
+9. Ab wo baat: 16 GB pe chhote models achhe chalenge. Bade models bhi chalenge, par dheere.
+10. Jo dost har mahine AI ka bill bharta hai, use ye reel bhejo.
+11. Follow karo aur LOCAL comment karo. Link aur setup seedha DM mein.

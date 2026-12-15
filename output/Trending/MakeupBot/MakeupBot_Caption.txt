@@ -1,0 +1,28 @@
+CAPTION
+Makeup artist ka ek DM miss = ₹15,000 ki bridal booking gayi 💄
+
+Shaadi season mein bride raat 11 baje poochti hai "bridal ka kitna?". Artist subah dekhti hai, tab tak booking kisi aur ko mil chuki hoti hai.
+
+Ye WhatsApp bot 4 kaam karta hai:
+1. Inquiry pe turant reply aur packages ki list
+2. Date khali ho to advance ka payment link, payment aate hi date lock
+3. Shaadi se ek din pehle venue aur reporting time ka reminder
+4. Agle din thank you aur Google review ka link
+
+Pehla step WhatsApp Business app ke free greeting message se ho jaata hai. Baaki ke liye WhatsApp ka API aur n8n jaisa tool lagta hai. Meta ek reminder message ke lagbhag 12 paise leta hai (provider fee aur GST alag).
+
+Ek bridal booking ₹15,000 ki hai. Bot mahine mein ek bhi booking bacha le to ₹5,000 ka setup artist ko sasta padta hai. Tumhare sheher ke makeup artist hi tumhari client list hain.
+
+Follow karo aur BOT comment karo, poora setup DM mein aa jayega.
+
+Screens demo hain, prices example hain.
+
+#makeupartist #whatsappautomation #n8n #freelancing #computerhub
+
+PINNED COMMENT
+Follow karke BOT comment karo, bot ka poora setup DM mein aa jayega. DM na aaye to "Hi" bhejo.
+
+SOURCES (for us, not for the caption)
+Bridal prices: wedmegood.com + weddingbazaar.com listings (checked 14 Dec 2026)
+WhatsApp Business app greeting message: whatsappbusiness.com/products/business-app-features
+Meta per-message pricing: developers.facebook.com/docs/whatsapp/pricing (India utility ~₹0.115, via third-party pages; recheck)
