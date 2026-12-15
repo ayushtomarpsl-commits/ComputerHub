@@ -52,3 +52,6 @@ __pycache__/
 
 # (20 Nov 2026) SMEPay campaign: Ayush OK'd pushing its finished deliverables. The normal whitelist above still
 # applies (client/, elements/, kit .md and .mp3 stay local).
+
+# too big for GitHub (over 100 MB) - keep local only
+/output/promotions/Mayson/recordings/rec1_071820.mp4
