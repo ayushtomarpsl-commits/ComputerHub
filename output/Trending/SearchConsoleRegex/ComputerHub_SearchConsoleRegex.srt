@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:01,294
+Site pe ₹20,000 lagaye. Click 0?
+
+2
+00:00:01,314 --> 00:00:02,407
+website pe ₹20,000 lagaye
+
+3
+00:00:02,427 --> 00:00:03,654
+Google se ek enquiry nahi?
+
+4
+00:00:03,674 --> 00:00:05,289
+ho sakta hai Google aapki site
+
+5
+00:00:05,309 --> 00:00:06,800
+1,000 logon ko dikha raha ho
+
+6
+00:00:06,820 --> 00:00:07,989
+aur click koi nahi 😶
+
+7
+00:00:08,009 --> 00:00:10,548
+pakadne ke liye ek line ka code
+
+8
+00:00:10,568 --> 00:00:11,421
+aur ek fix
+
+9
+00:00:11,441 --> 00:00:12,643
+wo end mein 🔒
+
+10
+00:00:12,663 --> 00:00:14,004
+Google Search Console kholo
+
+11
+00:00:14,024 --> 00:00:14,434
+FREE hai
+
+12
+00:00:14,454 --> 00:00:15,523
+Performance mein jao
+
+13
+00:00:15,543 --> 00:00:18,444
+Impressions = kitni baar site dikhi
+
+14
+00:00:18,464 --> 00:00:19,894
+CTR = 100 mein se
+
+15
+00:00:19,914 --> 00:00:21,490
+kitno ne click kiya
+
+16
+00:00:21,510 --> 00:00:22,978
+Query pe filter lagao
+
+17
+00:00:22,998 --> 00:00:24,440
+Custom (regex) chuno
+
+18
+00:00:24,460 --> 00:00:27,697
+ye line sirf 8+ shabd wali searches dikhayegi
+
+19
+00:00:27,717 --> 00:00:30,382
+yaani log jo poora sawaal likhte hain
+
+20
+00:00:30,402 --> 00:00:32,349
+Impressions se sort karo
+
+21
+00:00:32,369 --> 00:00:35,230
+hazaaron impressions + CTR 1% se kam
+
+22
+00:00:35,250 --> 00:00:37,255
+= aapka chhupa traffic 💎
+
+23
+00:00:37,275 --> 00:00:39,871
+aksar wajah: Google page dikha raha hai
+
+24
+00:00:39,891 --> 00:00:41,559
+par jawab nazar nahi aata
+
+25
+00:00:41,579 --> 00:00:43,603
+to log scroll kar dete hain 👇
+
+26
+00:00:43,623 --> 00:00:46,027
+Fix itna simple hai ki hasi aayegi 😄
+
+27
+00:00:46,047 --> 00:00:48,305
+wahi sawaal page pe heading bana do
+
+28
+00:00:48,325 --> 00:00:50,746
+neeche pehli 2 line mein seedha jawab
+
+29
+00:00:50,766 --> 00:00:52,458
+chaho to ye list Claude ko do
+
+30
+00:00:52,478 --> 00:00:54,830
+har page ki heading + jawab likh dega 🤖
+
+31
+00:00:54,850 --> 00:00:55,696
+Us dost ko bhejo
+
+32
+00:00:55,716 --> 00:00:57,582
+jiski website pe koi aata hi nahi 📤
+
+33
+00:00:57,602 --> 00:00:58,284
+Follow karo
+
+34
+00:00:58,304 --> 00:00:59,535
+REGEX comment karo 👇
+
+35
+00:00:59,555 --> 00:01:01,120
+line + Claude prompt DM mein 📩

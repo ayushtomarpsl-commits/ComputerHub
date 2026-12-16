@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,968
+Invoice site: ₹49,800/mahina?
+
+2
+00:00:01,988 --> 00:00:03,429
+sirf bill banati hai
+
+3
+00:00:03,449 --> 00:00:05,223
+hisaab kehta hai ₹49,800
+
+4
+00:00:05,243 --> 00:00:06,903
+Calculation 20 second ki
+
+5
+00:00:06,923 --> 00:00:07,899
+par ek sawaal…
+
+6
+00:00:07,919 --> 00:00:09,360
+uske bina hisaab ZERO
+
+7
+00:00:09,380 --> 00:00:10,426
+wo end mein 🔒
+
+8
+00:00:10,446 --> 00:00:12,258
+Proof: log bill ke liye
+
+9
+00:00:12,278 --> 00:00:13,465
+paise dete hain
+
+10
+00:00:13,485 --> 00:00:14,975
+Refrens jaisi site:
+
+11
+00:00:14,995 --> 00:00:16,495
+₹5,900 saal ka plan
+
+12
+00:00:16,515 --> 00:00:17,777
+Maan lo site pe
+
+13
+00:00:17,797 --> 00:00:19,492
+mahine ke 10,000 log
+
+14
+00:00:19,512 --> 00:00:21,242
+aur maan lo sirf 2%
+
+15
+00:00:21,262 --> 00:00:23,405
+₹249 wala plan lete hain
+
+16
+00:00:23,425 --> 00:00:24,632
+matlab 200 log
+
+17
+00:00:24,652 --> 00:00:26,153
+200 × ₹249
+
+18
+00:00:26,173 --> 00:00:29,137
+= ₹49,800 har mahine!
+
+19
+00:00:29,157 --> 00:00:30,628
+Ruko ✋ ye poore paise
+
+20
+00:00:30,648 --> 00:00:32,032
+haath mein nahi aate
+
+21
+00:00:32,052 --> 00:00:33,703
+hosting, gateway 2% fees
+
+22
+00:00:33,723 --> 00:00:35,376
+aur marketing ka kharcha
+
+23
+00:00:35,396 --> 00:00:36,934
+Vyapar jaise apps FREE bhi
+
+24
+00:00:36,954 --> 00:00:38,586
+to general invoice mat banao
+
+25
+00:00:38,606 --> 00:00:40,010
+ek dhandhe ke liye banao
+
+26
+00:00:40,030 --> 00:00:41,850
+jaise tuition ya tailor ka bill
+
+27
+00:00:41,870 --> 00:00:42,819
+Ab wo sawaal 🔓
+
+28
+00:00:42,839 --> 00:00:44,581
+10,000 log aayenge kahan se?
+
+29
+00:00:44,601 --> 00:00:47,889
+Log Google pe poora sawaal likhte hain
+
+30
+00:00:47,909 --> 00:00:50,249
+har sawaal ka ek page banao
+
+31
+00:00:50,269 --> 00:00:52,090
+wahi FREE traffic hai
+
+32
+00:00:52,110 --> 00:00:53,049
+Us dost ko bhejo
+
+33
+00:00:53,069 --> 00:00:55,113
+jo har idea pe ₹50,000 sochta hai 📤
+
+34
+00:00:55,133 --> 00:00:55,756
+Follow karo
+
+35
+00:00:55,776 --> 00:00:57,002
+INVOICE comment karo 👇
+
+36
+00:00:57,022 --> 00:00:58,640
+poora hisaab + traffic plan DM mein
