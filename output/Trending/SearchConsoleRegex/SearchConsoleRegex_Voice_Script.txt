@@ -1,0 +1,31 @@
+Search Console regex reel - voice script v1 (16 Dec 2026). Reference: @buildwithakhil.ai Dg73QvHyvOW (GSC regex, CTA REGEX).
+Hooks picked: M1 (main) + T1 (trial). Facts in SearchConsoleRegex_Hooks.md (GSC Help: Custom (regex), RE2, impressions/CTR).
+Regex (tested): ^(\S+\s+){7,}\S+$   = searches with 8 or more words. The "16 months" range is NOT in the script (not confirmed).
+ONE ElevenLabs generation holds both: main lines M1-M13, then trial-only lines T1-T6.
+
+MAIN reel (small business owners with a website, bloggers). Order: M1 to M13.
+M1. Website pe ₹20,000 lagaye aur Google se ek enquiry nahi aayi?
+M2. Ho sakta hai Google aapki site hazaar logon ko dikha raha ho, aur koi click nahi kar raha.
+M3. Ise pakadne ke liye bas ek line ka code chahiye, aur ek fix jo end mein bataunga.
+M4. Google Search Console kholo. Free hai. Performance mein jao.
+M5. Impressions matlab kitni baar aapki site search mein dikhi. CTR matlab sau mein se kitno ne click kiya.
+M6. Ab Query pe filter lagao, aur Custom regex chuno.
+M7. Ye line sirf wo searches dikhayegi jinme 8 ya zyada shabd hain. Yaani log jo poora sawaal type karte hain.
+M8. Impressions se sort karo. Jahan impressions hazaaron mein hain aur CTR 1 percent se kam, wo aapka chhupa hua traffic hai.
+M9. Aksar wajah ye hoti hai: Google page dikha raha hai, par sawaal ka jawab nazar nahi aata, to log aage scroll kar dete hain.
+M10. Fix itna simple hai ki hasi aayegi. Wahi sawaal page pe heading bana do, aur neeche pehli 2 line mein seedha jawab likho.
+M11. Chaho to ye list Claude ko do, wo har page ke liye heading aur jawab likh dega.
+M12. Us dost ko bhejo jiski website pe koi aata hi nahi.
+M13. Follow karo aur REGEX comment karo. Line aur Claude ka prompt DM mein.
+
+TRIAL reel (freelancers + students learning SEO; angle = sell this 10-minute check to local shops).
+Order: T1, T2, T3, M4, M5, M6, M7, M8, T4, T5, M11, T6, M13.
+T1. Aapke shehar ki har dukaan ki website hai, par Google se customer nahi aate.
+T2. Unhe 10 minute ka ek free check dikhao, aur wahi dukaan aapka pehla client ban sakti hai. Kaise, end mein.
+T3. Pehle dukaan wale se kaho ki Search Console mein aapko user add kare.
+T4. Ab ye screen unhe dikhao: Google aapko itni baar dikha raha hai, par click nahi ho raha. Yahi screenshot aapki pitch hai.
+T5. Aur fix aap karke do. Wahi sawaal page pe heading banao, aur pehli 2 line mein seedha jawab.
+T6. Us dost ko bhejo jo freelancing shuru karna chahta hai.
+
+On screen: example numbers labelled "example" (no real client data). Show the regex line big at M6/M7.
+No ranking promise: the fix is "try karo". CTA keyword: REGEX (both reels). DM = regex line + steps + Claude prompt (guide page to make).

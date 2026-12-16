@@ -1,0 +1,48 @@
+MAIN REEL CAPTION
+Website pe paisa lagaya par Google se enquiry nahi? Ye free 10 minute ka check karo 👇
+
+Ho sakta hai Google aapki site hazaar logon ko dikha raha ho, aur koi click na kar raha ho.
+
+1️⃣ Google Search Console kholo (free), Performance mein jao
+2️⃣ Query pe filter lagao, Custom (regex) chuno
+3️⃣ Ek line paste karo jo sirf 8+ shabd wali searches dikhaye (log jo poora sawaal likhte hain)
+4️⃣ Impressions se sort karo: hazaaron impressions + CTR 1% se kam = chhupa traffic
+5️⃣ Wahi sawaal page pe heading banao, neeche pehli 2 line mein seedha jawab
+
+Chaho to list Claude ko do, wo har page ki heading aur jawab likh dega.
+Ye try karne wala fix hai, ranking ki guarantee nahi.
+
+👉 Follow karo aur REGEX comment karo. Line + Claude prompt DM mein.
+📌 Save kar lo, website pe kaam karte waqt chahiye hoga.
+
+Google Search Console tips, SEO for small business India, website traffic kaise badhaye, long tail keywords, CTR badhao, Claude SEO
+
+#seo #googlesearchconsole #smallbusiness #websitetraffic #computerhub
+
+TRIAL REEL CAPTION
+Freelancing ka pehla client: dukaan walon ko ye 10 minute ka free check dikhao 👇
+
+Har dukaan ki website hai, par Google se customer nahi aate.
+1️⃣ Dukaan wala aapko Search Console mein user add kare
+2️⃣ Performance, Query filter, Custom (regex), ek line paste
+3️⃣ Jahan impressions hazaaron mein aur CTR 1% se kam, uska screenshot lo
+4️⃣ Wahi screenshot dikhao: "Google aapko itni baar dikha raha hai, click nahi ho raha"
+5️⃣ Fix aap karke do: sawaal ki heading + pehli 2 line mein jawab
+
+👉 Follow karo aur REGEX comment karo. Line + steps DM mein.
+📤 Us dost ko bhejo jo freelancing shuru karna chahta hai.
+
+freelancing India, first client kaise laaye, SEO freelancing, Google Search Console Hindi, local business website
+
+#freelancing #seo #googlesearchconsole #sidehustleindia #computerhub
+
+PINNED COMMENT (both)
+Follow karke REGEX comment karo, line aur Claude prompt DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapki website kis kaam ki hai? Comment mein likho 👇
+
+ALT TEXT
+Google Search Console steps: Performance, Query filter, Custom regex for 8+ word searches, sort by impressions, find CTR under 1%.
+
+SOURCES (for us)
+support.google.com/webmasters/answer/7576553 (impressions, CTR, position) and answer/17011165 (Custom (regex), RE2, not case-sensitive).
+Regex ^(\S+\s+){7,}\S+$ tested on sample queries. Numbers on screen are example data. "16 months" not used (not confirmed).

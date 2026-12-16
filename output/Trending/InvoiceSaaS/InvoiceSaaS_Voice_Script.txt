@@ -1,0 +1,29 @@
+Invoice website reel - voice script v1 (16 Dec 2026). Reference: @shipnlearn Dg98zTihL50 (invoice website, ₹49,800 maths).
+Hooks picked: M1 (main) + T1 (trial). Facts in InvoiceSaaS_Hooks.md (Refrens ₹5,900/yr, Vyapar free plan, gateway 2% + GST).
+ONE ElevenLabs generation holds both: main lines M1-M12, then trial-only lines T1-T6. I cut the two reels from it.
+
+MAIN reel (students + job people who want side income). Order: M1 to M12.
+M1. Ek website jo sirf bill banati hai, aur hisaab kehta hai ₹49,800 har mahine.
+M2. Calculation 20 second ki hai. Par ek sawaal hai jiske bina ye poora hisaab zero hai. Wo end mein.
+M3. Pehle proof ki log bill ke liye paise dete hain. Refrens jaisi invoice website ka plan ₹5,900 saal ka hai.
+M4. Ab maan lo aapki site pe mahine ke 10,000 log aate hain.
+M5. Aur maan lo unme se sirf 2 percent, ₹249 wala plan lete hain. Matlab 200 log.
+M6. 200 guna 249, yaani ₹49,800 har mahine!
+M7. Ruko. Ye poore paise haath mein nahi aate. Hosting, payment gateway ki 2% fees, aur marketing ka kharcha isi mein se jaata hai.
+M8. Aur Vyapar jaise apps free plan bhi dete hain. To general invoice mat banao. Ek dhandhe ke liye banao, jaise tuition ya tailor ka bill.
+M9. Ab wo sawaal. 10,000 log aayenge kahan se?
+M10. Log Google pe poora sawaal type karte hain, jaise "tuition fees ki receipt kaise banaye". Har aise sawaal ka ek page banao. Wahi free traffic hai.
+M11. Us dost ko bhejo jo har idea pe ₹50,000 sochta hai.
+M12. Follow karo aur INVOICE comment karo. Poora hisaab aur traffic plan DM mein.
+
+TRIAL reel (people tired of "passive income" reels; angle = reality check, kharcha kaat ke).
+Order: T1, T2, M3, M4, M5, M6, T3, T4, M10, T5, T6, M12.
+T1. ₹50,000 passive income wali reels dekhi hain? Aaj main hisaab poora karta hoon, kharcha kaat ke.
+T2. Example: ek invoice website. Sach mein kab bachta hai, wo end mein.
+T3. Ab wo hissa jo ye reels chhod deti hain. Har payment pe gateway 2% plus GST kaat-ta hai. Hosting aur domain ka kharcha alag.
+T4. Aur nayi site pe pehle din koi nahi aata. 10,000 log apne aap nahi aate.
+T5. To ye passive income tab banti hai, jab aap mahino tak aise page likhte ho.
+T6. Us dost ko bhejo jo har ₹50,000 wali reel pe yakeen kar leta hai.
+
+On screen: "maan lo" tag on 10,000 visitors, 2% and ₹249. Refrens price card dated Dec 2026 (+ GST).
+CTA keyword: INVOICE (both reels). DM = cost sheet + "sawaal wale pages" traffic plan (guide page to make).

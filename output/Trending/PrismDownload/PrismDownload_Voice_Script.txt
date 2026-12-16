@@ -1,0 +1,33 @@
+Prism download app reel - voice script v1 (16 Dec 2026). Reference: @softwaresolved Dg8Aa1mv484 (Chrome 4:17 vs free app 0:17).
+Hooks picked: M1 (main) + T1 (trial). Facts in PrismDownload_Hooks.md (GitHub FortoGraphy/prism-download-manager, README
+benchmarks, IDM ₹1,080/yr and ₹2,270 lifetime). Name "Prism" only at the END (the comments on the ref all ask for the name).
+ONE ElevenLabs generation holds both: main lines M1-M13, then trial-only lines T1-T7.
+
+MAIN reel (students, gamers, anyone who downloads big files on a PC). Order: M1 to M13.
+M1. IDM ka lifetime licence ₹2,270 ka hai.
+M2. Wahi kaam ab ek FREE app karti hai, ek file ko 32 connection se kheench ke.
+M3. Par ek jagah ye speed bilkul nahi badhati. Wo end mein.
+M4. Same 1 GB file. Ek connection wale download ko 4 minute 16 second lage. Is app ko 17 second.
+M5. Kyun? Bahut se server har connection ki speed baandh dete hain. Browser ek hi connection kholta hai. Ye app 32 kholti hai.
+M6. Light gayi ya laptop band hua, to download wahin se shuru hota hai jahan ruka tha.
+M7. Chrome extension hai, to link pe click karte hi download isme aa jaata hai.
+M8. Koi ad nahi, koi account nahi. Windows, Mac aur Linux, teeno pe.
+M9. Ab wo jagah. Agar aapka WiFi hi slow hai, to ye kuch nahi badalti. Inke apne test mein, normal 200 Mbps line pe speed same rahi.
+M10. Naam hai Prism. GitHub pe open source, FortoGraphy ne banaya hai.
+M11. Pehli baar Windows warning dega, kyunki installer signed nahi hai. More info, phir Run anyway.
+M12. Us dost ko bhejo jo abhi bhi IDM ka crack dhundta hai.
+M13. Follow karo aur DOWNLOAD comment karo. Link DM mein.
+
+TRIAL reel (hotspot / mobile-data users, power cuts; angle = resume, not speed).
+Order: T1, T2, T3, T4, T5, M7, M8, T7, M10, M11, T6, M13.
+T1. Hotspot pe 3 GB ka download, 90 percent pe light gayi, aur file phir zero se?
+T2. Matlab data pack ka 3 GB dobara jalega. Ek free app hai jo wahin se shuru karti hai jahan ruki thi. Naam end mein.
+T3. Ye app download ko saath-saath disk pe save karti jaati hai. Light jaaye, laptop band ho, ya cable nikle, wapas aake wahin se resume.
+T4. Aur resume se pehle check karti hai ki server pe file badli to nahi.
+T5. Bonus: jo server har connection ki speed baandhte hain, wahan ye 32 connection kholti hai. Inke test mein 4 minute ka download 17 second mein.
+T6. Us dost ko bhejo jiska download har baar 99 percent pe atakta hai.
+T7. Ek baat saaf: slow WiFi ko ye tez nahi karti.
+
+On screen: benchmark card labelled "Prism ka apna test: 1 GB, server ne har connection ki speed 4 MB/s pe roki".
+Say/show "sirf wahi file download karo jiska haq ho". Credit: FortoGraphy, MIT licence.
+CTA keyword: DOWNLOAD (both reels). DM = GitHub releases + Chrome Web Store link + Windows "Run anyway" steps.
