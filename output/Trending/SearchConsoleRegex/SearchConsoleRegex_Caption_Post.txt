@@ -1,0 +1,29 @@
+SEARCH CONSOLE REGEX (MAIN REEL): ComputerHub_SearchConsoleRegex.mp4
+
+CAPTION
+Website pe paisa lagaya par Google se enquiry nahi? Ye free 10 minute ka check karo 👇
+
+Ho sakta hai Google aapki site hazaar logon ko dikha raha ho, aur koi click na kar raha ho.
+
+1️⃣ Google Search Console kholo (free), Performance mein jao
+2️⃣ Query pe filter lagao, Custom (regex) chuno
+3️⃣ Ek line paste karo jo sirf 8+ shabd wali searches dikhaye (log jo poora sawaal likhte hain)
+4️⃣ Impressions se sort karo: hazaaron impressions + CTR 1% se kam = chhupa traffic
+5️⃣ Wahi sawaal page pe heading banao, neeche pehli 2 line mein seedha jawab
+
+Chaho to list Claude ko do, wo har page ki heading aur jawab likh dega.
+Ye try karne wala fix hai, ranking ki guarantee nahi.
+
+👉 Follow karo aur REGEX comment karo. Line + Claude prompt DM mein.
+📌 Save kar lo, website pe kaam karte waqt chahiye hoga.
+
+Google Search Console tips, SEO for small business India, website traffic kaise badhaye, long tail keywords, CTR badhao, Claude SEO
+
+#seo #googlesearchconsole #smallbusiness #websitetraffic #computerhub
+
+PINNED COMMENT
+Follow karke REGEX comment karo, line aur Claude prompt DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapki website kis kaam ki hai? Comment mein likho 👇
+
+ALT TEXT
+Google Search Console steps: Performance, Query filter, Custom regex for 8+ word searches, sort by impressions, find CTR under 1%.
