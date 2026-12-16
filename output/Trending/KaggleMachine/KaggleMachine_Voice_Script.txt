@@ -1,0 +1,18 @@
+Kaggle Machine reel - voice script v1 (16 Dec 2026). Reference: @ritikk.builds Dg5eqYyhk7o (Kaggle free TPU, CTA MACHINE).
+Facts from kaggle.com/docs/notebooks and kaggle.com/docs/tpu (checked 16 Dec 2026).
+Normal version = H1. Trial version = H2 as line 1, rest same.
+
+H1 (normal): Google aapko 330 GB RAM wali machine free mein de raha hai, aur laptop ka saara heavy kaam ab uspe chalega.
+H2 (trial):  Laptop 8 GB RAM pe hang hota hai? Google ki 330 GB RAM wali machine free mein chalti hai, seedha browser mein.
+
+2. Koi card nahi chahiye. Kaggle ke docs mein likha hai: 96 CPU cores aur 330 GB RAM.
+3. Cloud pe aisi machine ka kiraya lagbhag ₹400 ghanta hai. Aapko ek rupaya nahi dena.
+4. Ek limit bhi hai jo log nahi batate. Wo end mein.
+5. Kaggle pe Google account se sign in karo, aur phone number verify kar lo.
+6. Create mein New Notebook kholo.
+7. Settings mein Accelerator pe jao aur TPU chuno. Wahin do free T4 GPU bhi milte hain.
+8. Ab AI model train karo, ya wo bada data chalao jo laptop pe hang ho jaata hai.
+9. Aur 20 GB ka working folder apne aap save hota hai.
+10. Ab wo limit. Har hafte 20 ghante TPU milta hai, aur ek session 9 ghante tak chalta hai.
+11. Jis dost ka laptop hang hota hai, use ye reel bhejo.
+12. Follow karo aur MACHINE comment karo. Poora setup DM mein.
