@@ -1,0 +1,14 @@
+LinkedIn Clients reel - cover image prompt for ChatGPT (15 Dec 2026)
+
+Create a vertical Instagram Reel cover, 9:16 (1080x1920). Keep all text and the main object inside the middle 3:4 area, because Instagram crops the grid view to 3:4.
+
+Style: clean, bold, high contrast. Dark navy background with a soft blue glow in the middle. Flat 3D look, sharp and modern, like a premium tech creator thumbnail. No clutter, no small text.
+
+Center: a big glossy blue "in" app badge (LinkedIn style) tilted slightly. Next to it, a white price tag with "₹8,000/month" written on it, and a thick red cross over the price tag. Below them, an orange chat bubble with a small sparkle icon (Claude style) and a green "FREE" sticker on it. Around the badge, 3 small floating post cards with short lines like "website banwani hai" and "developer chahiye", each with a green tick.
+
+Text on the image (spell it exactly like this, in Hindi-English):
+Top line, huge white bold letters: "₹8,000 WALA TOOL?"
+Second line, yellow bold letters inside a dark box: "Claude se FREE"
+Small line near the bottom of the safe area: "LinkedIn se clients"
+
+Rules: only the text above, no other words. Fonts thick and easy to read on a phone. No people, no real faces, no watermark. Leave a clean empty space at the very bottom for the handle "@computer__hub" (I will add it myself).

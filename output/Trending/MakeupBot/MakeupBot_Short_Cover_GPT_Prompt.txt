@@ -1,0 +1,14 @@
+PROMPT FOR CHATGPT (image generation) - Makeup bot SHORT reel cover (hook S2, less text)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo of a young Indian makeup artist (woman, about 25) asleep at her studio table at night, head on her arm, makeup brush still in her hand, ring light dim. A phone lies next to her with a lit screen showing a chat bubble with a clock "11:02 PM" and a red "MISSED" stamp. Soft warm light, background blurred.
+
+TEXT (only these 3 items, spelled exactly):
+1. Top headline, huge bold rounded font (like Poppins ExtraBold), 3 lines, centered: "RAAT" and "KA DM" in dark charcoal #14161C, "11 BAJE" in bridal pink #E0457B.
+2. CTA pill under the headline: WhatsApp green #25D366, white bold text: "Comment BOT 👇"
+3. Tiny white pill near the bottom of the safe zone: "@computer__hub"
+
+STYLE: cream #F3EFE6 behind the headline fading into the photo, clean, high contrast, lots of empty space. No other words, no logos (no WhatsApp or Meta logo), no watermark. SAFE ZONE: everything important inside the center 1080 x 1350 area (y = 285 to 1635); nothing important in the top 250 px or bottom 300 px. Must read clearly as a small thumbnail.
+
+FOLLOW-UP IF TEXT IS WRONG: "Keep the same image. Fix the text exactly: 'RAAT 11 BAJE KA DM' (11 BAJE in pink), green pill 'Comment BOT 👇', tag '@computer__hub', stamp 'MISSED'. Remove other words. Change nothing else."

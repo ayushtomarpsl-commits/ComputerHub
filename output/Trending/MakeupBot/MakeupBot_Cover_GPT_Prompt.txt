@@ -1,0 +1,27 @@
+PROMPT FOR CHATGPT (image generation) - Makeup artist WhatsApp bot reel cover (v2: less text, clear CTA, 15 Dec 2026)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo of a young Indian makeup artist (woman, about 25, simple kurta, makeup brush in one hand) in her studio at night, lit by a warm ring light. She looks at her phone with a shocked face, other hand on her cheek. The phone screen faces the camera and shows a chat bubble with a red "MISSED" stamp on it. A pink price tag with "₹15,000" flies away from the phone with motion lines. Background: ring-light mirror, makeup palettes, a bridal lehenga on a hanger, all softly blurred. She sits in the lower-middle of the frame.
+
+TEXT (only these 3 items, spelled exactly like this):
+1. Top headline, huge bold rounded font (like Poppins ExtraBold), 2 lines, centered:
+   "1 DM MISS" in dark charcoal #14161C
+   "₹15,000 GAYE" in bridal pink #E0457B
+2. CTA button just under the headline: a rounded WhatsApp-green pill (#25D366), white bold text: "Comment BOT 👇"
+3. Tiny white pill near the bottom of the safe zone, dark text: "@computer__hub"
+
+STYLE:
+- Soft cream (#F3EFE6) at the top behind the headline, fading into the photo. Clean, high contrast, lots of empty space.
+- Pink and green are the only accent colours.
+- No other words anywhere. The chat bubble on the phone has no readable text, only the "MISSED" stamp and the price tag "₹15,000".
+- SAFE ZONE: keep the headline, CTA pill, her face, the phone and the price tag inside the center 1080 x 1350 area (y = 285 to y = 1635). Instagram crops to 4:5 in the feed and 3:4 on the grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- No logos (no WhatsApp, Meta or brand logos), no watermark.
+- Must read clearly as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image. Fix the text exactly: '1 DM MISS', '₹15,000 GAYE' (pink), green button 'Comment BOT 👇', small tag '@computer__hub', price tag '₹15,000', stamp 'MISSED'. Remove any other words. Change nothing else."
+
+IF IT LOOKS BUSY ON A PHONE:
+"Make the background more blurred and the headline bigger. Remove the lehenga and keep only the ring light."

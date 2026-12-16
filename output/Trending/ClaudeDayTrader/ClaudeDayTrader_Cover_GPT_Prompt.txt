@@ -1,0 +1,31 @@
+PROMPT FOR CHATGPT (image generation) - Claude Day Trader reel cover
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian man (about 22-28, casual t-shirt) sitting at a desk at night, holding his phone and looking at it with a worried, shocked face: eyebrows up, mouth slightly open, other hand on his head. The phone screen shows a simple stock chart line falling sharply in red, with a red "-₹1,17,000" under it. A laptop glows softly behind him. Warm desk lamp light, background a slightly blurred Indian bedroom. He sits in the middle-lower part of the frame.
+
+FLOATING OBJECT: A shiny gold coin spinning in the air next to his phone, slightly tilted, with motion lines, as if someone just flipped it.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark charcoal #14161C, with "88 KA LOSS" in bright red #E5322D):
+Line 1: "100 MEIN SE"
+Line 2: "88 KA LOSS"
+
+SECOND LINE (under the headline, inside a dark charcoal pill badge #14161C with white text):
+"Claude bachayega?"
+
+SMALL TAG (just under the badge, small, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light cream background (#F3EFE6) behind the headline area, blending into the photo below. Clean, modern, high contrast, no clutter.
+- Red and Claude-orange (#D97757) as accent colours only.
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- SAFE ZONE: keep the headline, badge, face, phone and coin inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635), because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- No watermark. No real logos: no Claude, Anthropic, NSE, BSE, Zerodha, Groww or any brand logo. No real app screens.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline '100 MEIN SE' and '88 KA LOSS' (red), dark badge 'Claude bachayega?', tag '@computer__hub', phone text '-₹1,17,000'. Keep everything inside the center 1080 x 1350 area. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Make the man and the phone smaller, move them up into the center, and make the headline bigger. Keep the same text."

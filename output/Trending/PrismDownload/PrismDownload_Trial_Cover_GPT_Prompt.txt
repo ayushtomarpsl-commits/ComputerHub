@@ -1,0 +1,35 @@
+PROMPT FOR CHATGPT (image generation) - Prism free download app (TRIAL reel) cover (ComputerHub_PrismDownload_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian student (about 18-24) in a dark room during a power cut, lit only by
+his phone torch, holding his head with both hands in frustration. His laptop screen shows a download bar stuck at "90%"
+in red. A phone next to the laptop shows a mobile hotspot icon. A small yellow lightning bolt icon floats above the laptop.
+Background a slightly blurred Indian hostel room, mostly dark.
+He sits in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"90% pe toota?"
+
+LABEL (under the headline, red #DC2626 rounded rectangle tilted a little, white bold text): "Data gaya"
+
+SMALL LINE (under the label, emerald green #059669, medium size): "Free app: wahin se resume"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey-blue background (#F2F5F9) behind the headline area, fading into the dark photo below. High contrast.
+- Red (#DC2626) and emerald green (#059669) as accent colours only.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no IDM, Prism, GitHub, Windows, Chrome or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline '90% pe toota?', red label 'Data gaya', green line
+'Free app: wahin se resume', screen bar '90%', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Make the student and the laptop smaller, move them up into the center, make the headline bigger. Keep the same text."

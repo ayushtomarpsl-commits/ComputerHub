@@ -1,0 +1,34 @@
+PROMPT FOR CHATGPT (image generation) - Search Console regex (TRIAL reel) cover (ComputerHub_SearchConsoleRegex_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian freelancer (about 20-26, casual t-shirt, laptop bag) standing at the
+counter of a small local shop, showing his laptop screen to the smiling shop owner (about 40-50). The laptop screen
+shows a simple chart with a tall purple bar labelled "1,240" and a tiny orange bar labelled "0.2%". The two of them are
+about to shake hands. Warm daylight, background a slightly blurred Indian market street.
+They stand in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+Line 1: "10 minute ka"
+Line 2: "free audit"
+
+LABEL (under the headline, green #16A34A rounded rectangle tilted a little, white bold text): "= pehla client"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- White background with a very light grey grid (like graph paper) behind the headline area, blending into the photo below.
+- Green (#16A34A) and blue (#1A73E8) as accent colours only.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no Google, Search Console, Claude, WhatsApp or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline '10 minute ka' / 'free audit', green label '= pehla client',
+screen bars '1,240' and '0.2%', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Make the two people smaller, move them up into the center, make the headline bigger. Keep the same text."

@@ -1,5 +1,6 @@
 # ONLY finished deliverables inside output/ go to GitHub (Ayush's rule, updated 2026-11-13):
 #   final video (.mp4) · cover image (.png/.jpg) · caption · transcript / voice script (.txt) · subtitles (.srt)
+#   · cover image prompts (*Cover*Prompt*.txt, *Captions_and_Cover_Prompts*.md; added 16 Dec 2026 at Ayush's request)
 # Research, elements, frames, work files, source code, docs, link page etc. stay local only.
 
 # 1) nothing at the repo root except output/
@@ -20,6 +21,8 @@
 !/output/**/*[Tt]ranscript*.md
 !/output/**/*[Cc]aption*.txt
 !/output/**/*Post_Kit*.md
+!/output/**/*Cover*Prompt*.txt
+!/output/**/*Captions_and_Cover_Prompts*.md
 
 # 3) ...but never these (later lines win)
 /output/**/*draft*

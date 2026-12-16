@@ -1,0 +1,37 @@
+PROMPT FOR CHATGPT (image generation) - Invoice website (MAIN reel) cover (ComputerHub_InvoiceSaaS.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian man (about 22-28, casual shirt) at a small desk, looking at his laptop
+with a surprised, curious face: eyebrows up, half smile, one hand on his chin. The laptop screen shows a simple white
+invoice page with a green "Total" line. Floating next to the laptop: a white paper invoice slightly tilted, with a few
+Indian rupee coins and a small green arrow going up. Warm daylight, background a slightly blurred Indian home office.
+He sits in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+Line 1: "Bill banane wali"
+Line 2: "website se"
+
+BIG NUMBER (under the headline, inside a white rounded box with a thick green #16A34A border, green text, the largest
+text on the cover): "₹49,800"
+
+SMALL LINE (just under the box, dark navy, medium size): "har mahine?"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light cream background (#F6F1E7) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Green (#16A34A) as the only accent colour.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no Refrens, Vyapar, Razorpay, Google or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'Bill banane wali' / 'website se', green box '₹49,800',
+small line 'har mahine?', tag '@computer__hub'. Keep everything inside the center 1080 x 1350 area. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Make the man and the laptop smaller, move them up into the center, and make the ₹49,800 box bigger. Keep the same text."

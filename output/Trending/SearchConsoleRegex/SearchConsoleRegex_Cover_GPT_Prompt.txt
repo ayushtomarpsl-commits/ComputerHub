@@ -1,0 +1,35 @@
+PROMPT FOR CHATGPT (image generation) - Search Console regex (MAIN reel) cover (ComputerHub_SearchConsoleRegex.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian shop owner (about 25-35, simple shirt) standing at the counter of a
+small shop, staring at his phone with a confused, disappointed face: eyebrows together, one hand on his hip. The phone
+screen shows a simple website card with a big "0" in red and the word "enquiries". Behind him, slightly blurred, shelves
+of a small Indian shop. A big magnifying glass floats next to the phone, as if someone is about to check the problem.
+He stands in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D,
+with "0?" in red #DC2626):
+Line 1: "Website pe ₹20,000."
+Line 2: "Click 0?"
+
+LABEL (under the headline, Google-blue #1A73E8 rounded rectangle, white bold text): "1 line ka free check"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- White background with a very light grey grid (like graph paper) behind the headline area, blending into the photo below.
+- Blue (#1A73E8) as the main accent, red only for "0?" and the "0" on the phone.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no Google, Search Console, Claude, WhatsApp or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'Website pe ₹20,000.' / 'Click 0?' ('0?' in red),
+blue label '1 line ka free check', phone '0 enquiries', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the magnifying glass, make the man smaller and move him up into the center, make the headline bigger."

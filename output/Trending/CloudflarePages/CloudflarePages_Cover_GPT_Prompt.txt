@@ -1,0 +1,28 @@
+PROMPT FOR CHATGPT (image generation) - Cloudflare Pages reel cover
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian small business owner (about 25-30, casual shirt) sitting at a desk, looking at a laptop screen with a shocked face: eyebrows up, mouth slightly open, one hand on his forehead. Warm, bright daylight, soft background of a small Indian office or shop, slightly blurred. He sits in the lower half of the frame.
+
+ON THE LAPTOP / FLOATING NEXT TO IT: A clean white "Hosting invoice" card. Row 1: "Starter plan  ₹69/mo" with a red line striking it out. Row 2 in bold red: "Renews at ₹289/mo". Bottom row, big and red: "₹3,468 / saal". Do NOT show any real company logo or brand name on the invoice.
+
+MAIN HEADLINE (top third, very large, bold rounded sans-serif like Poppins ExtraBold, dark charcoal #1F1F1F with the amount in bright orange #FF6B1A):
+Line 1: "HAR SAAL ₹3,468"
+Line 2: "HOSTING BILL?"
+
+SECOND LINE (smaller, under the headline, inside a green pill badge #1F8A4C with white text):
+"Hamara bill: ₹0"
+
+SMALL TAG (bottom center, small, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light cream background (#F4EFE6) behind the headline area, clean and modern, high contrast, no clutter.
+- Orange and green as accent colours only.
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- Keep the headline and the invoice inside the CENTER 1080 x 1350 area, because Instagram crops the cover to 4:5 on the profile grid.
+- Nothing important in the top 150 px or the bottom 250 px.
+- No watermark, no logos of Hostinger, Cloudflare, GitHub or any brand, no extra icons with text.
+- Sharp, eye-catching, looks good as a small thumbnail.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'HAR SAAL ₹3,468' and 'HOSTING BILL?', green badge 'Hamara bill: ₹0', invoice rows '₹69/mo' (struck out), 'Renews at ₹289/mo', '₹3,468 / saal'. Change nothing else."

@@ -1,0 +1,11 @@
+Create a vertical Instagram Reel cover, 9:16 (1080x1920). Keep all text and the main objects inside the middle 3:4 area, because Instagram crops the grid view to 3:4.
+
+Style: clean, bold, high contrast. Bright royal blue gradient background. Flat 3D look, sharp and modern, like a premium tech creator thumbnail. No clutter, no small text.
+
+Center: five glossy rounded tiles arranged in two rows (three on top, two below), labelled "SEO", "GEO", "AEO", "AIO", "SXO", each in a different colour (blue, purple, green, orange, red). Under them, a white AI chat answer card with a magnifying glass, showing one highlighted line that looks like a website source link with a green tick.
+
+Text on the image (spell it exactly like this, in Hindi-English):
+Top, huge white bold letters inside a white box with dark text: "WHAT IS SEO, GEO, AEO, AIO, SXO?"
+Below the tiles, dark bold letters inside a bright yellow box: "ChatGPT aapka naam leta hai?"
+
+Rules: only the text above and the five tile labels, no other words. Thick fonts, easy to read on a phone. No people, no faces, no watermark. Leave clean empty space at the very bottom for the handle "@computer__hub" (I will add it myself).

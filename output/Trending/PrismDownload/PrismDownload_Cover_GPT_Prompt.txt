@@ -1,0 +1,35 @@
+PROMPT FOR CHATGPT (image generation) - Prism free download app (MAIN reel) cover (ComputerHub_PrismDownload.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian man (about 20-26, gaming t-shirt) at a desk at night, leaning back
+from his laptop with a shocked, happy face: mouth open, both hands up. On the laptop screen: two simple download bars,
+the top one red and almost empty with "4:16", the bottom one green and full with "0:17". Thin glowing green lines stream
+into the laptop like fast data. Cool blue-white room light, background a slightly blurred Indian bedroom.
+He sits in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"IDM ₹2,270?"
+
+LABEL (under the headline, emerald green #059669 rounded rectangle tilted a little, white bold text): "FREE app"
+
+SMALL LINE (under the label, dark navy with "0:17" in green): "4:16 → 0:17"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey-blue background (#F2F5F9) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Emerald green (#059669) as the main accent, red only for the slow bar.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no IDM, Prism, GitHub, Windows, Chrome or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'IDM ₹2,270?', green label 'FREE app', line '4:16 → 0:17',
+screen bars '4:16' (red) and '0:17' (green), tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the green data lines, make the man smaller and move him up into the center, make the headline bigger."

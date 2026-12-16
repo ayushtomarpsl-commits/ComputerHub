@@ -1,0 +1,12 @@
+Create a vertical Instagram Reel cover, 9:16 (1080x1920). Keep all text and the main objects inside the middle 3:4 area, because Instagram crops the grid view to 3:4.
+
+Style: dark navy blue background with a soft blue glow in the center. Flat 3D look, sharp and premium, like a top tech creator thumbnail. High contrast, no clutter, no small text.
+
+Center: a big glowing computer RAM stick, tilted slightly, with "330 GB" written on it in bright blue, and gold pins at the bottom. Behind it, a glowing green-bordered processor chip labelled "TPU". At the lower left, a small old laptop with a red "Not responding" spinner on its screen, looking tired next to the big RAM stick.
+
+Text on the image (spell it exactly like this, in Hindi-English):
+Top, huge white bold letters: "Google ki 330 GB machine"
+A bright yellow sticker tilted a little, with dark bold letters: "FREE"
+Bottom of the safe area, white bold letters: "Laptop hang? Browser mein chalao"
+
+Rules: only the text above (and "330 GB", "TPU", "Not responding" on the objects), no other words. Thick fonts, easy to read on a phone. No people, no faces, no logos, no watermark. Leave clean empty space at the very bottom for the handle "@computer__hub" (I will add it myself).

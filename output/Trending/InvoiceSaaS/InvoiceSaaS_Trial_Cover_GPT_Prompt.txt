@@ -1,0 +1,34 @@
+PROMPT FOR CHATGPT (image generation) - Invoice website (TRIAL reel) cover (ComputerHub_InvoiceSaaS_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian man (about 22-28, hoodie) holding his phone and raising one eyebrow,
+not convinced, slight smirk, like he just saw a too-good-to-be-true reel. The phone screen shows a glossy yellow-orange
+card with "₹50,000" on it. In his other hand: a big pair of scissors about to cut that card. Small paper tags fall out of
+the card with the words "Gateway 2%", "Hosting", "Marketing". Soft daylight, background a slightly blurred Indian bedroom.
+He sits in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+Line 1: "₹50K passive"
+Line 2: "income?"
+
+LABEL (under the headline, red #DC2626 rounded rectangle tilted a little, white bold text): "Hisaab dekho"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light cream background (#F6F1E7) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Red (#DC2626) and yellow-orange (#FFB547) as accent colours only.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos or real app screens: no Instagram, YouTube, Google or any brand logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline '₹50K passive' / 'income?', red label 'Hisaab dekho',
+tags 'Gateway 2%', 'Hosting', 'Marketing', phone card '₹50,000', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the falling paper tags, make the man smaller and move him up into the center, make the headline bigger."
