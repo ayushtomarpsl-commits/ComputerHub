@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:01,258
+10 minute ka audit. Client ready 🤝
+
+2
+00:00:01,278 --> 00:00:02,253
+har dukaan ki website hai
+
+3
+00:00:02,273 --> 00:00:03,612
+par Google se customer nahi aate
+
+4
+00:00:03,632 --> 00:00:05,798
+unhe 10 minute ka free check dikhao
+
+5
+00:00:05,818 --> 00:00:08,144
+wahi dukaan pehla client ban sakti hai
+
+6
+00:00:08,164 --> 00:00:09,316
+kaise, end mein 🔒
+
+7
+00:00:09,336 --> 00:00:10,723
+pehle dukaan wale se kaho
+
+8
+00:00:10,743 --> 00:00:12,911
+Search Console mein aapko user add kare
+
+9
+00:00:12,931 --> 00:00:14,272
+Google Search Console kholo
+
+10
+00:00:14,292 --> 00:00:14,702
+FREE hai
+
+11
+00:00:14,722 --> 00:00:15,791
+Performance mein jao
+
+12
+00:00:15,811 --> 00:00:18,712
+Impressions = kitni baar site dikhi
+
+13
+00:00:18,732 --> 00:00:20,163
+CTR = 100 mein se
+
+14
+00:00:20,183 --> 00:00:21,758
+kitno ne click kiya
+
+15
+00:00:21,778 --> 00:00:23,246
+Query pe filter lagao
+
+16
+00:00:23,266 --> 00:00:24,709
+Custom (regex) chuno
+
+17
+00:00:24,729 --> 00:00:27,966
+ye line sirf 8+ shabd wali searches dikhayegi
+
+18
+00:00:27,986 --> 00:00:30,651
+yaani log jo poora sawaal likhte hain
+
+19
+00:00:30,671 --> 00:00:32,618
+Impressions se sort karo
+
+20
+00:00:32,638 --> 00:00:35,498
+hazaaron impressions + CTR 1% se kam
+
+21
+00:00:35,518 --> 00:00:37,521
+= aapka chhupa traffic 💎
+
+22
+00:00:37,541 --> 00:00:38,935
+ab ye screen unhe dikhao
+
+23
+00:00:38,955 --> 00:00:40,719
+Google itni baar dikha raha hai
+
+24
+00:00:40,739 --> 00:00:42,001
+par click nahi ho raha
+
+25
+00:00:42,021 --> 00:00:43,916
+yahi screenshot aapki pitch hai 📸
+
+26
+00:00:43,936 --> 00:00:45,559
+aur fix aap karke do
+
+27
+00:00:45,579 --> 00:00:46,951
+sawaal ki heading
+
+28
+00:00:46,971 --> 00:00:49,467
+pehli 2 line mein seedha jawab ✅
+
+29
+00:00:49,487 --> 00:00:51,179
+chaho to ye list Claude ko do
+
+30
+00:00:51,199 --> 00:00:53,482
+har page ki heading + jawab likh dega 🤖
+
+31
+00:00:53,502 --> 00:00:54,279
+Us dost ko bhejo
+
+32
+00:00:54,299 --> 00:00:56,139
+jo freelancing shuru karna chahta hai 📤
+
+33
+00:00:56,159 --> 00:00:56,841
+Follow karo
+
+34
+00:00:56,861 --> 00:00:58,092
+REGEX comment karo 👇
+
+35
+00:00:58,112 --> 00:00:59,670
+line + Claude prompt DM mein 📩
