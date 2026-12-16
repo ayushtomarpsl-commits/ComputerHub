@@ -1,0 +1,31 @@
+CAPTION
+Google ki 330 GB RAM wali machine free mein? Kaggle pe laptop ka heavy kaam browser mein chalao 👇
+
+Kaggle ke docs ke hisaab se TPU VM mein 96 CPU cores aur 330 GB RAM hai. Card nahi chahiye.
+
+1️⃣ Kaggle pe Google account se sign in karo, phone verify karo
+2️⃣ Create mein New Notebook kholo
+3️⃣ Settings mein Accelerator, phir TPU chuno (ya 2 free T4 GPU)
+4️⃣ AI model train karo ya wo bada data chalao jo laptop pe hang hota hai
+5️⃣ /kaggle/working mein 20 GB apne aap save hota hai
+
+⚠️ Limit: TPU har hafte 20 ghante, ek session 9 ghante tak.
+
+👉 Follow karo aur MACHINE comment karo. Poora setup DM mein aa jayega.
+📌 Save kar lo, agli baar laptop hang ho to kaam aayega.
+
+Kaggle free TPU, free GPU for AI, free cloud computer India, laptop hang fix, AI model train free, Kaggle notebook Hindi
+
+#kaggle #freegpu #aitools #machinelearning #computerhub
+
+PINNED COMMENT
+Follow karke MACHINE comment karo, poora setup DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapke laptop mein kitni RAM hai? Comment mein likho 👇
+
+ALT TEXT
+How to use Kaggle's free TPU and GPU notebooks in the browser: sign in, verify phone, new notebook, Settings, Accelerator, TPU.
+
+SOURCES (for us)
+kaggle.com/docs/notebooks: TPU 1VM 96 CPU cores, 330 GB RAM; 12 h CPU/GPU, 9 h TPU sessions; 20 GB auto-saved /kaggle/working.
+kaggle.com/docs/tpu: up to 20 hours per week of TPU, 9 h per session. Checked 16 Dec 2026.
+AWS m5.24xlarge (96 vCPU, 384 GiB) on-demand $4.608/hr us-east-1, about ₹400 an hour.

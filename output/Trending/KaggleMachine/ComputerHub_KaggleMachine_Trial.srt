@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:02,010
+Laptop 8 GB pe hang?
+
+2
+00:00:02,030 --> 00:00:04,210
+Google ki 330 GB RAM machine
+
+3
+00:00:04,230 --> 00:00:06,240
+FREE, seedha browser mein
+
+4
+00:00:06,260 --> 00:00:07,580
+Koi card nahi chahiye
+
+5
+00:00:07,600 --> 00:00:09,180
+Kaggle docs mein likha hai
+
+6
+00:00:09,200 --> 00:00:10,540
+96 CPU cores
+
+7
+00:00:10,560 --> 00:00:11,260
+aur 330 GB RAM
+
+8
+00:00:11,280 --> 00:00:13,120
+Cloud pe aisi machine ka kiraya
+
+9
+00:00:13,140 --> 00:00:14,470
+lagbhag ₹400 ghanta
+
+10
+00:00:14,490 --> 00:00:15,900
+Aapko ₹0 😎
+
+11
+00:00:15,920 --> 00:00:18,050
+Ek limit bhi hai…
+
+12
+00:00:18,070 --> 00:00:18,680
+wo end mein 🔒
+
+13
+00:00:18,700 --> 00:00:20,590
+Google account se sign in
+
+14
+00:00:20,610 --> 00:00:21,810
+phone number verify karo
+
+15
+00:00:21,830 --> 00:00:22,520
+Create mein
+
+16
+00:00:22,540 --> 00:00:23,430
+New Notebook kholo
+
+17
+00:00:23,450 --> 00:00:25,080
+Settings mein Accelerator
+
+18
+00:00:25,100 --> 00:00:26,010
+TPU chuno
+
+19
+00:00:26,030 --> 00:00:28,480
+2 free T4 GPU bhi
+
+20
+00:00:28,500 --> 00:00:30,140
+AI model train karo
+
+21
+00:00:30,160 --> 00:00:31,480
+ya wo bada data
+
+22
+00:00:31,500 --> 00:00:32,800
+jo laptop pe hang hota hai
+
+23
+00:00:32,820 --> 00:00:34,820
+20 GB ka working folder
+
+24
+00:00:34,840 --> 00:00:35,640
+apne aap save ✅
+
+25
+00:00:35,660 --> 00:00:36,840
+Ab wo limit 🔓
+
+26
+00:00:36,860 --> 00:00:39,210
+20 ghante har hafte TPU
+
+27
+00:00:39,230 --> 00:00:40,900
+ek session 9 ghante tak
+
+28
+00:00:40,920 --> 00:00:42,840
+Jis dost ka laptop hang hota hai
+
+29
+00:00:42,860 --> 00:00:43,690
+use ye reel bhejo 📤
+
+30
+00:00:43,710 --> 00:00:44,440
+Follow karo
+
+31
+00:00:44,460 --> 00:00:45,550
+MACHINE comment karo 👇
+
+32
+00:00:45,570 --> 00:00:46,620
+Poora setup DM mein 📩
