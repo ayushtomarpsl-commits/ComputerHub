@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:01,536
+₹50,000 ka laptop? Ruko ✋
+
+2
+00:00:01,556 --> 00:00:02,746
+laptop 4 GB ka hai
+
+3
+00:00:02,766 --> 00:00:04,326
+naya laptop ₹50,000 ka?
+
+4
+00:00:04,346 --> 00:00:06,231
+GitHub ek 8 GB RAM wala computer
+
+5
+00:00:06,251 --> 00:00:07,202
+FREE deta hai 🎁
+
+6
+00:00:07,222 --> 00:00:08,344
+seedha browser mein
+
+7
+00:00:08,364 --> 00:00:10,239
+ek limit bhi hai, wo end mein 🔒
+
+8
+00:00:10,259 --> 00:00:12,359
+Naam hai GitHub Codespaces
+
+9
+00:00:12,379 --> 00:00:13,991
+docs mein likha hai:
+
+10
+00:00:14,011 --> 00:00:16,500
+2 core, 8 GB RAM, 32 GB storage
+
+11
+00:00:16,520 --> 00:00:17,911
+GitHub ki rate se
+
+12
+00:00:17,931 --> 00:00:20,152
+mahine ka ₹1,000 ka computer
+
+13
+00:00:20,172 --> 00:00:21,775
+aapse ek rupaya nahi
+
+14
+00:00:21,795 --> 00:00:23,141
+card bhi nahi 💳❌
+
+15
+00:00:23,161 --> 00:00:24,539
+GitHub pe free account banao
+
+16
+00:00:24,559 --> 00:00:25,727
+koi bhi repository kholo
+
+17
+00:00:25,747 --> 00:00:26,561
+ya naya bana lo
+
+18
+00:00:26,581 --> 00:00:27,836
+Green Code button dabao
+
+19
+00:00:27,856 --> 00:00:28,881
+Codespaces tab mein
+
+20
+00:00:28,901 --> 00:00:29,922
+Create codespace ✅
+
+21
+00:00:29,942 --> 00:00:31,489
+thodi der mein browser mein
+
+22
+00:00:31,509 --> 00:00:32,760
+VS Code khul jaata hai
+
+23
+00:00:32,780 --> 00:00:34,480
+peeche poora Linux computer 🐧
+
+24
+00:00:34,500 --> 00:00:35,866
+Python, Java, website
+
+25
+00:00:35,886 --> 00:00:36,860
+jo chahe chalao
+
+26
+00:00:36,880 --> 00:00:38,599
+laptop pe kuch install nahi
+
+27
+00:00:38,619 --> 00:00:40,168
+bas internet chahiye 📶
+
+28
+00:00:40,188 --> 00:00:41,053
+band karke jao to
+
+29
+00:00:41,073 --> 00:00:42,159
+kaam save rehta hai 💾
+
+30
+00:00:42,179 --> 00:00:43,156
+kal wahin se shuru
+
+31
+00:00:43,176 --> 00:00:44,158
+Limit ye hai 🔓
+
+32
+00:00:44,178 --> 00:00:45,753
+har mahine 60 ghante free
+
+33
+00:00:45,773 --> 00:00:47,164
+2 core wali machine pe
+
+34
+00:00:47,184 --> 00:00:48,882
+matlab roz lagbhag 2 ghante
+
+35
+00:00:48,902 --> 00:00:51,041
+badi machine = ghante jaldi khatam
+
+36
+00:00:51,061 --> 00:00:52,122
+card nahi daala to
+
+37
+00:00:52,142 --> 00:00:53,852
+limit khatam pe bill nahi aata
+
+38
+00:00:53,872 --> 00:00:55,799
+bas agle mahine tak ruk jaata hai
+
+39
+00:00:55,819 --> 00:00:56,563
+Us dost ko bhejo
+
+40
+00:00:56,583 --> 00:00:58,787
+jo coding ke liye naya laptop dhoond raha hai 📤
+
+41
+00:00:58,807 --> 00:00:59,468
+Follow karo
+
+42
+00:00:59,488 --> 00:01:00,626
+CODE comment karo 👇
+
+43
+00:01:00,646 --> 00:01:01,660
+poora setup DM mein 📩

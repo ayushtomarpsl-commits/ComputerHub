@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:00,816
+Coding laptop ₹60,000?
+
+2
+00:00:00,836 --> 00:00:02,159
+bachche ke coding course ke liye
+
+3
+00:00:02,179 --> 00:00:03,340
+naya laptop lene ja rahe ho?
+
+4
+00:00:03,360 --> 00:00:04,106
+ek minute ruko ✋
+
+5
+00:00:04,126 --> 00:00:04,945
+shuruaat ke liye
+
+6
+00:00:04,965 --> 00:00:06,582
+ghar ka purana laptop bhi chalega
+
+7
+00:00:06,602 --> 00:00:08,074
+bas browser chalna chahiye ✅
+
+8
+00:00:08,094 --> 00:00:10,591
+kyunki GitHub ek FREE computer deta hai
+
+9
+00:00:10,611 --> 00:00:12,213
+jo internet pe chalta hai
+
+10
+00:00:12,233 --> 00:00:13,742
+8 GB RAM, 32 GB storage
+
+11
+00:00:13,762 --> 00:00:15,153
+GitHub ki rate se
+
+12
+00:00:15,173 --> 00:00:17,394
+mahine ka ₹1,000 ka computer
+
+13
+00:00:17,414 --> 00:00:19,017
+aapse ek rupaya nahi
+
+14
+00:00:19,037 --> 00:00:20,383
+card bhi nahi 💳❌
+
+15
+00:00:20,403 --> 00:00:21,781
+GitHub pe free account banao
+
+16
+00:00:21,801 --> 00:00:22,969
+koi bhi repository kholo
+
+17
+00:00:22,989 --> 00:00:23,803
+ya naya bana lo
+
+18
+00:00:23,823 --> 00:00:25,078
+Green Code button dabao
+
+19
+00:00:25,098 --> 00:00:26,123
+Codespaces tab mein
+
+20
+00:00:26,143 --> 00:00:27,164
+Create codespace ✅
+
+21
+00:00:27,184 --> 00:00:28,731
+thodi der mein browser mein
+
+22
+00:00:28,751 --> 00:00:30,002
+VS Code khul jaata hai
+
+23
+00:00:30,022 --> 00:00:31,722
+peeche poora Linux computer 🐧
+
+24
+00:00:31,742 --> 00:00:33,108
+Python, Java, website
+
+25
+00:00:33,128 --> 00:00:34,102
+jo chahe chalao
+
+26
+00:00:34,122 --> 00:00:35,841
+laptop pe kuch install nahi
+
+27
+00:00:35,861 --> 00:00:37,408
+bas internet chahiye 📶
+
+28
+00:00:37,428 --> 00:00:39,125
+pehle kuch mahine isi pe seekhne do
+
+29
+00:00:39,145 --> 00:00:40,021
+coding pasand aaye
+
+30
+00:00:40,041 --> 00:00:41,242
+tab naya laptop lena 💡
+
+31
+00:00:41,262 --> 00:00:42,244
+Limit ye hai 🔓
+
+32
+00:00:42,264 --> 00:00:43,839
+har mahine 60 ghante free
+
+33
+00:00:43,859 --> 00:00:45,250
+2 core wali machine pe
+
+34
+00:00:45,270 --> 00:00:46,968
+matlab roz lagbhag 2 ghante
+
+35
+00:00:46,988 --> 00:00:49,127
+badi machine = ghante jaldi khatam
+
+36
+00:00:49,147 --> 00:00:50,018
+Us parent ko bhejo
+
+37
+00:00:50,038 --> 00:00:52,043
+jo coding ke liye laptop dhoond raha hai 📤
+
+38
+00:00:52,063 --> 00:00:52,724
+Follow karo
+
+39
+00:00:52,744 --> 00:00:53,882
+CODE comment karo 👇
+
+40
+00:00:53,902 --> 00:00:54,910
+poora setup DM mein 📩

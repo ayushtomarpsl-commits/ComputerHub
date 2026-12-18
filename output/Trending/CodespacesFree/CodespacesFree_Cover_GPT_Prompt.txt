@@ -1,0 +1,36 @@
+PROMPT FOR CHATGPT (image generation) - GitHub Codespaces free computer (MAIN reel) cover (ComputerHub_CodespacesFree.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian college student (about 18-22, hoodie) at a study table in a small
+hostel room, looking at an old, slightly scratched laptop with a surprised, happy face: eyebrows up, half smile. On the laptop
+screen: a dark code editor with one green line of code and a big glowing tag "8 GB RAM". Behind the laptop, a soft glowing
+cloud with a big computer tower inside it, connected to the laptop by a thin green line. Next to the laptop, a shop price
+tag "₹50,000" with a red cross over it. Warm desk lamp light, background slightly blurred. He sits in the middle-lower part
+of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"₹50,000 ka laptop?"
+
+LABEL (under the headline, green #1F883D rounded rectangle tilted a little, white bold text): "8 GB FREE"
+
+SMALL LINE (under the label, dark navy with "browser mein" in green): "GitHub ka computer, browser mein"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey background (#F4F6F8) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Green (#1F883D) as the main accent, red only for the cross on the price tag.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub logo (no octocat), no Microsoft, Windows, VS Code or laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline '₹50,000 ka laptop?', green label '8 GB FREE', line
+'GitHub ka computer, browser mein', screen tag '8 GB RAM', price tag '₹50,000', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the cloud and the green line, make the student smaller and move him up into the center, make the headline bigger."

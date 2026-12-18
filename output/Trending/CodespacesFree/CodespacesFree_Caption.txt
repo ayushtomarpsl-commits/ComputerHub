@@ -1,0 +1,51 @@
+MAIN REEL CAPTION
+₹50,000 ka naya laptop lene se pehle ye dekho: GitHub ka 8 GB RAM wala computer, browser mein, free 👇
+
+Naam: GitHub Codespaces (GitHub ki apni service)
+
+✅ 2 core, 8 GB RAM, 32 GB storage (GitHub docs)
+✅ Browser mein VS Code + poora Linux computer
+✅ Python, Java, website, jo chahe chalao. Laptop pe kuch install nahi
+✅ Band karo to kaam save, kal wahin se shuru
+✅ Card nahi chahiye
+
+GitHub ki apni rate se ye computer mahine ka lagbhag ₹1,000 ka padta hai.
+⚠️ Limit: har mahine 60 ghante free (2 core machine pe), matlab roz lagbhag 2 ghante. Badi machine pe ghante jaldi khatam.
+⚠️ Card nahi daala to limit khatam hone pe bill nahi aata, bas agle mahine tak ruk jaata hai. Internet chahiye.
+
+👉 Follow karo aur CODE comment karo. Poora setup DM mein.
+
+GitHub Codespaces Hindi, free cloud computer, coding on old laptop, free VS Code online, coding laptop kaunsa le, learn coding free
+
+#coding #github #codingforbeginners #techtips #computerhub
+
+TRIAL REEL CAPTION
+Bachche ke coding course ke liye ₹60,000 ka laptop? Pehle ye free tareeka dekho 👇
+
+Shuruaat mein ghar ka purana laptop bhi chalega, bas browser chalna chahiye.
+GitHub Codespaces: GitHub ka free computer jo internet pe chalta hai.
+• 8 GB RAM, 32 GB storage
+• browser mein VS Code, kuch install nahi
+• har mahine 60 ghante free, card nahi chahiye
+
+Pehle kuch mahine isi pe seekhne do. Coding pasand aaye, tab naya laptop lena.
+
+👉 Follow karo aur CODE comment karo. Setup DM mein.
+📤 Us parent ko bhejo jo coding ke liye laptop dhoond raha hai.
+
+coding laptop for kids, coding course laptop, GitHub Codespaces, free coding computer, purane laptop pe coding
+
+#coding #parenting #codingforkids #techtips #computerhub
+
+PINNED COMMENT (both)
+Follow karke CODE comment karo, setup DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapka laptop kitne GB RAM ka hai? 👇
+
+ALT TEXT
+A ₹50,000 laptop price is crossed out. GitHub Codespaces runs an 8 GB RAM Linux computer with VS Code in the browser, 60 hours a month free.
+
+SOURCES (for us)
+docs.github.com: billing/concepts/product-billing/github-codespaces (Free plan 120 compute hours + 15 GB-month; 2-core $0.18/h,
+storage $0.07/GB-month; no payment method = usage blocked), codespaces/about-codespaces/what-are-codespaces (2 cores, 8 GB RAM,
+32 GB storage up to 32 cores, 128 GB RAM), understanding-the-codespace-lifecycle (30 min idle stop, 12 h max, 30-day retention).
+₹ rate 92.4/$ from open.er-api.com, 18 Dec 2026. 60 h x 0.18 + 15 x 0.07 = $11.85 = ₹1,095 ("lagbhag ₹1,000").

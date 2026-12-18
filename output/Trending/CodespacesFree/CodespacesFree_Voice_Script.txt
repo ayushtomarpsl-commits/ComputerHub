@@ -1,0 +1,33 @@
+GitHub Codespaces reel - voice script v1 (18 Dec 2026). Topic B from output/Trending/Next_Viral_Ideas_2026-12-18.md.
+Facts from GitHub docs (raw github/docs, read 18 Dec 2026): free personal account = 120 compute hours + 15 GB-month a month;
+2-core machine uses 2x, so 60 h; smallest machine 2 cores / 8 GB RAM / 32 GB storage; no payment method = usage blocked at the
+limit (no bill); 2-core $0.18/h, storage $0.07/GB-month -> 60 h = $10.80 + 15 GB = $1.05 = $11.85 x 92.4 = about Rs 1,095 a month.
+Idle timeout 30 min, max 12 h per session, stopped codespaces deleted after 30 days of no use.
+ONE ElevenLabs generation holds both: main lines M1-M13, then trial-only lines T1-T5.
+
+MAIN reel (students / beginners with a weak laptop). Order: M1 to M13.
+M1. Coding seekhni hai, par laptop 4 GB ka hai, aur naya laptop ₹50,000 ka?
+M2. GitHub ek 8 GB RAM wala computer free deta hai, seedha browser mein. Ek limit bhi hai, wo end mein.
+M3. Naam hai GitHub Codespaces. GitHub ke docs mein likha hai: 2 core, 8 GB RAM, 32 GB storage.
+M4. GitHub ki apni rate se ye computer mahine ka lagbhag ₹1,000 ka padta hai. Aapse ek rupaya nahi, card bhi nahi.
+M5. GitHub pe free account banao. Koi bhi repository kholo, ya naya bana lo.
+M6. Green Code button dabao, Codespaces tab mein Create codespace.
+M7. Thodi der mein browser mein VS Code khul jaata hai, aur peeche poora Linux computer.
+M8. Python, Java, website, jo chahe chalao. Laptop pe kuch install nahi karna. Bas internet chahiye.
+M9. Band karke jao to kaam save rehta hai. Kal wahin se shuru.
+M10. Limit ye hai: har mahine 60 ghante free, 2 core wali machine pe. Matlab roz lagbhag 2 ghante. Badi machine lo to ghante jaldi khatam.
+M11. Aur card nahi daala, to limit khatam hone pe bill nahi aata. Bas agle mahine tak ruk jaata hai.
+M12. Us dost ko bhejo jo coding ke liye naya laptop dhoond raha hai.
+M13. Follow karo aur CODE comment karo. Poora setup DM mein.
+
+TRIAL reel (parents buying a laptop for a child's coding course; angle = don't buy yet).
+Order: T1, T2, T3, M4, M5, M6, M7, M8, T4, M10, T5, M13.
+T1. Bachche ke coding course ke liye ₹60,000 ka naya laptop lene ja rahe ho? Ek minute ruko.
+T2. Shuruaat ke liye ghar ka purana laptop bhi chalega, bas browser chalna chahiye.
+T3. Kyunki GitHub ek free computer deta hai jo internet pe chalta hai: 8 GB RAM, 32 GB storage.
+T4. Pehle kuch mahine isi pe seekhne do. Coding pasand aaye, tab naya laptop lena.
+T5. Us parent ko bhejo jo coding ke liye laptop dhoond raha hai.
+
+On screen: frame-0 text main "₹50,000 ka laptop? Ruko" / trial "Coding laptop ₹60,000?". Real github.com screens
+(Code button, Codespaces tab, VS Code in browser). Rs 1,000 card labelled "GitHub ki rate: 60 ghante x $0.18 + storage".
+No claim that it replaces a laptop for everything. CTA keyword: CODE (both reels). DM = guide page (steps, tips to save hours).

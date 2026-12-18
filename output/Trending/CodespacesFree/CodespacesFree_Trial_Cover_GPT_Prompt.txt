@@ -1,0 +1,36 @@
+PROMPT FOR CHATGPT (image generation) - GitHub Codespaces free computer (TRIAL reel) cover (ComputerHub_CodespacesFree_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot inside an Indian home living room. A father or mother (about 40-45, simple everyday
+clothes) holds a shop bill showing "₹60,000" and raises the other hand like "wait". Next to them their child (about 12-14,
+school t-shirt) sits at the dining table, happily typing on an old family laptop. On the laptop screen: a simple dark code
+editor with a green "8 GB RAM" tag. Soft daylight, warm and friendly, background slightly blurred. Both are in the
+middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+Line 1: "Coding laptop"
+Line 2: "₹60,000?"
+
+LABEL (under the headline, red #DC2626 rounded rectangle tilted a little, white bold text): "Ruko ✋"
+
+SMALL LINE (under the label, green #1F883D): "GitHub ka free computer"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey background (#F4F6F8) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Green (#1F883D) for the free line and the screen tag, red only for the "Ruko" label.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, with the Indian rupee sign ₹, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub logo, no Microsoft, Windows or laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'Coding laptop' / '₹60,000?', red label 'Ruko ✋', line
+'GitHub ka free computer', bill '₹60,000', screen tag '8 GB RAM', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the child, keep the parent with the bill, move them up into the center, make the headline bigger."
