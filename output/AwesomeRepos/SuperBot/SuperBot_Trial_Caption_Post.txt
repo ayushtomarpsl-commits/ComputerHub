@@ -1,0 +1,28 @@
+SUPERBOT (TRIAL REEL): ComputerHub_SuperBot_Trial.mp4
+Audience: everyday AI users. Angle: AI forgets you, these bots remember.
+
+CAPTION
+Har AI aapki baat bhool jaata hai. Ye bots aapke rules file mein likh ke yaad rakhte hain 🧠
+
+Naam: SuperBot (github.com/davidondrej/superbot), David Ondrej ka banaya, MIT licence, open source
+
+Kya karta hai:
+- Poochho "mere baare mein kya yaad hai?", aur ye bata deta hai
+- Har bot ka apna kaam aur apni memory
+- SuperBot kaam sahi bot ko deta hai: Developer, Researcher, Inbox
+- Time set karo, roz khud kaam karta hai
+
+Pehle ye jaan lo: ye coders ke liye hai. Apna Linux server aur Claude Code jaisa paid tool chahiye. Project bilkul naya hai.
+
+Follow karo aur BOT comment karo. Poora setup guide DM mein 📩
+
+AI memory, ChatGPT bhool jaata hai, AI agents team, SuperBot Hindi, open source AI bot, Claude Code agents
+
+#ai #aiagents #chatgpt #opensource #computerhub
+
+PINNED COMMENT
+Setup guide 👇 Profile ke link mein, ya BOT comment karo, DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapko AI ko roz kya dobara samjhana padta hai?
+
+ALT TEXT
+A chat AI says it does not remember, crossed out in red. A rules.md memory file shows saved rules, and a robot bot answers "what do you remember about me" with a list.

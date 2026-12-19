@@ -1,0 +1,24 @@
+SuperBot reel (Insane Repos series) - voice script v1 (19 Dec 2026). Ref @gittrend.io Dg_vf1fB8ri.
+Hooks picked by Ayush: MAIN 1 (bots ka baap) + TRIAL 4 (AI bhool jaata hai). Target 35 s each.
+Facts in SuperBot_Hooks.md (GitHub API + README, 19 Dec 2026). ONE ElevenLabs generation: M1-M9, then trial-only T1-T3.
+
+MAIN reel (frame-0 text: "BOTS KA BAAP"). Order: M1 to M9.
+M1. Bots ka baap aa gaya. SuperBot aapka kaam leta hai, chhote hisson mein todta hai, aur apni poori AI team mein baant deta hai.
+M2. Har bot ka apna kaam aur apni memory: Developer, Researcher, Inbox.
+M3. Aap sirf SuperBot ko bolo, wo kaam sahi bot ko deta hai.
+M4. Aapke rules file mein likh ke yaad rakhte hain.
+M5. Time set karo, bots khud uth ke kaam karte hain.
+M6. Claude Code ya Codex pe chalta hai. David Ondrej ne banaya, open source.
+M7. Par ye coders ke liye hai: apna server aur Claude Code jaisa paid tool chahiye.
+M8. AI wale dost ko bhejo.
+M9. Follow karo aur BOT comment karo. Setup guide DM mein.
+
+TRIAL reel (frame-0 text: "AI bhool jaata hai?"). Order: T1, T2, M2, M3, M5, M6, M7, T3, M9.
+T1. Har AI aapki baat bhool jaata hai. Ye bots nahi bhoolte: aapke rules file mein likh ke yaad rakhte hain.
+T2. Poochho, mere baare mein kya yaad hai, aur ye bata dete hain.
+T3. Us dost ko bhejo jo roz ChatGPT ko sab dobara samjhata hai.
+
+Words: main ~109, trial ~115 -> about 34-35 s each after the 1.08 speed-up.
+On screen: "INSANE REPOS" badge, repo card (github.com/davidondrej/superbot, 660 stars, MIT, Rust), boss bot -> 3 bot cards,
+memory file (rules.md), clock/routine, honest-catch card (VPS + paid agent, project early).
+Pinned comment: "Setup guide 👇 Profile ke link mein, ya BOT comment karo, DM mein aa jayega."

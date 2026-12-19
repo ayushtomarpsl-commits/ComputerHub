@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation) - SuperBot (TRIAL reel) cover (ComputerHub_SuperBot_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian person (about 20-28) at a desk looking at a laptop, half annoyed. On the laptop screen a chat bubble says 'Sorry, yaad nahi' with a red cross over it. Next to the laptop a friendly violet robot (flat 3D toy style, rounded square head, glowing cyan eyes) holds a paper note titled 'rules.md' with a green tick. Soft violet desk light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small, dark navy #14213D pill, white bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"AI bhool jaata hai?"
+
+LABEL (under the headline, violet #6D4AFF rounded rectangle tilted a little, white bold text): "Ye bots yaad rakhte"
+
+SMALL LINE (under the label, dark navy): "Open source AI team"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light lavender background (#F4F2FB) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Violet (#6D4AFF) as the main accent, gold only for the crown, red only for a cross.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub, xAI, Grok, OpenAI, Anthropic or Claude logos, no laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'AI bhool jaata hai?', violet label 'Ye bots yaad rakhte',
+line 'Open source AI team', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the small robots and cards, make the person smaller and move them up into the center, make the headline bigger."

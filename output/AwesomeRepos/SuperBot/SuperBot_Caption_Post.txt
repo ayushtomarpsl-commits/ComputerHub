@@ -1,0 +1,28 @@
+SUPERBOT (MAIN REEL): ComputerHub_SuperBot.mp4
+
+CAPTION
+Bots ka baap aa gaya: SuperBot aapka kaam tod ke apni poori AI team mein baant deta hai 🤖
+
+Naam: SuperBot (github.com/davidondrej/superbot), David Ondrej ka banaya, MIT licence, open source
+
+Kya karta hai:
+- Aap sirf SuperBot ko bolo, wo kaam Developer, Researcher ya Inbox bot ko deta hai
+- Har bot ka apna kaam aur apni memory
+- Aapke rules file mein likh ke yaad rakhta hai
+- Time set karo, roz khud kaam karta hai
+- Claude Code, Codex ya Pi pe chalta hai
+
+Pehle ye jaan lo: ye coders ke liye hai. Apna Linux server aur Claude Code jaisa paid tool chahiye. Project bilkul naya hai, aur bots bina poochhe server pe kaam karte hain, isliye alag server pe hi chalao.
+
+Follow karo aur BOT comment karo. Poora setup guide DM mein 📩
+
+SuperBot Hindi, AI agents team, Grok Bot alternative, self hosted AI, Claude Code agents, open source AI bot, AI automation Hindi
+
+#aiagents #claudecode #opensource #github #computerhub
+
+PINNED COMMENT
+Setup guide 👇 Profile ke link mein, ya BOT comment karo, DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aap apni AI team mein sabse pehle kaunsa bot banaoge?
+
+ALT TEXT
+A boss robot called SuperBot splits a task into three parts and hands them to Developer, Researcher and Inbox robot bots. Shows a memory file of rules, a 9 AM routine clock, and the GitHub repo card davidondrej/superbot.
