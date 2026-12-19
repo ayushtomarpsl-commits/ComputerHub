@@ -1,0 +1,29 @@
+TWINDESK (MAIN REEL): ComputerHub_TwinDesk.mp4
+
+CAPTION
+Ab khud ko WhatsApp pe file bhejna band: ek free GitHub tool se laptop, PC aur phone ek desk ban jaate hain 🖱️👇
+
+Naam: TwinDesk (github.com/InukaAsith/TwinDesk), Inuka Asith ka banaya, GPL-3.0, free
+
+✅ Ek mouse aur keyboard se Mac, Windows, Linux sab chalao
+✅ Copy ek computer pe, paste doosre pe
+✅ File screen ke kinare tak kheencho, doosre computer pe pahunch jaati hai
+✅ Android phone ke call, SMS, photos aur camera laptop pe
+✅ Na account, na cloud
+
+⚠️ Same Wi-Fi pe sabse achha chalta hai. College ya office Wi-Fi block kar sakta hai.
+⚠️ Phone ki screen, apps aur camera ke liye ek baar wireless debugging on karni padti hai.
+⚠️ Sirf GitHub ke Releases page se download karo.
+
+👉 Follow karo aur TWIN comment karo. Poora setup guide DM mein.
+
+TwinDesk Hindi, laptop aur PC ek mouse, share mouse keyboard between computers, phone link alternative, free GitHub tool, copy paste between laptop and PC
+
+#github #techtips #productivity #windows #computerhub
+
+PINNED COMMENT
+Setup guide 👇 Profile ke link mein, ya TWIN comment karo, DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapke paas kitne devices hain? Laptop, PC, phone? 👇
+
+ALT TEXT
+A laptop, a Windows PC and an Android phone linked as one desk. A mouse cursor moves from the laptop screen to the PC and a file is dragged across. TwinDesk, a free GitHub tool.

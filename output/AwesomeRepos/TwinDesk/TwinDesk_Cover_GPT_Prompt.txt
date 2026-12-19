@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation) - TwinDesk (MAIN reel) cover (ComputerHub_TwinDesk.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian student or office worker (about 20-28) at a desk with a laptop on the left and a desktop PC monitor on the right, one hand on a single mouse, looking amazed. A glowing teal mouse cursor is shown crossing from the laptop screen onto the PC screen, with a file icon flying across with it. An Android phone lies on the desk with a small teal glow, linked to the laptop by a thin teal line. In one corner a small chat bubble that says 'Message yourself' with a red cross over it. Warm desk lamp light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small, dark navy #14213D pill, white bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"Khud ko WhatsApp karna band"
+
+LABEL (under the headline, teal #0E9F8E rounded rectangle tilted a little, white bold text): "1 mouse, sab computer"
+
+SMALL LINE (under the label, dark navy): "Free GitHub tool"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey-teal background (#F2F7F6) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Teal (#0E9F8E) as the main accent, red only for the small cross.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no WhatsApp logo, no Apple, Windows, Android or GitHub logos, no laptop or phone brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'Khud ko WhatsApp karna band', teal label '1 mouse, sab computer',
+line 'Free GitHub tool', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the extra lines and small icons, make the person smaller and move them up into the center, make the headline bigger."

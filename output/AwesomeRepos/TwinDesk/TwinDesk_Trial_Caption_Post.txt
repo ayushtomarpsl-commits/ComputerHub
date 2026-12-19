@@ -1,0 +1,30 @@
+TWINDESK (TRIAL REEL): ComputerHub_TwinDesk_Trial.mp4
+Audience: Android + laptop users. Angle: your phone, on the laptop.
+
+CAPTION
+Phone baar baar uthana band: call, SMS, photos aur phone ka camera, sab laptop pe. Ek free GitHub tool 📱👇
+
+Naam: TwinDesk (github.com/InukaAsith/TwinDesk), Inuka Asith ka banaya, GPL-3.0, free
+
+✅ Phone ke call aur SMS laptop se
+✅ Phone ki photos seedha laptop pe, bina cable
+✅ Phone ka camera video call mein webcam
+✅ Phone ke apps laptop ki window mein
+✅ Laptop aur PC bhi ek mouse se
+
+⚠️ Ye sab Android pe. iPhone pe call aur SMS nahi aate (iOS ki limit).
+⚠️ Phone ki screen, apps aur camera ke liye ek baar wireless debugging on karni padti hai.
+⚠️ Sirf GitHub ke Releases page se download karo.
+
+👉 Follow karo aur TWIN comment karo. Poora setup guide DM mein.
+
+Phone link alternative, Android phone on laptop, phone camera as webcam, phone calls on laptop, TwinDesk Hindi, free GitHub tool
+
+#android #techtips #github #laptop #computerhub
+
+PINNED COMMENT
+Setup guide 👇 Profile ke link mein, ya TWIN comment karo, DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aapka phone kaunsa hai? 👇
+
+ALT TEXT
+An Android phone sends calls, messages, photos and its camera to a laptop screen. A video call uses the phone camera as a webcam. TwinDesk, a free GitHub tool.

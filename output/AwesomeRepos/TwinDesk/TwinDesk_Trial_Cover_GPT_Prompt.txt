@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation) - TwinDesk (TRIAL reel) cover (ComputerHub_TwinDesk_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian person (about 20-28) at a desk smiling at a laptop. On the laptop screen: a phone call card, an SMS bubble, a small photo gallery and a video call window. An Android phone stands on the desk, its camera facing the person, with a small teal glow, linked to the laptop by a thin teal line. Warm desk lamp light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small, dark navy #14213D pill, white bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"Phone bhi laptop mein"
+
+LABEL (under the headline, teal #0E9F8E rounded rectangle tilted a little, white bold text): "Call · SMS · Camera"
+
+SMALL LINE (under the label, dark navy): "Free GitHub tool"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light grey-teal background (#F2F7F6) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Teal (#0E9F8E) as the main accent, red only for the small cross.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no WhatsApp logo, no Apple, Windows, Android or GitHub logos, no laptop or phone brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'Phone bhi laptop mein', teal label 'Call · SMS · Camera',
+line 'Free GitHub tool', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the extra lines and small icons, make the person smaller and move them up into the center, make the headline bigger."
