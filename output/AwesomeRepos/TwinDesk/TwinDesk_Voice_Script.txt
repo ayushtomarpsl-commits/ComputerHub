@@ -1,0 +1,26 @@
+TwinDesk reel (Insane Repos series) - voice script v1 (19 Dec 2026). Ref @theopenstack Dg-UxwmSQgK.
+Hooks picked by Ayush: MAIN 5 (WhatsApp-to-yourself pain) + TRIAL 2 (phone on the laptop). Target 35 s each.
+Opening line kept from the ref reel (Ayush's rule). Facts in TwinDesk_Hooks.md (GitHub API + README, 19 Dec 2026).
+ONE ElevenLabs generation holds both: M1-M9, then trial-only T2-T5.
+
+MAIN reel (frame-0 text: "Khud ko WhatsApp karna band"). Order: M1 to M9.
+M1. Is free GitHub tool ne mere saare computers ko ek giant workspace bana diya.
+M2. Ab khud ko WhatsApp pe file bhejna band. Copy yahan, paste wahan.
+M3. Naam hai TwinDesk. Mouse laptop ki screen se bahar le jao, seedha PC pe pahunch jaata hai. Keyboard bhi saath.
+M4. File ko screen ke kinare tak kheencho, wo doosre computer pe pahunch jaati hai.
+M5. Aur phone bhi judta hai: call, SMS aur phone ka camera, sab laptop pe.
+M6. Na account, na cloud. Mac, Windows, Linux, sab pe chalta hai.
+M7. Inuka Asith ne banaya, bilkul free.
+M8. Us dost ko bhejo jiske paas laptop aur PC dono hain.
+M9. Follow karo aur TWIN comment karo. Setup guide DM mein.
+
+TRIAL reel (frame-0 text: "Phone bhi laptop mein"). Order: M1, T2, T3, T4, M3, M4, M6, M7, T5, M9.
+T2. Aur phone bhi: call, SMS, camera, apps, sab laptop pe.
+T3. Phone ki photos seedha laptop pe, bina cable ke.
+T4. Aur phone ka camera video call mein webcam ban jaata hai.
+T5. Us dost ko bhejo jo din bhar phone uthata rehta hai.
+
+Words: main ~112, trial ~116 -> about 35 s each after the 1.08 speed-up.
+Honest notes go in caption + guide (no room in 35 s): phone screen/apps/camera need one-time wireless debugging; works best on the same Wi-Fi.
+On screen: "INSANE REPOS" badge, real repo card (github.com/InukaAsith/TwinDesk, 6.7K stars, GPL-3.0), Mac/Windows/Linux/Android chips.
+Pinned comment: "Setup guide 👇 Profile ke link mein, ya TWIN comment karo, DM mein aa jayega."
