@@ -1,0 +1,30 @@
+ECC repo reel (Insane Repos series) - voice script v1 (19 Dec 2026). Ref @shah_ameentech Dg z-aN1zyzd (CTA GITHUB).
+Hooks picked by Ayush: Main 1 + Trial 1. Facts in ECC_Hooks.md (GitHub API + README 19 Dec 2026).
+ONE ElevenLabs generation holds both: main lines M1-M14, then trial-only lines T1-T5.
+
+MAIN reel (Claude Code users, CS students). Order: M1 to M14.
+M1. 3 lakh se zyada developers ne ek free GitHub repo ko star kiya hai.
+M2. Ye Claude Code ko 72 AI agents ki ek team bana deta hai. Par ek catch hai, wo end mein.
+M3. Repo ka naam hai ECC. Affaan Mustafa ne banaya, MIT licence, bilkul free.
+M4. Isme 72 agents hain, 329 skills, aur 99 commands.
+M5. Aap kaam bolo, to pehle planner agent plan banata hai. Phir test likhe jaate hain, phir code.
+M6. Phir reviewer agent naye sire se code check karta hai, jaise team ka senior.
+M7. Aur security wala check karta hai ki kahin API key ya password code mein na chhoot jaaye.
+M8. Jo kaam baar baar sahi chala, ECC use yaad rakhta hai, aur agli baar ke liye skill bana deta hai.
+M9. Install aasaan hai. Claude Code kholo, aur ye do plugin command chalao.
+M10. Ek warning: sirf asli GitHub link se install karo. Is repo ki fake copies mein malware ho sakta hai.
+M11. Ab wo catch. ECC free hai, par Claude Code free nahi. Uske liye Claude ka plan chahiye.
+M12. Aur saari skills ek saath mat daalo. Standard setup se shuru karo.
+M13. Us dost ko bhejo jo Claude se project bana raha hai.
+M14. Follow karo aur TEAM comment karo. Asli link aur setup DM mein.
+
+TRIAL reel (solo freelancers; angle = one person, a whole team).
+Order: T1, T2, T3, M5, M6, M7, M8, T4, M9, M10, M11, T5, M14.
+T1. Akele freelancer ho, aur client ko poori team ka kaam chahiye?
+T2. Planner, tester, reviewer, security: 72 AI agents, ek free GitHub repo mein. Naam end mein.
+T3. Ye Claude Code ke andar chalta hai. Aap kaam bolo, team baaki sambhalti hai.
+T4. Repo ka naam hai ECC. 3 lakh se zyada stars, Affaan Mustafa ne banaya, MIT licence.
+T5. Us freelancer dost ko bhejo jo akele saare project karta hai.
+
+On screen: "INSANE REPOS" badge; real repo card (github.com/affaan-m/ECC, 324K stars, MIT); install commands in a terminal;
+"Official links only" warning. Credit Affaan Mustafa. CTA keyword TEAM (both). DM = guide page (asli links + Windows setup).
