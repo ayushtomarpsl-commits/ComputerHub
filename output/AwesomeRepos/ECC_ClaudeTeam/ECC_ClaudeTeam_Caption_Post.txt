@@ -1,0 +1,29 @@
+ECC REPO (MAIN REEL): ComputerHub_ECC_ClaudeTeam.mp4
+
+CAPTION
+3 lakh+ developers ne ye free GitHub repo star kiya hai: Claude Code ke liye 72 AI agents ki team 🤖👇
+
+Naam: ECC (github.com/affaan-m/ECC), Affaan Mustafa ka banaya, MIT licence
+
+✅ 72 agents, 329 skills, 99 commands
+✅ Pehle plan, phir test, phir code, phir review
+✅ Security check: code mein API key ya password chhoot gaya to pakad leta hai
+✅ Jo kaam baar baar sahi chala, usse nayi skill banata hai
+✅ Claude Code mein 2 plugin command se install
+
+⚠️ ECC free hai, Claude Code nahi. Uske liye Claude ka plan ya API chahiye.
+⚠️ Sirf asli GitHub link se install karo. Copies mein malware ho sakta hai.
+⚠️ Saari skills ek saath mat daalo, Standard setup se shuru karo.
+
+👉 Follow karo aur TEAM comment karo. Asli link aur Windows setup DM mein.
+
+Claude Code Hindi, Claude Code agents, best GitHub repo for developers, AI coding team free, Claude Code plugin setup, everything claude code
+
+#claudecode #github #coding #ai #computerhub
+
+PINNED COMMENT
+Follow karke TEAM comment karo, setup DM mein aa jayega 📩 DM na aaye to "Hi" bhejo.
+Aap Claude Code use karte ho ya Cursor? 👇
+
+ALT TEXT
+A GitHub repo card for affaan-m/ECC with 324K stars. ECC adds 72 AI agents, 329 skills and 99 commands to Claude Code: planner, tester, reviewer and security check.

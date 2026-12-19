@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation) - ECC repo (MAIN reel) cover (ComputerHub_ECC_ClaudeTeam.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian developer (about 20-25, t-shirt) at a desk with a laptop, looking surprised and happy: eyebrows up, half smile. Around the laptop float small rounded robot-helper icons (6 to 8 of them, friendly, flat 3D style), each with a tiny label card: Plan, Test, Review, Security. On the laptop screen: a dark code editor with green check marks. A white GitHub-style repo card floats on one side with a big star and the text "324K". Warm desk lamp light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small, dark navy #14213D pill, white bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"3 lakh devs ka repo"
+
+LABEL (under the headline, orange #D9622B rounded rectangle tilted a little, white bold text): "72 AI agents"
+
+SMALL LINE (under the label, dark navy with "free team" in orange): "Claude Code ki free team"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Warm off-white background (#F7F4EF) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Orange (#D9622B) as the main accent. No other bright colours.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub octocat, no Anthropic or Claude logo, no laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline '3 lakh devs ka repo', orange label '72 AI agents',
+line 'Claude Code ki free team', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove half of the robot helpers, make the person smaller and move them up into the center, make the headline bigger."

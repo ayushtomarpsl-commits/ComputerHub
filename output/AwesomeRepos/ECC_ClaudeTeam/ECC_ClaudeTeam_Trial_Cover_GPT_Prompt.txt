@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation) - ECC repo (TRIAL reel) cover (ComputerHub_ECC_ClaudeTeam_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian freelancer (about 22-28, casual shirt) alone at a home desk late evening, laptop open, with a slightly tired face turning into a relieved smile. Behind the laptop stand 4 friendly robot helpers (flat 3D style) like a small team, each holding a tiny card: Planner, Tester, Reviewer, Security. A sticky note on the desk says "Client deadline". Warm desk lamp light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small, dark navy #14213D pill, white bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"Akele ho?"
+
+LABEL (under the headline, orange #D9622B rounded rectangle tilted a little, white bold text): "72 agents FREE"
+
+SMALL LINE (under the label, dark navy with "AI team" in orange): "Poori AI team, ek repo mein"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Warm off-white background (#F7F4EF) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Orange (#D9622B) as the main accent. No other bright colours.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub octocat, no Anthropic or Claude logo, no laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'Akele ho?', orange label '72 agents FREE',
+line 'Poori AI team, ek repo mein', tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove half of the robot helpers, make the person smaller and move them up into the center, make the headline bigger."
