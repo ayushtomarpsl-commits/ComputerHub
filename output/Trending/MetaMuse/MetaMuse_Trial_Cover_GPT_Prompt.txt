@@ -1,0 +1,31 @@
+PROMPT FOR CHATGPT (image generation) - Meta Muse (TRIAL reel) cover (ComputerHub_MetaMuse_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A realistic photo-style shot of a young Indian professional (about 22-30) at a desk, relaxed, sipping chai, while on the laptop screen a checklist shows three green ticks: Plan, Guest list, Invite. A small blue-violet glowing helper bubble with a tick floats next to the laptop. Soft warm evening light, background slightly blurred. The person sits in the middle-lower part of the frame.
+
+TOP BADGE (small blue-to-violet gradient pill, white bold text): "META MUSE · INDIA"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, dark navy #14213D):
+"Chatbot nahi,"
+
+LABEL (under the headline, bright blue #0866FF rounded rectangle tilted a little, white bold text): "AI employee"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Light blue-white background (#F1F5FF) behind the headline area, blending into the photo below. Clean, modern, high contrast.
+- Blue (#0866FF) as the main accent, red only for "kaam phir bhi khud?" if used, green only for ticks.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px (Instagram buttons and caption sit there).
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. NO real logos: no Meta, Muse, WhatsApp, ChatGPT, OpenAI or Apple logos, no phone or laptop brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'META MUSE · INDIA', headline 'Chatbot nahi,', blue label 'AI employee',
+tag '@computer__hub'. Change nothing else."
+
+IF IT LOOKS TOO BUSY ON A PHONE:
+"Remove the floating icons, make the person smaller and move them up into the center, make the headline bigger."

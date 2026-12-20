@@ -1,11 +1,11 @@
 META MUSE reel (Hindi version of @vaibhavsisinty Dg_1FrbARDz idea). Main = hook 1, Trial = hook 2. 35 s each. 20 Dec 2026.
-One ElevenLabs take: M1-M9, then T1, T2.
+One ElevenLabs take: M1-M9, then T1, T2. Final main = M1,M2,M3,M5,M6,M7,M8,M9 (35.7 s). Trial = 36.1 s.
 
 MAIN (frame-0 text: "5 AI apps, kaam phir bhi khud?")
 M1. Phone mein 5 AI apps hain, phir bhi saara kaam khud karte ho? Kyunki chatbot sirf jawab deta hai. Meta ka Muse kaam karke deta hai.
 M2. Aap bas result batao: Shanivaar ko 12 doston ki party plan karo.
 M3. Muse plan banata hai, guest list banata hai, invite likh deta hai.
-M4. Kharcha track karta hai, aur goals ka plan banata hai.
+M4. Kharcha track karta hai, aur goals ka plan banata hai.   [voiced, but CUT from the final main reel to keep it at 35 s]
 M5. App band kar do, ye kaam karta rehta hai.
 M6. Aur email bhejne ya kuch kharidne se pehle aapse poochhta hai.
 M7. India mein WhatsApp aur iPhone app pe aa gaya hai. Basic use free, bada plan 1,999 rupaye mahina. Android app abhi nahi aaya.
