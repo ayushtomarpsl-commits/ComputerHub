@@ -1,0 +1,32 @@
+PROMPT FOR CHATGPT (image generation) - Orca (MAIN reel) cover (ComputerHub_Orca.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A dark, moody desk at night. A laptop with its lid half-closed glows faintly, a small red 'Paused' tag floats above it. Next to it a phone lights up with a blue notification card. Behind them a big glowing blue orb with a small whale icon, thin glowing lines connecting it to four small rounded-square app tiles floating in the air. No people.
+
+TOP BADGE (small, dark navy pill with a thin blue border, light grey bold text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold sans-serif like Poppins ExtraBold, white, two lines):
+"LAPTOP BAND,"
+"KAAM BAND?"
+Put a rounded blue (#4F8CFF) outline box around the last word of the second line, in italics.
+
+LABEL (under the headline, blue #4F8CFF rounded rectangle, white bold text): "Orca se nahi"
+
+SMALL LINE (under the label, light grey): "Claude Code · Codex · Antigravity"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Very dark navy background (#070B14) with a faint blue grid and a soft blue glow in the middle. Premium, minimal, like a modern dev-tool launch video.
+- Blue (#4F8CFF) is the only accent. Green only for a small check mark if any.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no GitHub, Anthropic, Claude, OpenAI or Google logos, no laptop or phone brand logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'LAPTOP BAND,' / 'KAAM BAND?', blue label 'Orca se nahi',
+line 'Claude Code · Codex · Antigravity', tag '@computer__hub'. Change nothing else."

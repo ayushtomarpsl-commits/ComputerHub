@@ -1,0 +1,24 @@
+ORCA (TRIAL REEL): ComputerHub_Orca_Trial.mp4
+
+CAPTION
+Ek Claude Code chala ke khush ho? Ek agent nahi, poori fleet chalao 🐋
+
+Orca (github.com/stablyai/orca): free, open source (MIT), stablyai ka banaya. Aapki apni Claude ya Codex subscription pe chalta hai, Orca ka koi bill nahi.
+
+- Kai agents saath-saath, har kaam apni alag branch mein
+- Bada kaam do, wo worker agents mein baant deta hai (experimental)
+- Phone pe ping, wahin se reply
+- Server ya cloud pe chalao, laptop band ho tab bhi kaam chale
+
+Follow karo aur FLEET comment karo. Setup guide DM mein 📩
+
+Orca Hindi, Claude Code agents, multiple AI agents, Codex, AI coding Hindi, open source AI tools
+
+#claudecode #aiagents #opensource #github #computerhub
+
+PINNED COMMENT
+Setup guide 👇 FLEET comment karo, DM mein aa jayega (follow zaroori) 📩
+Aap ek saath kitne agents chalate ho? 1, 2 ya 5?
+
+ALT TEXT
+One Claude Code node multiplies into a ring of six coding agents. An Orca app card shows ₹0 next to "your Claude / Codex plan", then a big task splits into three worker agents and ends in "PR ready". Credit github.com/stablyai/orca.

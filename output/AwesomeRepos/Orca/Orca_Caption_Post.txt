@@ -1,0 +1,27 @@
+ORCA (MAIN REEL): ComputerHub_Orca.mp4
+
+CAPTION
+Laptop band kiya toh AI agent ka kaam bhi band? Orca se nahi 🐋
+
+Naam: Orca (github.com/stablyai/orca), stablyai ka banaya, MIT licence, open source. Is hafte GitHub Trending pe no. 1.
+
+Kya karta hai:
+- Claude Code, Codex, Antigravity, OpenCode, sab ek app mein, saath-saath
+- Agents ko server ya cloud pe chalao, laptop so jaye tab bhi kaam chale
+- Agent ko aapki zaroorat ho toh phone pe ping, wahin se reply (iOS + Android)
+- Ek bada kaam do, ye usko tod ke kai agents laga deta hai (abhi experimental)
+
+Pehle ye jaan lo: Orca free hai, par Claude Code ya Codex ka plan aapka apna lagta hai. Server ya cloud ka kharcha alag. Ye coders ke liye hai.
+
+Follow karo aur FLEET comment karo. Poora setup guide DM mein 📩
+
+Orca Hindi, Claude Code multiple agents, Codex agents, AI coding agents, Claude Code phone se, open source AI IDE, GitHub trending Hindi
+
+#claudecode #aiagents #opensource #github #computerhub
+
+PINNED COMMENT
+Setup guide 👇 FLEET comment karo, DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aap kaunsa agent chalate ho: Claude Code ya Codex?
+
+ALT TEXT
+A laptop lid closes and its AI agent pauses at 63 percent. An Orca hub then connects Claude Code, Codex, Antigravity and OpenCode, a cloud server keeps the agent running while the laptop sleeps, a phone shows "Agent needs you", and one big task splits into three worker agents that end in "PR ready". Credit github.com/stablyai/orca.
