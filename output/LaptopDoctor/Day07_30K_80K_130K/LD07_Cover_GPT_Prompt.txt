@@ -1,0 +1,28 @@
+PROMPT FOR CHATGPT (image generation) - Laptop Doctor Day 7 (MAIN reel) cover (ComputerHub_LD07_Laptop_30K_80K_130K.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A clean flat-illustration style (not a photo). Warm cream background (#F3EEE7). Three open laptops stand side by side on a simple desk line, small, medium and big, each a plain silver laptop with a blue screen and NO brand logos. Above each laptop is a white rounded price tag with a dark outline: "₹30K", "₹80K", "₹1.3L". The middle laptop has a small gold trophy above its tag.
+
+TOP BADGE (small white pill with a thin beige border, dark text, a small stethoscope icon): "LAPTOP DOCTOR · DAY 7"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, near-black #1E1B18):
+"Aapka budget?"
+
+LABEL (under the laptops, terracotta-red #BA483A rounded rectangle tilted a little, white bold text): "Ek hi sahi laptop"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Laptop Doctor series look: flat infographic, cream background, white cards with soft warm shadows, ONE accent colour (terracotta red #BA483A). No neon, no gradients, no dark theme.
+- SAFE ZONE: keep the headline, laptops and label inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words.
+- No watermark. NO real logos: no Apple, ASUS, HP, Dell, Acer, Windows or Flipkart logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'LAPTOP DOCTOR · DAY 7', headline 'Aapka budget?', tags '₹30K', '₹80K', '₹1.3L', red label 'Ek hi sahi laptop', tag '@computer__hub'. Change nothing else."
+
+NOTE: the reel's own first frame (cream, "Aapka budget?" with the three ₹ boxes) also works as the cover if you want to match the series exactly.

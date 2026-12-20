@@ -1,0 +1,25 @@
+PROMPT FOR CHATGPT (image generation) - Laptop Doctor Day 7 (TRIAL reel) cover (ComputerHub_LD07_Laptop_30K_80K_130K_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A clean flat-illustration style (not a photo). Warm cream background (#F3EEE7). One big open gaming laptop in the middle, dark grey body, dark screen with a small purple game-controller icon, NO brand logos. A worn, slightly dusty graphics-card shape sits next to it with a red tag "RTX 3050" and a small cobweb on one corner, to show it is old. A white price tag with a dark outline hangs from the laptop: "₹1,00,000+".
+
+TOP BADGE (small white pill with a thin beige border, dark text, a small stethoscope icon): "LAPTOP DOCTOR · DAY 7"
+
+MAIN HEADLINE (upper-middle, very large, bold rounded sans-serif like Poppins ExtraBold, near-black #1E1B18):
+"₹1 lakh ka gaming laptop,"
+
+LABEL (under the headline, terracotta-red #BA483A rounded rectangle tilted a little, white bold text): "purana GPU?"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Laptop Doctor series look: flat infographic, cream background, white cards with soft warm shadows, ONE accent colour (terracotta red #BA483A).
+- SAFE ZONE: keep the headline, laptop and label inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635).
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words.
+- No watermark. NO real logos: no NVIDIA, ASUS, HP, Dell or Alienware logos.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'LAPTOP DOCTOR · DAY 7', headline '₹1 lakh ka gaming laptop,', red label 'purana GPU?', tags 'RTX 3050' and '₹1,00,000+', tag '@computer__hub'. Change nothing else."
