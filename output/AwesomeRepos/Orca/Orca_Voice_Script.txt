@@ -1,0 +1,43 @@
+ORCA (stablyai/orca), Awesome Repos series. Style of reference reel DhCdPBQKOVR (dark UI, kinetic Hinglish lines).
+Main = hook 2 "Laptop band, kaam band?". Trial = hook 1 "Ek agent nahi. Poori fleet." About 32-35 s each. 20 Dec 2026.
+One ElevenLabs take: M1-M8, then T1-T3.
+
+MAIN (frame-0 text: "Laptop band, kaam band?")
+M1. Laptop band kiya, aur AI agent ka kaam bhi band?
+M2. Ab nahi. Ye hai Orca. Is hafte GitHub ka number one, aur bilkul free.
+M3. Claude Code, Codex, Antigravity, jo bhi chalate ho, sab ek jagah.
+M4. Agents ko server ya cloud pe chalao. Laptop so jaye, kaam chalta rahe.
+M5. Agent ko aapki zaroorat ho, toh phone pe ping aata hai. Wahin se reply karo.
+M6. Ek bada kaam do, ye khud usko todke kai agents laga deta hai.
+M7. Us dost ko bhejo jo raat bhar laptop khula chhodta hai.
+M8. Follow karo aur FLEET comment karo. Link aur setup DM mein.
+
+TRIAL (frame-0 text: "Ek agent nahi. Poori fleet."). Order: T1, T2, M6, M5, M4, T3, M8
+T1. Ek Claude Code chala ke khush ho? Ek agent nahi, poori fleet chalao.
+T2. Orca. Open source, aur aapki apni subscription pe chalta hai. Orca ka koi bill nahi.
+T3. Us coder dost ko bhejo jo abhi bhi ek hi agent chalata hai.
+
+Words: main about 88, trial about 80 (about 32-35 s after 1.08x; no long spoken numbers).
+
+ON-SCREEN BEATS (dark UI, one change every 3-5 s)
+- M1: laptop lid closes, screen goes dark; agent progress bar freezes at 63% with a red "Paused" chip. Text "Laptop band, kaam band?" (boxed: "band").
+- M2: Orca hub appears; GitHub trending card "#1 this week · +19,157 ★" and chips "Free · MIT · Open source".
+- M3: glowing nodes Claude Code / Codex / Antigravity / OpenCode wire into the Orca hub (like the reference's node toggle).
+- M4: laptop "Sleeping 💤" on the left, cloud/server card on the right "Agent running 100%", worker bars moving.
+- M5: phone slides in: notification "Orca · Agent needs you" → chat reply "Haan, merge karo" → ✓.
+- M6: one big task card splits into 3-4 worker cards ("Worker 1: tests", "Worker 2: UI", "Worker 3: docs") that merge back as "PR ready ✓".
+- M7: share sheet (send to friend). M8: Follow + comment FLEET + DM card "Orca setup guide".
+- Credit line on screen: "github.com/stablyai/orca · by stablyai · not sponsored".
+- T1: one small agent node, then it multiplies into a fleet of 6 nodes. T2: "Your Claude Code / Codex subscription" card + "Orca: ₹0".
+
+FACTS (README, 20 Dec 2026)
+- Free and open source, MIT. Desktop: macOS, Windows, Linux. Mobile: iOS App Store, Google Play, Android APK.
+- Works with Claude Code, Codex, Antigravity, OpenCode, Gemini/other CLI agents ("any CLI agent").
+- Run Anywhere: Remote Orca Server, SSH host, or a cloud VM per worktree; "agents keep running when your laptop sleeps" (only when they run on a server/cloud, not on the sleeping laptop itself; cloud VMs may cost money).
+- Mobile app: pinged when an agent needs you, reply in chat.
+- Orchestrate: one agent splits a big task, starts worker agents in their own workspaces, brings results back.
+- GitHub Trending weekly no. 1 on 20 Dec 2026: +19,157 stars this week, 198,423 total.
+- You still pay for your own Claude/Codex subscription; Orca itself costs nothing.
+
+PINNED COMMENT
+Setup guide 👇 FLEET comment karo, DM mein aa jayega (follow zaroori). Credit: github.com/stablyai/orca. Aap kaunsa agent chalate ho: Claude Code ya Codex?
