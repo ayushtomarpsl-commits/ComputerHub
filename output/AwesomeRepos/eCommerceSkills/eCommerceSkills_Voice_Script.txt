@@ -1,48 +1,52 @@
-eCOMMERCE SKILLS (nexscope-ai/eCommerce-Skills), Insane Repos series. 21 Dec 2026.
-Idea from reference reel DhKlf41Rwle (250K plays, 4.7K comments). Our own words, our own hook, correct credit.
-Main hook: money-loss line (our best pattern). Trial hook: "Claude ne sellers ka kaam bhi le liya" (reference angle).
-About 32-35 s each after 1.08x. One ElevenLabs take: M1-M8, then T1-T3.
+eCOMMERCE SKILLS (nexscope-ai/eCommerce-Skills), Insane Repos series. FINAL SCRIPT, 21 Dec 2026.
+Ayush: keep the reference hook word-for-word, add more sub-hooks. Reference reel DhKlf41Rwle (250K plays, 4.7K comments).
+"Kisi Chanakya ne" is used as a saying ("some genius"). The real maker is Nexscope: show "by Nexscope" on screen + caption.
+About 35 s main, 30 s trial after 1.08x. One ElevenLabs take: M1-M9, then T1-T3.
 
-MAIN (frame-0 text: "Galat product = paisa doob gaya")
-M1. Amazon pe galat product mein paisa lagaya, aur maal godown mein pada reh gaya?
-M2. Ab paisa lagane se pehle Claude se poochho. Ye hai eCommerce Skills, bilkul free aur open source.
-M3. Isme ek sau baasath skills hain. Amazon, Shopify, Etsy, TikTok Shop, sabke liye.
-M4. Ek skill batati hai kaunsa product chalega. Doosri uski listing likh deti hai.
-M5. Teesri competitor ka price check karke tumhara price set karti hai. Shopify store ka setup bhi.
-M6. Setup ek command ka hai. Claude Code ya Codex mein chalao, ho gaya.
-M7. Us dost ko bhejo jo online business shuru karna chahta hai.
-M8. Follow karo aur SELLER comment karo. Command aur setup guide DM mein.
+MAIN (frame-0 text: "Claude ne sellers ko bhi nahi chhoda")
+M1. Bhai Claude ne Amazon aur Shopify sellers ko bhi nahi chhoda, kyunki kisi Chanakya ne Claude ka full e-commerce skills open source kar diya hai.
+M2. [SUB-HOOK 1] Aur ye koi chhota tool nahi. Ek sau baasath skills hain, bilkul free.
+M3. Product dhoondhna, listing likhna, price set karna, Shopify store banana. Seller ka poora kaam, end to end.
+M4. Ek skill competitor ka price check karke tumhara price fix kar deti hai.
+M5. [SUB-HOOK 2] Par asli game abhi baaki hai.
+M6. Product research wali skill paisa lagane se pehle bata deti hai: chalega ya doobega?
+M7. [SUB-HOOK 3] Aur setup? Bas ek command. Claude Code mein chalao, ho gaya.
+M8. Us dost ko bhejo jo Amazon pe bechta hai.
+M9. Follow karo aur SELLER comment karo. Command aur setup guide DM mein.
 
-TRIAL (frame-0 text: "Claude ne sellers ka kaam bhi le liya"). Order: T1, T2, M4, M5, M6, T3, M8
-T1. Claude ne ab Amazon aur Shopify sellers ka kaam bhi le liya.
-T2. Kisi ne seller ke poore kaam ke liye ek sau baasath free skills bana di hain. Product dhoondhne se listing tak.
-T3. Us dost ko bhejo jo Amazon ya Meesho pe bechta hai.
+TRIAL (frame-0 text: "Galat product = paisa doob gaya"). Different hook + angle (money loss).
+Order: T1, T2, M6, M2, M3, M7, T3, M9
+T1. Amazon pe galat product mein paisa lagaya, aur maal godown mein pada reh gaya?
+T2. [SUB-HOOK] Ruko. Agli baar paisa lagane se pehle Claude se poochh lo.
+T3. Us dost ko bhejo jo online business shuru karna chahta hai.
 
-ON-SCREEN BEATS (dark reference style like Orca, or the cream card look of the reference; one change every 3-5 s)
-- M1: product boxes piling up in a godown, a red "Unsold: 480 pcs" tag, ₹ amount dropping.
-- M2: Claude node -> "eCommerce Skills" repo card, chips "₹0 · Free", "MIT", "Open source".
-- M3: counter 0 -> 162 skills, platform chips Amazon / Shopify / Etsy / TikTok Shop pop in.
-- M4: product picker: "Steel bottle: CHALEGA ✓" (green) vs "Fidget spinner: DOOBEGA ✗" (red); then a listing card types itself.
-- M5: price bars Competitor A ₹549 / B ₹499 / C ₹529 -> "Your price ₹509"; Shopify checklist (Theme ✓, Products ✓).
-- M6: terminal card types: npx skills add nexscope-ai/eCommerce-Skills -g -> "✓ 162 skills installed".
-- M7: share sheet. M8: Follow + comment SELLER + DM card "eCommerce Skills setup guide".
-- Credit line on screen: "github.com/nexscope-ai/eCommerce-Skills · by Nexscope · not sponsored".
-- Product, prices and counts on screen are example values (say "example" small on the cards).
+SUB-HOOK MAP (a new reason to keep watching every 4-6 s)
+- 0 s: hook (Claude ne sellers ko bhi nahi chhoda)
+- ~6 s: "Aur ye koi chhota tool nahi" + 162 counter
+- ~16 s: "Par asli game abhi baaki hai" (open loop)
+- ~19 s: payoff "chalega ya doobega?" (green CHALEGA vs red DOOBEGA)
+- ~24 s: "Aur setup? Bas ek command" (terminal types the command)
+
+ON-SCREEN BEATS (one change every 3-5 s)
+- M1: Claude node wires into Amazon + Shopify cards; "OPEN SOURCE" stamp; credit line "by Nexscope".
+- M2: counter 0 -> 162 skills, chip "₹0 · Free · MIT".
+- M3: 4 cards tick in a row: Product -> Listing -> Price -> Store ("end to end").
+- M4: price bars Competitor A ₹549 / B ₹499 / C ₹529 -> "Your price ₹509" (example).
+- M5: screen dims, text "ASLI GAME 👀".
+- M6: two products side by side: "Steel bottle: CHALEGA ✓" (green) vs "Fidget spinner: DOOBEGA ✗" (red) (example).
+- M7: terminal types: npx skills add nexscope-ai/eCommerce-Skills -g -> "✓ 162 skills installed".
+- M8: share sheet. M9: Follow + comment SELLER + DM card "eCommerce Skills setup guide".
+- T1: boxes pile up in a godown, red tag "Unsold: 480 pcs" (example). T2: Claude chat bubble "Ye product chalega?".
+- Credit line on every scene: "github.com/nexscope-ai/eCommerce-Skills · by Nexscope · not sponsored".
 
 FACTS (GitHub + README, 21 Dec 2026)
 - MIT licence, free, by Nexscope. 162 skills (SKILL.md count). 1,770 stars.
-- Platforms: Amazon, Shopify, eBay, Etsy, TikTok Shop, Walmart. No Flipkart / Meesho skills (product research,
-  listing and pricing skills still help there; say it in the guide, not as a claim in the reel).
-- Install: npx skills add nexscope-ai/eCommerce-Skills -g. Works in Claude Code, Codex, Cursor, Windsurf.
-- Claude / Codex plan is your own (not free). Skills need no API key; the README also links Nexscope's paid MCP/API.
+- Skills checked: dropshipping-product-research, product-description-generator, competitor-price-tracker,
+  shopify-store-setup, etsy-seo, tiktok-shop-ads, ecommerce-growth-strategy.
+- Platforms: Amazon, Shopify, eBay, Etsy, TikTok Shop, Walmart. No Flipkart / Meesho skills.
+- Install: npx skills add nexscope-ai/eCommerce-Skills -g (Claude Code, Codex, Cursor, Windsurf).
+- The skills give advice and drafts; they do not log in to your Amazon account by themselves. Claude / Codex plan is your own.
 
 PINNED COMMENT
-Command + setup guide 👇 SELLER comment karo, DM mein aa jayega (follow zaroori). Credit: github.com/nexscope-ai/eCommerce-Skills.
+Command + setup guide 👇 SELLER comment karo, DM mein aa jayega (follow zaroori). Credit: Nexscope, github.com/nexscope-ai/eCommerce-Skills.
 Aap kahan bechte ho: Amazon, Flipkart ya Meesho?
-
-5 HOOK OPTIONS (if you want to swap)
-1. Galat product = paisa doob gaya (loss, used for MAIN)
-2. Claude ne sellers ka kaam bhi le liya (reference angle, used for TRIAL)
-3. Amazon seller ho? Ye 162 free AI skills dekho
-4. Paisa lagane se pehle pata karo: chalega ya doobega?
-5. Listing, price, product research: ab ek AI karega

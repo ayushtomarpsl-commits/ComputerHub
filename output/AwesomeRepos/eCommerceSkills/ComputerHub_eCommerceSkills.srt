@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:01,359
+Bhai Claude ne Amazon aur
+
+2
+00:00:01,379 --> 00:00:03,406
+Shopify sellers ko bhi nahi chhoda,
+
+3
+00:00:03,426 --> 00:00:04,771
+kyunki kisi Chanakya ne
+
+4
+00:00:04,791 --> 00:00:07,197
+full e-commerce skills open source kar diya
+
+5
+00:00:07,217 --> 00:00:09,290
+Aur ye koi chhota tool nahi.
+
+6
+00:00:09,310 --> 00:00:10,505
+162 skills hain,
+
+7
+00:00:10,525 --> 00:00:11,343
+bilkul free.
+
+8
+00:00:11,363 --> 00:00:13,249
+Product dhoondhna, listing likhna,
+
+9
+00:00:13,269 --> 00:00:15,350
+price set karna, Shopify store banana.
+
+10
+00:00:15,370 --> 00:00:17,108
+Seller ka poora kaam, end to end.
+
+11
+00:00:17,128 --> 00:00:19,233
+Ek skill competitor ka price check karke
+
+12
+00:00:19,253 --> 00:00:20,805
+tumhara price fix kar deti hai.
+
+13
+00:00:20,825 --> 00:00:21,708
+Par asli game
+
+14
+00:00:21,728 --> 00:00:22,830
+abhi baaki hai.
+
+15
+00:00:22,850 --> 00:00:24,493
+Product research wali skill
+
+16
+00:00:24,513 --> 00:00:26,665
+paisa lagane se pehle bata deti hai:
+
+17
+00:00:26,685 --> 00:00:27,760
+chalega ya doobega?
+
+18
+00:00:27,780 --> 00:00:29,242
+Aur setup? Bas ek command.
+
+19
+00:00:29,262 --> 00:00:31,009
+Claude Code mein chalao, ho gaya.
+
+20
+00:00:31,029 --> 00:00:32,015
+us dost ko bhejo jo
+
+21
+00:00:32,035 --> 00:00:33,186
+Amazon pe bechta hai 📤
+
+22
+00:00:33,206 --> 00:00:34,040
+Follow karo aur
+
+23
+00:00:34,060 --> 00:00:35,239
+SELLER comment karo 👇
+
+24
+00:00:35,259 --> 00:00:36,830
+command aur setup guide DM mein 📩

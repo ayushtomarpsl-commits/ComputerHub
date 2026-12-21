@@ -1,0 +1,28 @@
+eCOMMERCE SKILLS (MAIN REEL): ComputerHub_eCommerceSkills.mp4
+
+CAPTION
+Claude ne Amazon aur Shopify sellers ko bhi nahi chhoda 🛒 162 free e-commerce skills, open source.
+
+Naam: eCommerce Skills (github.com/nexscope-ai/eCommerce-Skills), Nexscope ka banaya, MIT licence.
+
+Kya karta hai:
+- Paisa lagane se pehle batata hai product chalega ya doobega
+- Product listing likh deta hai (title, bullets, description)
+- Competitor ka price dekh ke tumhara price suggest karta hai
+- Shopify store setup ki checklist
+- Amazon, Shopify, Etsy, TikTok Shop, eBay, Walmart
+
+Setup: Claude Code ya Codex mein ek command. Skills free hain, Claude ya Codex ka plan aapka apna lagta hai.
+
+Follow karo aur SELLER comment karo. Command + setup guide + 10 ready prompts DM mein 📩
+
+Amazon seller Hindi, Shopify AI, Claude Code ecommerce, AI for online business, product research AI, Amazon listing AI, Meesho Flipkart seller tips
+
+#amazonseller #claudecode #ecommerce #aitools #computerhub
+
+PINNED COMMENT
+Command + setup guide 👇 SELLER comment karo, DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aap kahan bechte ho: Amazon, Flipkart ya Meesho?
+
+ALT TEXT
+Claude connects to Amazon and Shopify, a GitHub card shows nexscope-ai/eCommerce-Skills open source, a counter reaches 162 skills, cards for product, listing, price and Shopify store tick green, a price check sets "your price", and two products are marked CHALEGA and DOOBEGA. Credit Nexscope.
