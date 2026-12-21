@@ -1,0 +1,30 @@
+REFERENCE REEL TRANSCRIPT (for study only, do not copy word-for-word)
+https://www.instagram.com/p/DhKlf41Rwle/ by @aiburner_official, posted 20 Dec 2026, 40.5 s
+Stats (read 21 Dec 2026): 250,536 plays, 3,386 likes, 4,703 comments. Keyword: SELLER.
+Format: face to camera with a mic, handwritten caption word at the bottom, cream/beige UI cards on top half
+(repo card, "₹0 free to use", Claude -> Amazon/Shopify node, "158 skills" list, product picker, price check bars,
+Shopify store setup, Product Research comparison, "paste link -> install" card). Hook title on frame 0:
+"Automate Your E-commerce With Claude".
+Repo shown: github.com/nexscope-ai/eCommerce-Skills
+
+TRANSCRIPT (Hinglish, as spoken)
+[0:00] Bhai Claude ne Amazon aur Shopify sellers ko bhi nahi chhoda, kyunki kisi Chanakya ne Claude ka full
+       e-commerce skills open source kar diya hai.
+[0:06] Isse tum product dhoondhne se lekar listing banane tak ka poora seller ka kaam end to end manage kar sakte ho.
+[0:11] Skill ka naam hai eCommerce Skills, aur isme 162 agent skills hain.
+[0:15] Ek agent batayega kaunsa product chalega, ek agent us product ki listing likhega, ek agent competitor ke price
+       ko check karke tumhare prices fix karega, aur ek agent Shopify store ka kaam sambhalega.
+[0:25] Aur iska craziest part hai product research wala agent, jo paisa lagane se pehle batata hai: chalega ya doobega?
+[0:31] Setup easy hai, bas Claude mein link paste karo aur bolo install kar de.
+[0:34] Baaki link aur setup guide ke liye comment karo SELLER, DM mein bhej dunga.
+[0:37] Aur aisi amazing AI knowledge se update rehne ke liye mujhe follow kar lena. I will see you in the next one.
+
+FACT CHECK (GitHub API + README, 21 Dec 2026)
+- Repo: nexscope-ai/eCommerce-Skills, owner Nexscope (a company), NOT a person called Chanakya. MIT licence, 1,770 stars.
+- 162 SKILL.md files: TRUE (the reel's own screen says 158; the voice says 162; the repo has 162).
+- They are "skills" (instruction files) the agent reads, not 162 separate agents.
+- Skills exist for: dropshipping-product-research, product-description-generator, competitor-price-tracker,
+  shopify-store-setup, etsy-seo, tiktok-shop-ads, ecommerce-growth-strategy (all checked).
+- Platforms: Amazon, Shopify, eBay, Etsy, TikTok Shop, Walmart. No Flipkart or Meesho skills.
+- Install: npx skills add nexscope-ai/eCommerce-Skills -g (Claude Code, Codex, Cursor, Windsurf, OpenClaw).
+- README: "No binaries, no API keys". Free. Claude/Codex plan is your own. README also links Nexscope's paid MCP/API.
