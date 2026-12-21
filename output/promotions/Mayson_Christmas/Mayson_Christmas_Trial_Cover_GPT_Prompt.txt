@@ -1,0 +1,28 @@
+PROMPT FOR CHATGPT (image generation) - Mayson Christmas cards (TRIAL reel) cover (ComputerHub_Mayson_Christmas_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A young Indian man (about 20-26) in a green sweater holding an open gift box with both hands and an excited face. Warm light and small glowing Christmas cards fly up out of the box: a snow globe card, a fireplace card, a gingerbread card. Realistic photo style, the person in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold sans-serif like Poppins ExtraBold, warm white, three lines):
+"CHRISTMAS GIFT"
+"KHUD BANAO"
+"FREE"
+Put a rounded gold (#F5C96B) outline box around the word "FREE" and colour that word gold.
+
+LABEL (under the headline, gold #F5C96B rounded rectangle, dark red bold text): "11 Christmas cards"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Deep crimson background (#3A0610 to #8E1426) behind the headline with soft snow and warm fairy lights, blending into the photo below.
+- Gold is the main accent. Green only for the Christmas tree.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark, no real logos, no brand names.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'CHRISTMAS GIFT' / 'KHUD BANAO' / 'FREE', gold label '11 Christmas cards', tag '@computer__hub'. Change nothing else."
