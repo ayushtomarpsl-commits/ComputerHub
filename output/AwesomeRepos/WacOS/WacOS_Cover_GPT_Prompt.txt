@@ -1,0 +1,26 @@
+PROMPT FOR CHATGPT (image generation) - WacOS (MAIN reel) cover (ComputerHub_WacOS.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A young Indian man (about 20-26) holding an open laptop towards the camera with a surprised, happy face. The laptop screen is torn down the middle like paper: the left half shows a light blue abstract flower wallpaper with a plain taskbar, the right half shows a purple and blue wallpaper with a glass dock of colourful app icons. Realistic photo style with paper cut-out props on a warm wooden desk, the person in the middle-lower part of the frame.
+
+MAIN HEADLINE (upper-middle, very large, bold condensed sans-serif like Impact, on a torn cream paper strip with two pieces of yellow tape, two lines):
+"YE MAC HAI"
+"YA WINDOWS?"
+Put the word "WINDOWS?" in orange-red (#D8401F). All other words dark navy (#1D2230).
+
+LABEL (under the headline, green #1C9A5B paper label, white bold text): "₹0 free tool"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Warm wooden desk, window light stripes, real paper shadows. Premium, high contrast.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no Apple logo, no Windows logo.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: headline 'YE MAC HAI' / 'YA WINDOWS?', green label '₹0 free tool', tag '@computer__hub'. Change nothing else."
