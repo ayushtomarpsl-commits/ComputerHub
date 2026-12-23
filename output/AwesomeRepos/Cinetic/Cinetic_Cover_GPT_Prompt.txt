@@ -2,7 +2,7 @@ PROMPT FOR CHATGPT (image generation) - Cinetic (MAIN reel) cover (ComputerHub_C
 
 Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
 
-SCENE: A young Indian online seller (about 22-30) at a small desk at night, holding one plain kurti in one hand and looking at a laptop with a surprised, happy face. The laptop screen shows a vertical ad video of the same kurti with a play button. One loose printed photo of the kurti lies on the desk. Realistic photo style, the person in the middle-lower part of the frame.
+SCENE: A young Indian online seller (about 22-30) at a small desk at night, holding a pair of jhumka earrings in one hand and looking at a laptop with a surprised, happy face. The laptop screen shows a vertical ad video of the same earrings with a play button. One loose printed photo of the earrings lies on the desk. Realistic photo style, the person in the middle-lower part of the frame.
 
 TOP BADGE (small, near-black pill with a thin orange border, light text): "INSANE REPOS"
 

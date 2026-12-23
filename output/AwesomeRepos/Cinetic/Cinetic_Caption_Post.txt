@@ -15,6 +15,7 @@ Pehle ye jaan lo:
 - Skill free hai. Claude Code ke liye paid Claude plan chahiye.
 - Ye photo ko animate karta hai, product ko shoot nahi karta. Photo saaf honi chahiye.
 - Python aur FFmpeg install karna padega.
+- Pehla draft perfect nahi aata. Humne jhumke wala ad do baar theek karwaya.
 
 Follow karo aur VIDEO comment karo. Setup aur paanch ready brief DM mein 📩
 
@@ -27,4 +28,4 @@ VIDEO comment karo, setup aur brief DM mein aa jayenge (follow zaroori) 📩 DM 
 Aap kya bechte ho?
 
 ALT TEXT
-A finished product ad plays behind a headline saying Claude did not spare ad makers. One product photo and a three-line brief go into Claude Code, the finished ad plays, the price changes from 499 to 449 rupees, and a clear photo is compared with a blurry one. Credit Leon Lin.
+A finished product ad plays behind a headline saying Claude did not spare ad makers. One photo of jhumka earrings and a three-line brief go into Claude Code, the finished ad plays, the price changes from 499 to 449 rupees, and a clear photo is compared with a blurry one. Credit Leon Lin.
