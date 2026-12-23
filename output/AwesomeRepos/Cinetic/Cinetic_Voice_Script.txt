@@ -1,0 +1,20 @@
+CINETIC (Leonxlnx/cinetic), Insane Repos series, part 2 of eCommerce Skills. Script of 23 Dec 2026.
+Hooks picked by Ayush: main 1, trial 1. One ElevenLabs take: M1-M9, then T1-T3.
+
+MAIN (frame-0 text: "Claude ne ad walon ko bhi nahi chhoda")
+M1. Bhai Claude ne ad banane walon ko bhi nahi chhoda. Ek product photo do, poora ad video bana deta hai.
+M2. Photo daalo, teen line mein likho kya bechna hai aur kitne ka hai.
+M3. Script Claude likhega, animation aur music bhi wahi lagayega. Ek kami bhi hai, wo end mein.
+M4. Pehle ye ad dekho.
+M5. Daam badal gaya? Ek line likho, naya video nikal aayega.
+M6. Ab kami. Ye tumhari photo se hi kaam karta hai. Photo kharab, to ad bhi kharab.
+M7. Skill ka naam Cinetic hai, ye free hai. Claude Code ka paid plan lagega.
+M8. Us dost ko bhejo jo online saamaan bechta hai.
+M9. Follow karo aur VIDEO comment karo. Setup aur paanch ready brief DM mein.
+
+TRIAL (frame-0 text: "30 second ka video = ₹4,000")
+Order: T1, M2, M3, M4, T2, M6, T3, M9
+(M7 is on-screen text in the trial: "Cinetic: free. Claude Code: paid plan")
+T1. Log tees second ke product video ka chaar hazaar lete hain. Ye kaam ab Claude Code se seekh lo.
+T2. Client ko do video bhejo, ek offer wala aur ek bina offer ka.
+T3. Us dost ko bhejo jo video editing seekhna chahta hai.

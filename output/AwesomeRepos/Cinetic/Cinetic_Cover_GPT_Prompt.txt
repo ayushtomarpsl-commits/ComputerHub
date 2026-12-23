@@ -1,0 +1,30 @@
+PROMPT FOR CHATGPT (image generation) - Cinetic (MAIN reel) cover (ComputerHub_Cinetic.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A young Indian online seller (about 22-30) at a small desk at night, holding one plain kurti in one hand and looking at a laptop with a surprised, happy face. The laptop screen shows a vertical ad video of the same kurti with a play button. One loose printed photo of the kurti lies on the desk. Realistic photo style, the person in the middle-lower part of the frame.
+
+TOP BADGE (small, near-black pill with a thin orange border, light text): "INSANE REPOS"
+
+MAIN HEADLINE (upper-middle, very large, bold sans-serif like Poppins ExtraBold, white, two lines):
+"CLAUDE NE AD WALON KO"
+"BHI NAHI CHHODA"
+Put a rounded orange (#FF8A3D) outline box around the words NAHI CHHODA, in italics.
+
+LABEL (under the headline, orange #FF8A3D rounded rectangle, white bold text): "1 photo se poora ad"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Dark warm background (#0A0908) behind the headline with a faint grid and soft orange glow, blending into the photo below. Premium, high contrast.
+- Orange (#FF8A3D) is the only accent. Green only for ticks, no red.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no Amazon, Shopify, Flipkart, GitHub, Anthropic or Claude logos, no brand names on boxes or laptop.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'INSANE REPOS', headline 'CLAUDE NE AD WALON KO' / 'BHI NAHI CHHODA', orange label '1 photo se poora ad',
+tag '@computer__hub'. Change nothing else."

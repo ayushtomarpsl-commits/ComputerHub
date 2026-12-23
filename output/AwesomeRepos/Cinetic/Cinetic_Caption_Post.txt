@@ -1,0 +1,30 @@
+CINETIC (MAIN REEL): ComputerHub_Cinetic.mp4
+
+CAPTION
+Claude ne ad banane walon ko bhi nahi chhoda 🎬 Ek product photo aur teen line ka brief do, ad video ban jaata hai.
+
+Skill ka naam Cinetic hai (github.com/Leonxlnx/cinetic), Leon Lin ne banayi, MIT licence.
+
+Kaise chalta hai:
+- Claude Code mein skill install karo
+- Product ki photo folder mein rakho
+- Likho kya bechna hai, daam kya hai, screen pe kaunsi line aaye
+- Video ke saath uska code bhi milta hai, isliye daam baad mein badal sakte ho
+
+Pehle ye jaan lo:
+- Skill free hai. Claude Code ke liye paid Claude plan chahiye.
+- Ye photo ko animate karta hai, product ko shoot nahi karta. Photo saaf honi chahiye.
+- Python aur FFmpeg install karna padega.
+
+Follow karo aur VIDEO comment karo. Setup aur paanch ready brief DM mein 📩
+
+product ad video kaise banaye, Claude Code Hindi, AI ad video, Meesho Flipkart seller tips, Instagram ad for small business
+
+#claudecode #onlinebusiness #productvideo #aitools #computerhub
+
+PINNED COMMENT
+VIDEO comment karo, setup aur brief DM mein aa jayenge (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aap kya bechte ho?
+
+ALT TEXT
+A finished product ad plays behind a headline saying Claude did not spare ad makers. One product photo and a three-line brief go into Claude Code, the finished ad plays, the price changes from 499 to 449 rupees, and a clear photo is compared with a blurry one. Credit Leon Lin.
