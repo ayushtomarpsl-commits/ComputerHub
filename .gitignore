@@ -40,6 +40,8 @@
 /output/**/repo_assets/
 /output/**/hyperframes/
 /output/**/client/
+# (23 Dec 2026) Ayush asked to push the finished SMEPay v5 files; ui/, voice/, the script plan and the DM text stay local
+!/output/promotions/SMEPay_v5/client/
 /output/**/[Vv]oice/
 /output/**/Recording*.mp4
 /output/**/Raw ref*/

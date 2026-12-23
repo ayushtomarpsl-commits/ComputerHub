@@ -1,0 +1,29 @@
+PROMPT FOR CHATGPT (image generation) - SMEPay v5 TRIAL reel (SMEPay_v5_Trial.mp4) cover
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: A brown cardboard parcel on a wooden desk with a big faded red rubber stamp mark across it, and a yellow courier bill half under it. No people.
+
+TOP BADGE (small torn paper strip with tape, dark bold text): "COMPUTER HUB"
+
+MAIN HEADLINE (upper-middle, very large, heavy condensed letters like Impact, dark navy on a torn cream paper strip, two lines):
+"COD PARCEL"
+"WAPAS AA GAYA?"
+Colour the first word of the second line red-orange (#D8401F).
+
+LABEL (under the headline, green #1C9A5B paper label, slightly tilted, white bold text): "₹99 advance maango"
+
+SMALL LINE (under the label, dark text on a small cream paper slip): "Parcel bhejne se pehle"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Real warm wooden desk seen from above, soft window light with diagonal shadows, cut paper with rough edges, light tape. Same look as the reel.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635), because Instagram crops the cover.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words.
+- No watermark. No real logos: no SMEPay, UPI, bank, Claude, WhatsApp or gateway logos. No QR code that can be scanned.
+- Big, sharp, readable as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'COMPUTER HUB', headline 'COD PARCEL' / 'WAPAS AA GAYA?', green label '₹99 advance maango', line 'Parcel bhejne se pehle', tag '@computer__hub'. Change nothing else."

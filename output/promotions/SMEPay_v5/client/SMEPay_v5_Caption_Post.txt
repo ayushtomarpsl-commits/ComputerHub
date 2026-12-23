@@ -1,0 +1,29 @@
+SMEPAY V5 (MAIN REEL): SMEPay_v5_Main.mp4
+
+CAPTION
+Website bana li, ab customer paisa kaise dega? (Ad, affiliate link)
+
+Claude Code se site ban jaati hai, par UPI payment alag se jodna padta hai. Reel mein SMEPay use kiya hai. Uska SDK Claude Code ko do aur bolo: isse meri site mein UPI payment jod do.
+
+Checkout pe QR khulta hai, customer pay karta hai, order paid ho jaata hai. Pehle test mode mein chalao, usme asli paisa nahi katta.
+
+Fee: ₹5 har successful UPI payment pe, tax alag. ₹2,000 se upar 0.4% MDR bhi lagta hai. 2% + GST wale gateway pe ₹2,000 ke order ka ₹47.20 banta hai.
+
+Pehle ye jaan lo:
+- Sirf UPI chalta hai. Card ya EMI chahiye to ye aapke kaam ka nahi.
+- Live jaane ke liye KYC lagega.
+- Chhote order (lagbhag ₹212 se kam) pe 2% wala sasta padta hai.
+- Screens demo hain.
+
+Follow karo aur PAY comment karo. Link aur setup DM mein 📩
+
+website mein payment kaise jode, UPI payment integration Hindi, Claude Code website, UPI QR checkout
+
+#claudecode #upi #webdevelopment #onlinebusiness #computerhub
+
+PINNED COMMENT
+PAY comment karo, link aur setup DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aapki site pe abhi payment kaise lete ho?
+
+ALT TEXT
+A small mug shop website lies on a desk with a label saying payment is missing. Claude Code gets one line asking it to add UPI payment. A demo checkout shows a QR code and the order is stamped paid. Two paper bills compare a 2 percent gateway (47.20 rupees on a 2,000 rupee order) with a 5 rupee flat fee plus tax. Stamps say UPI only and KYC needed.

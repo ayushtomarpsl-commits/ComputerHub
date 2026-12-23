@@ -1,0 +1,19 @@
+MAIN REEL
+Website bana li Claude se. Ab customer paisa kaise dega?
+Login, design, sab ban gaya. Payment pe atak gaye?
+Claude Code ko bolo: is SDK se meri site mein UPI payment jod do.
+Checkout pe QR khulta hai. Customer pay karta hai, aur order paid ho jaata hai.
+Pehle test mode mein chalao. Asli paisa nahi katega, fee bhi nahi lagegi.
+Ab fee suno. Do hazaar ke order pe, do percent wala gateway saintalis rupaye leta hai. Yahan paanch, plus tax.
+Naam hai SMEPay. Sirf UPI chalta hai, aur live jaane ke liye KYC lagega.
+Us dost ko bhejo jisne website bana li, par payment nahi joda.
+Follow karo aur PAY comment karo. Link aur setup DM mein.
+
+TRIAL REEL
+COD parcel wapas aa gaya. Courier ka paisa kisne bhara?
+Aapne. Agli baar parcel bhejne se pehle, ninyanve rupaye advance maango.
+Payment link banao, WhatsApp pe bhejo. Customer UPI se bhar deta hai.
+Baaki paisa delivery pe lo. Jo advance na de, us order ko pehle call karke confirm karo.
+Link SMEPay se banta hai. Har successful payment pe paanch rupaye, tax alag.
+Us dost ko bhejo jo COD pe saamaan bechta hai.
+Follow karo aur PAY comment karo. Link aur setup DM mein.
