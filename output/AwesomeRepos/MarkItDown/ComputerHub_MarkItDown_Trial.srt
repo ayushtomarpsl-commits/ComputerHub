@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:01,477
+Exam ke 100 page ke notes
+
+2
+00:00:01,497 --> 00:00:02,495
+Claude mein daale?
+
+3
+00:00:02,515 --> 00:00:03,625
+Sirf page ki photo pe
+
+4
+00:00:03,645 --> 00:00:05,144
+1.5 lakh tokens tak lag sakte hain.
+
+5
+00:00:05,164 --> 00:00:07,034
+Claude har page ka text padhta hai,
+
+6
+00:00:07,054 --> 00:00:08,464
+aur us page ki photo bhi.
+
+7
+00:00:08,484 --> 00:00:09,743
+Iska free ilaaj hai,
+
+8
+00:00:09,763 --> 00:00:11,178
+par ek jagah wo fail hua.
+
+9
+00:00:11,198 --> 00:00:11,905
+Wo end mein.
+
+10
+00:00:11,925 --> 00:00:13,710
+Humne 20 page pe try kiya.
+
+11
+00:00:13,730 --> 00:00:15,914
+PDF mein kareeb 45,000 tokens lage,
+
+12
+00:00:15,934 --> 00:00:17,667
+text file mein kareeb 17,000.
+
+13
+00:00:17,687 --> 00:00:19,407
+PDF ko text banane wala tool
+
+14
+00:00:19,427 --> 00:00:21,725
+Microsoft ka hai, naam MarkItDown.
+
+15
+00:00:21,745 --> 00:00:23,176
+Free hai, ek baar install karo,
+
+16
+00:00:23,196 --> 00:00:24,459
+phir ek command lagti hai.
+
+17
+00:00:24,479 --> 00:00:25,859
+Ab wo fail wali baat.
+
+18
+00:00:25,879 --> 00:00:27,433
+Scan kiye hue notes daale to
+
+19
+00:00:27,453 --> 00:00:28,710
+text file khaali nikli.
+
+20
+00:00:28,730 --> 00:00:30,501
+Scan wali PDF seedhi hi do.
+
+21
+00:00:30,521 --> 00:00:31,867
+us dost ko bhejo jiske
+
+22
+00:00:31,887 --> 00:00:32,769
+exam aane wale hain 📤
+
+23
+00:00:32,789 --> 00:00:33,726
+Follow karo aur
+
+24
+00:00:33,746 --> 00:00:34,681
+LIMIT comment karo 👇
+
+25
+00:00:34,701 --> 00:00:35,340
+poore steps DM mein

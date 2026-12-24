@@ -1,0 +1,30 @@
+MARKITDOWN (TRIAL REEL): ComputerHub_MarkItDown_Trial.mp4
+
+CAPTION
+Exam ke 100 page ke notes Claude mein daale? Sirf page ki photo pe 1.5 lakh tokens tak lag sakte hain 📚
+
+Claude har page ka text bhi padhta hai aur photo bhi. Notes mein aksar text hi kaafi hota hai.
+
+Humne 20 page pe try kiya: PDF mein kareeb 45,000 tokens, text file mein kareeb 17,000.
+
+Exam se pehle aise karo:
+- Google Drive mein PDF pe right click, Open with, Google Docs
+- File, Download, Plain Text (.txt)
+- Wo text file Claude ko do aur sawaal poocho
+
+Command wala tool chahiye to MarkItDown hai, Microsoft ka, free (github.com/microsoft/markitdown).
+
+Scan kiye hue notes ko mat badlo, hamari text file khaali nikli thi. Wo PDF seedhi hi do.
+
+Follow karo aur LIMIT comment karo. Poore steps DM mein 📩
+
+exam ki taiyari Claude se, Claude Hindi, PDF notes to text, students ke liye AI tools, Claude limit
+
+#examprep #students #claudeai #studytips #computerhub
+
+PINNED COMMENT
+LIMIT comment karo, steps DM mein aa jayenge (follow zaroori) 📩
+Kaunse exam ki taiyari chal rahi hai?
+
+ALT TEXT
+A stack of 100 pages flips while a counter climbs to 1,55,100 tokens for page photos. A 20 page test shows about 45,000 tokens as a PDF and about 17,000 as a text file. MarkItDown by Microsoft converts it. A scanned page turns into an empty file with 0 words. Credit Microsoft.

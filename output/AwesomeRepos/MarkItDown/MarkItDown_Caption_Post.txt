@@ -1,0 +1,29 @@
+MARKITDOWN (MAIN REEL): ComputerHub_MarkItDown.mp4
+
+CAPTION
+Claude ke ₹2,399 har mahine, phir bhi limit khatam? Ek baar apni PDF dekho 📄
+
+Claude PDF ke har page ka text bhi leta hai aur us page ki photo bhi. Photo ke tokens alag se lagte hain.
+
+Humne 20 page ki PDF pe test kiya, Claude Code mein:
+- PDF: kareeb 45,000 tokens
+- Wahi PDF text file banakar: kareeb 17,000 tokens
+- Teen mein se do jawab same aaye
+- Chart wala jawab text file se nahi mila
+
+Tool ka naam MarkItDown hai, Microsoft ka free tool (github.com/microsoft/markitdown). Python chahiye. Install nahi karna to Google Docs se bhi ho jaata hai, guide mein dono tareeke hain.
+
+Chart ya scan wali PDF ko mat badlo, seedhi hi do. Aapki PDF mein number alag aayega.
+
+Follow karo aur LIMIT comment karo. Poore steps DM mein 📩
+
+Claude limit khatam kaise bachaye, Claude tokens Hindi, PDF to text free, MarkItDown Hindi, Claude Pro India price
+
+#claudeai #claudecode #markitdown #aitools #computerhub
+
+PINNED COMMENT
+LIMIT comment karo, steps DM mein aa jayenge (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aapki Claude limit din mein kitni baar khatam hoti hai?
+
+ALT TEXT
+A Claude Pro card shows 2,399 rupees a month while PDF pages fill a usage bar until it says limit khatam. One page splits into text and a photo. A 20 page PDF uses about 45,000 tokens and the same file as text about 17,000. Microsoft's MarkItDown converts it with one command. A chart question fails in the text file. Credit Microsoft.

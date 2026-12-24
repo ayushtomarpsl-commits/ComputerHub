@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:03,132
+Claude ke ₹2,399 har mahine dete ho,
+
+2
+00:00:03,152 --> 00:00:04,187
+phir bhi limit khatam?
+
+3
+00:00:04,207 --> 00:00:05,560
+Wajah shayad aapki PDF hai.
+
+4
+00:00:05,580 --> 00:00:07,450
+Claude har page ka text padhta hai,
+
+5
+00:00:07,470 --> 00:00:08,880
+aur us page ki photo bhi.
+
+6
+00:00:08,900 --> 00:00:10,159
+Iska free ilaaj hai,
+
+7
+00:00:10,179 --> 00:00:11,594
+par ek jagah wo fail hua.
+
+8
+00:00:11,614 --> 00:00:12,321
+Wo end mein.
+
+9
+00:00:12,341 --> 00:00:13,884
+Humne 20 page ki PDF di
+
+10
+00:00:13,904 --> 00:00:15,588
+aur teen sawaal pooche.
+
+11
+00:00:15,608 --> 00:00:17,192
+Kareeb 45,000 tokens lage.
+
+12
+00:00:17,212 --> 00:00:19,293
+Phir usi PDF ki text file di.
+
+13
+00:00:19,313 --> 00:00:20,690
+Is baar kareeb 17,000.
+
+14
+00:00:20,710 --> 00:00:22,380
+Do sawaalon ke jawab same aaye.
+
+15
+00:00:22,400 --> 00:00:23,615
+Teesre ka jawab mila hi nahi.
+
+16
+00:00:23,635 --> 00:00:25,355
+PDF ko text banane wala tool
+
+17
+00:00:25,375 --> 00:00:27,672
+Microsoft ka hai, naam MarkItDown.
+
+18
+00:00:27,692 --> 00:00:29,123
+Free hai, ek baar install karo,
+
+19
+00:00:29,143 --> 00:00:30,390
+phir ek command lagti hai.
+
+20
+00:00:30,410 --> 00:00:31,846
+Teesra sawaal ek chart ka tha,
+
+21
+00:00:31,866 --> 00:00:33,933
+aur text file mein chart aaya hi nahi.
+
+22
+00:00:33,953 --> 00:00:35,832
+Isliye chart wali PDF seedhi hi do.
+
+23
+00:00:35,852 --> 00:00:38,077
+us dost ko bhejo jo roz bolta hai
+
+24
+00:00:38,097 --> 00:00:38,959
+limit khatam ho gayi 📤
+
+25
+00:00:38,979 --> 00:00:39,916
+Follow karo aur
+
+26
+00:00:39,936 --> 00:00:40,871
+LIMIT comment karo 👇
+
+27
+00:00:40,891 --> 00:00:41,530
+poore steps DM mein
