@@ -1,0 +1,26 @@
+AI SEO TEST: voice script, word for word (24 Dec 2026). Hook 3 for both reels, picked by Ayush.
+
+MAIN (M1 to M12)
+M1. Client ne AI SEO ke ye das terms poochh liye, to kitne bata paoge? Score gino.
+M2. End mein Google khud inme se teen kaat dega.
+M3. Query fan-out. Schema. Entity stacking. Brand mentions. Citation sites.
+M4. Semantic network. Passage optimization. Semantic triples. Listicles. Press syndication.
+M5. Paanch se kam aaye? Koi baat nahi, ab Google ki apni guide dekho.
+M6. Schema: AI search ke liye zaroori nahi.
+M7. Passage ke chhote tukde: zaroori nahi. Triples, yaani AI ke liye alag style mein likhna: wo bhi zaroori nahi.
+M8. Aur sirf ranking ke liye har sawaal ka alag page banaya, to wo Google ki spam policy todta hai.
+M9. Google ko aapka apna experience chahiye, jo doosri site pe na mile.
+M10. Humne Claude se apna page isi guide pe check karwaya: do pass, ek fail.
+M11. SEO wale dost ko bhejo, uska score poochho.
+M12. Follow karo aur apna score comment karo. Dason terms ka matlab aur wahi prompt DM mein.
+
+TRIAL (T1 to T9)
+T1. Google ke AI jawab mein aapki dukaan ka naam nahi aata? Agency ko paise dene se pehle ye check khud karo.
+T2. Google ki apni guide mein paanch cheezein hain jo aap chhod sakte ho. Paanchvi sunke apna quotation check karna.
+T3. Ek, llms.txt file. Google Search ise ignore karta hai.
+T4. Do, page ko chhote tukdon mein todna. Teen, AI ke liye alag style mein likhna.
+T5. Chaar, nakli mentions. Google kehta hai, utne kaam ke nahi.
+T6. Paanch, schema. Google ke normal results mein kaam aata hai, AI search ke liye zaroori nahi.
+T7. To kya karein? Apne asli kaam ki photo aur experience daalo, aur Google Business Profile poora bharo.
+T8. Jo dost agency se AI SEO karwa raha hai, use bhejo.
+T9. Follow karo aur GUIDE comment karo. Paanchon points aur check karne ka prompt DM mein.
