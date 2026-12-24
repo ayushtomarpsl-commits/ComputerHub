@@ -1,0 +1,20 @@
+MARKITDOWN (microsoft/markitdown), Insane Repos series. Script of 24 Dec 2026.
+Hooks: main 1, trial 3. One ElevenLabs take: M1-M9, then T1-T4.
+
+MAIN (frame-0 text: "₹2,399 diye, limit phir khatam?")
+M1. Claude ke 2,399 rupaye har mahine dete ho, phir bhi limit khatam? Wajah shayad aapki PDF hai.
+M2. Claude har page ka text padhta hai, aur us page ki photo bhi. Iska free ilaaj hai, par ek jagah wo fail hua. Wo end mein.
+M3. Humne bees page ki PDF di aur teen sawaal pooche. Kareeb paintaalees hazaar tokens lage.
+M4. Phir usi PDF ki text file di. Is baar kareeb satrah hazaar.
+M5. Do sawaalon ke jawab same aaye. Teesre ka jawab mila hi nahi.
+M6. PDF ko text banane wala tool Microsoft ka hai, naam MarkItDown. Free hai, ek baar install karo, phir ek command lagti hai.
+M7. Teesra sawaal ek chart ka tha, aur text file mein chart aaya hi nahi. Isliye chart wali PDF seedhi hi do.
+M8. Us dost ko bhejo jo roz bolta hai ki limit khatam ho gayi.
+M9. Follow karo aur LIMIT comment karo. Poore steps DM mein.
+
+TRIAL (frame-0 text: "100 page notes? 1.5 lakh tokens")
+Order: T1, M2, T2, M6, T3, T4, M9
+T1. Exam ke sau page ke notes Claude mein daale? Sirf page ki photo pe dedh lakh tokens tak lag sakte hain.
+T2. Humne bees page pe try kiya. PDF mein kareeb paintaalees hazaar tokens lage, text file mein kareeb satrah hazaar.
+T3. Ab wo fail wali baat. Scan kiye hue notes daale to text file khaali nikli. Scan wali PDF seedhi hi do.
+T4. Us dost ko bhejo jiske exam aane wale hain.
