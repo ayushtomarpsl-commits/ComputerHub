@@ -1,0 +1,30 @@
+PROMPT FOR CHATGPT (image generation) - AI SEO Test (TRIAL reel) cover (ComputerHub_AISEOTest_Trial.mp4)
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16).
+
+SCENE: An Indian bakery owner (about 35-45) behind the counter of a small shop with cakes in a glass case, looking worried at a phone in one hand and holding a paper quotation in the other hand. A few lines on the quotation are crossed out with a red pen. The paper text is blurred and not readable. Realistic photo style, the person in the middle-lower part of the frame.
+
+TOP BADGE (small, near-black pill with a thin orange border, light text): "AI SEO TEST"
+
+MAIN HEADLINE (upper-middle, very large, bold sans-serif like Poppins ExtraBold, white, two lines):
+"GOOGLE AI MEIN"
+"NAAM NAHI AATA?"
+Put a rounded orange (#FF8A3D) outline box around the words NAAM NAHI, in italics.
+
+LABEL (under the headline, orange #FF8A3D rounded rectangle, white bold text): "Pehle khud check karo"
+
+SMALL TAG (bottom of the safe zone, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Dark warm background (#0A0908) behind the headline with a faint grid and soft orange glow, blending into the photo below. Premium, high contrast.
+- Orange (#FF8A3D) is the main accent. Red only for the pen marks on the paper.
+- SAFE ZONE: keep the headline, label and main picture inside the CENTER 1080 x 1350 area (from y = 285 to y = 1635),
+  because Instagram crops the cover to 4:5 in the feed and 3:4 on the profile grid.
+- Nothing important in the top 250 px or the bottom 300 px.
+- Text must be spelled EXACTLY as written above, no extra words, no spelling changes.
+- No watermark. No real logos: no Google, OpenAI, Anthropic or Claude logos, no brand names on the laptop or phone.
+- Big, sharp, readable even as a small thumbnail on a phone.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+"Keep the same image, but fix the text exactly: badge 'AI SEO TEST', headline 'GOOGLE AI MEIN' / 'NAAM NAHI AATA?', orange label 'Pehle khud check karo',
+tag '@computer__hub'. Change nothing else."
