@@ -60,3 +60,35 @@ __pycache__/
 
 # too big for GitHub (over 100 MB) - keep local only
 /output/promotions/Mayson/recordings/rec1_071820.mp4
+
+# small upload copies of reels (made by output/Queue/small.py), duplicates of the real files
+/output/Queue/upload/
+
+# >>> not posted yet (written by output/Queue/queue.py)
+/output/AwesomeRepos/Cinetic/Cinetic_Trial_Caption_Post.txt
+/output/AwesomeRepos/Cinetic/ComputerHub_Cinetic_Trial*
+/output/AwesomeRepos/Job_HR/
+/output/AwesomeRepos/Job_Marketer/
+/output/AwesomeRepos/Job_VideoEditor/
+/output/AwesomeRepos/MarkItDown/ComputerHub_MarkItDown_Trial*
+/output/AwesomeRepos/MarkItDown/MarkItDown_Trial_Caption_Post.txt
+/output/AwesomeRepos/Orca/ComputerHub_Orca_Trial*
+/output/AwesomeRepos/Orca/Orca_Trial_Caption_Post.txt
+/output/AwesomeRepos/WacOS/ComputerHub_WacOS_Trial*
+/output/AwesomeRepos/WacOS/WacOS_Trial_Caption_Post.txt
+/output/AwesomeRepos/eCommerceSkills/ComputerHub_eCommerceSkills_Trial*
+/output/AwesomeRepos/eCommerceSkills/eCommerceSkills_Trial_Caption_Post.txt
+/output/BusinessAutomation/01_Gym/ComputerHub_GymFees_Trial*
+/output/BusinessAutomation/01_Gym/ComputerHub_GymFees_Trial_Hook2*
+/output/BusinessAutomation/01_Gym/GymFees_Trial_Caption_Post.txt
+/output/BusinessAutomation/01_Gym/GymFees_Trial_Hook2_Caption_Post.txt
+/output/BusinessAutomation/02_Clinic/
+/output/BusinessAutomation/03_Coaching/
+/output/BusinessAutomation/04_Travel/
+/output/BusinessAutomation/05_Cafe/
+/output/BusinessAutomation/06_Salon/
+/output/BusinessAutomation/S3_Quotation/
+/output/BusinessAutomation/S3_WhatsAppFees/
+/output/Trending/AISEOTest/AISEOTest_Trial_Caption_Post.txt
+/output/Trending/AISEOTest/ComputerHub_AISEOTest_Trial*
+# <<< not posted yet
