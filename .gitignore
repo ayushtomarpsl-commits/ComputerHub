@@ -65,6 +65,7 @@ __pycache__/
 /output/Queue/upload/
 
 # >>> not posted yet (written by output/Queue/queue.py)
+/output/Additional/*
 /output/AwesomeRepos/Cinetic/Cinetic_Trial_Caption_Post.txt
 /output/AwesomeRepos/Cinetic/ComputerHub_Cinetic_Trial*
 /output/AwesomeRepos/Job_HR/
