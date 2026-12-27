@@ -1,0 +1,15 @@
+[curious, fast-paced] Claude से बनाई website सबके जैसी दिखती है? Prompt में ये एक word डालो।
+[informative] ग्लास-मॉर्फिज़्म: धुंधला काँच। क्ले-मॉर्फिज़्म: मिट्टी जैसा थ्री डी।
+[informative] न्यू-मॉर्फिज़्म: soft, उभरे हुए button। ब्रूटलिज़्म: बड़ा, कच्चा text।
+[informative] बेंटो ग्रिड: डिब्बों वाला layout। स्क्यू-मॉर्फिज़्म: असली चीज़ जैसा।
+[excited] लिक्विड ग्लास: Apple का दो हज़ार पच्चीस वाला look। स्पेशियल UI: हवा में तैरते panel।
+[confident] अब test देखो। Same prompt, सिर्फ़ style का नाम बदला।
+[amazed] एक ही bakery, आठ अलग design।
+[direct, fast] उस दोस्त को भेजो जो Claude से website बनाता है।
+[warm, direct] Follow करो और STYLE comment करो। आठों prompt DM में।
+[concerned, fast-paced] Developer को "modern सा बना दो" बोला, और design पसंद नहीं आया? Style का नाम बोलो।
+[informative] धुंधला काँच चाहिए? ग्लास-मॉर्फिज़्म। मिट्टी जैसा थ्री डी? क्ले-मॉर्फिज़्म।
+[informative] डिब्बों वाला layout? बेंटो ग्रिड। बड़ा, कच्चा text? ब्रूटलिज़्म।
+[amazed] देखो, एक ही bakery की website, चार style में।
+[direct, fast] जिस दोस्त को website बनवानी है, उसे भेजो।
+[warm, direct] Follow करो और STYLE comment करो। आठों नाम photo के साथ DM में।
