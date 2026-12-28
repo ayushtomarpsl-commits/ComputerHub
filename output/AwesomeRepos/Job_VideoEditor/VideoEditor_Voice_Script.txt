@@ -1,0 +1,27 @@
+CLAUDE NE VIDEO EDITORS KO BHI NAHI CHHODA. Voice script, word for word (25 Dec 2026). Hooks used: main 1, trial 6.
+Repo: github.com/kajisho5/ffmpeg-skill (by kajisho5). EPs: jve (main), jvet (trial). Keyword: EDIT.
+
+MAIN REEL (People who edit reels or are learning it, and already use Claude). 9 lines, 123 words, about 35 s
+M1. Bhai Claude ne video editors ko bhi nahi chhoda. Ek reel di, aur square cut caption ke saath ready.
+M2. Ek kaam nahi hua, wo end mein.
+M3. Reel khadi thi, arthees second ki. Kaam diya: beech ka hissa rakho, square karo, caption lagao.
+M4. Teen step chale, aur baarah second ka square video nikla.
+M5. Kit ka naam ffmpeg skill hai, aur isme chalees se zyada free editing tools hain.
+M6. Jo nahi hua wo hai silence cut. Reel mein music tha, to ek bhi khaali pause nahi mila.
+M7. Kaunsa hissa rakhna hai, ye editor hi batata hai. Kit free hai, Claude Code ka plan paid hai.
+M8. Us dost ko bhejo jo roz reels edit karta hai.
+M9. Follow karo aur EDIT comment karo. Setup guide DM mein.
+
+TRIAL REEL (Small shop owners who pay someone for small edits). 10 lines, 120 words, about 34 s
+T1. Dukaan ki video khadi hai, par square chahiye, caption ke saath? Dekho, likh kar ho gaya.
+T2. End mein bataunga kis kaam ke liye editor hi chahiye.
+T3. Ye hamari reel hai, arthees second ki. Kaam diya: beech ka hissa rakho, square karo, caption lagao.
+T4. Baarah second ka square video nikla. Caption ke shabd wahi rahe jo humne diye the.
+T5. Tareeka ek free kit ka hai, jo laptop par Claude Code ke saath chalti hai.
+T6. Kit free hai, Claude Code ka plan paid hai.
+T7. Editor kab chahiye? Jab idea chahiye ho, ya tay karna ho ki kaunsa hissa achha hai.
+T8. Aur har caption khud padh lo.
+T9. Jis dost ki dukaan hai, use bhejo.
+T10. Follow karo aur EDIT comment karo. Guide DM mein.
+
+One ElevenLabs take: main lines, then trial lines. The time is worked out from the gym reel's pace (132 words = 37.9 s).

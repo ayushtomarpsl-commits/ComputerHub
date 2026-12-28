@@ -1,0 +1,28 @@
+CLAUDE NE VIDEO EDITORS KO BHI NAHI CHHODA (MAIN REEL), EP jve
+
+CAPTION
+Claude ne video editors ko bhi nahi chhoda 🎬 Ek reel di, aur square cut caption ke saath ready.
+
+Is demo mein kya hua:
+1. 37.9 second ki khadi reel se 12.4 second ka hissa rakha
+2. 9:16 se 1:1 square kiya
+3. Hamari SRT file se 14 caption lagaye, shabd wahi rahe
+
+Jo nahi hua: silence cut. Reel mein shuru se end tak music tha, isliye ek bhi khaali pause nahi mila.
+
+Kit: ffmpeg-skill, 40+ free editing tools, MIT licence. Banaya kajisho5 ne: github.com/kajisho5/ffmpeg-skill
+
+Sach baat: humne kit install nahi ki. Uske likhe tareeke se wahi step apne FFmpeg par chalaye. Kit free hai, Claude Code ka plan paid hai. Kaunsa hissa rakhna hai, ye editor hi batata hai.
+
+Follow karo aur EDIT comment karo. Setup guide aur 5 ready prompts DM mein 📩
+
+Claude Code video editing, AI video editor free, reels editing Hindi, FFmpeg kaise use kare, video editor ke liye AI
+
+#videoediting #claudecode #reelsediting #videoeditor #computerhub
+
+PINNED COMMENT
+EDIT comment karo, setup guide DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Editing mein sabse zyada time kis kaam mein jaata hai?
+
+ALT TEXT (written from the shot list, check it against the final video)
+A tall phone reel sits next to a square version of the same clip with captions. A job card lists three requests: keep the middle part, make it square, add captions. A repo card shows 40+ tools. An envelope opens and shows that zero pauses were found because the reel has music. Two tags say the kit is free and the Claude Code plan is paid. Credit kajisho5.

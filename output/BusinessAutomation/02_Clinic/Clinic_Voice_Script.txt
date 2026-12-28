@@ -1,0 +1,36 @@
+BUSINESS AUTOMATION #2: CLINIC FOLLOW-UP. Voice script, word for word (written 25 Dec 2026). EP names: cli (main), clit (trial). Keyword: CLINIC.
+
+MAIN REEL (for developers and freelancers). 10 lines, 124 words, about 36 s
+M1. Solah tareekh ko patient ko aana tha. Nau din nikal gaye, paanch sau ki visit reh gayi.
+M2. Ye tool use sabse upar rakhta hai. Claude Code se bana. Doctor ka ek sawaal end mein.
+M3. Upar ginti: chaar follow-up chhoot gaye, teen patient aaj aane hain.
+M4. Reminder dabao, naam aur date likhi milegi. Send reception wala dabata hai.
+M5. Patient aaya to Aa gaye dabao, saat din chuno. Agli date set.
+M6. Note mein report likha to warning aati hai.
+M7. Ab wo sawaal: isme patient ki dawai aur report rakh sakte hain?
+M8. Nahi. Naam, number aur date rakho, bas. Data ek hi phone mein rehta hai.
+M9. Jis dost ko clinic ka software banana hai, use bhejo.
+M10. Follow karo aur CLINIC comment karo. Tool aur prompt DM mein.
+
+TRIAL REEL (for doctors, clinic owners and reception staff). 10 lines, 123 words, about 35 s
+T1. Paanch sau ki visit gayi, kyunki register ka ek page kisi ne palta nahi.
+T2. Is free tool mein jo dobara nahi aaya, wo sabse upar dikhta hai. Isme kya nahi likhna, wo end mein.
+T3. Naam, number aur follow-up ki date likho. Excel se paste bhi hota hai.
+T4. Subah kholo: kaun chhoot gaya, aur aaj kaun kitne baje aa raha hai.
+T5. WhatsApp reminder dabao. Message likha milega, Send aap karo.
+T6. Patient aaya to Aa gaye dabao, phir agli date chuno: saat din ya ek mahina.
+T7. Login nahi, mahine ka charge nahi.
+T8. Ab wo baat: bimari, dawai ya report isme mat likho. Data isi phone mein hai, lock rakho.
+T9. Jo dost clinic chalata hai, use bhejo.
+T10. Follow karo aur CLINIC comment karo. Link DM mein.
+
+SECOND OPENING FOR THE TRIAL (replaces T1 and T2 only, details in Clinic_Hook2.txt)
+H1. Paanch sau ka slot khaali gaya, patient aaya hi nahi. Kal use reminder bheja tha?
+H2. Is free tool mein kal aane wale aaj hi dikh jaate hain. Isme kya nahi likhna, wo end mein.
+
+Notes
+- Rohit, 16 Dec, "9 din late", 4 missed and 3 today are on the tool's demo screen (today=2026-12-25). ₹500 is our own example fee and is not in the tool: keep "Udaharan: fees ₹500" on screen in M1, T1 and the second opening.
+- "Note mein report likha to warning aati hai" (M6) is true for a list of words. The tool cannot spot every health detail, so never say "har bimari pakad leta hai".
+- No line promises that patients come back, get better, or that a reminder works.
+- Nobody has rebuilt this tool from the prompt yet, so no line says "ek prompt se bana".
+- Time is worked out from the gym reel's pace (132 words = 37.9 s).

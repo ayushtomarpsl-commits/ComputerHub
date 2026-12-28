@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:00,660
+Solah tareekh ko
+
+2
+00:00:00,680 --> 00:00:01,623
+patient ko aana tha.
+
+3
+00:00:01,643 --> 00:00:02,540
+Nau din nikal gaye,
+
+4
+00:00:02,560 --> 00:00:03,641
+paanch sau ki visit reh
+
+5
+00:00:03,661 --> 00:00:03,921
+gayi.
+
+6
+00:00:03,941 --> 00:00:05,198
+Ye tool use sabse upar
+
+7
+00:00:05,218 --> 00:00:05,854
+rakhta hai.
+
+8
+00:00:05,874 --> 00:00:07,002
+Claude Code se bana.
+
+9
+00:00:07,022 --> 00:00:08,314
+Doctor ka ek sawaal end
+
+10
+00:00:08,334 --> 00:00:08,567
+mein.
+
+11
+00:00:08,587 --> 00:00:09,154
+Upar ginti:
+
+12
+00:00:09,174 --> 00:00:10,241
+chaar follow-up chhoot
+
+13
+00:00:10,261 --> 00:00:11,328
+gaye, teen patient aaj
+
+14
+00:00:11,348 --> 00:00:11,793
+aane hain.
+
+15
+00:00:11,813 --> 00:00:12,614
+Reminder dabao,
+
+16
+00:00:12,634 --> 00:00:13,616
+naam aur date likhi
+
+17
+00:00:13,636 --> 00:00:14,769
+milegi. Send reception
+
+18
+00:00:14,789 --> 00:00:15,550
+wala dabata hai.
+
+19
+00:00:15,570 --> 00:00:16,901
+Patient aaya to Aa gaye
+
+20
+00:00:16,921 --> 00:00:18,177
+dabao, saat din chuno.
+
+21
+00:00:18,197 --> 00:00:18,953
+Agli date set.
+
+22
+00:00:18,973 --> 00:00:20,096
+Note mein report likha
+
+23
+00:00:20,116 --> 00:00:21,077
+to warning aati hai.
+
+24
+00:00:21,097 --> 00:00:21,772
+Ab wo sawaal:
+
+25
+00:00:21,792 --> 00:00:22,833
+isme patient ki dawai
+
+26
+00:00:22,853 --> 00:00:24,152
+aur report rakh sakte hain?
+
+27
+00:00:24,172 --> 00:00:24,854
+Nahi. Naam,
+
+28
+00:00:24,874 --> 00:00:26,161
+number aur date rakho,
+
+29
+00:00:26,181 --> 00:00:27,411
+bas. Data ek hi phone
+
+30
+00:00:27,431 --> 00:00:28,279
+mein rehta hai.
+
+31
+00:00:28,299 --> 00:00:29,383
+Jis dost ko clinic ka
+
+32
+00:00:29,403 --> 00:00:30,417
+software banana hai,
+
+33
+00:00:30,437 --> 00:00:30,918
+use bhejo.
+
+34
+00:00:30,938 --> 00:00:32,176
+Follow karo aur CLINIC
+
+35
+00:00:32,196 --> 00:00:32,929
+comment karo.
+
+36
+00:00:32,949 --> 00:00:34,040
+Tool aur prompt DM mein.
