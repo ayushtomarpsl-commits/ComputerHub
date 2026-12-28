@@ -1,0 +1,26 @@
+BUSINESS AUTOMATION #1: GYM FEES. Voice script, word for word (25 Dec 2026). Hooks picked by Ayush: Main 1 + Trial 1.
+
+MAIN REEL (for developers and freelancers)
+M1. Bhai Claude ne gym ke software ko bhi nahi chhoda. Ek prompt diya, aur fees yaad dilane wala poora tool ban gaya.
+M2. End mein bataunga ise poora automatic kyun nahi banaya.
+M3. Saare member ek list mein. Laal matlab fees late, peela matlab teen din mein date.
+M4. Reminder pe tap karo. WhatsApp khulta hai aur message pehle se likha hua hai: naam, date, fees.
+M5. Fees aa gayi dabao, agli date apne aap set.
+M6. Poora tool ek hi file hai. Login nahi, server nahi.
+M7. Automatic isliye nahi banaya: WhatsApp ke official API mein har message ka paisa lagta hai, aur bina API wale tool se number ban ho sakta hai.
+M8. Us dost ko bhejo jo pehla client dhoondh raha hai.
+M9. Follow karo aur GYM comment karo. Tool ka link aur wahi prompt DM mein.
+
+TRIAL REEL (for gym owners)
+T1. Gym mein das member ki fees late hai, matlab pandrah hazaar rupaye atke hain. Aur kiski baaki hai, ye register palat ke dhoondhte ho?
+T2. Ye free tool roz bata dega. End mein bataunga ye kya nahi karta.
+T3. Members ek baar jodo, ya Excel se seedha paste karo.
+T4. Laal matlab fees late, peela matlab teen din mein date. Upar total: kitna paisa atka hai.
+T5. Reminder dabao. WhatsApp mein message likha hua khulta hai, bas Send karo.
+T6. Fees aa gayi dabao, agli date apne aap.
+T7. Login nahi, mahine ka charge nahi. Data aapke phone mein.
+T8. Ye kya nahi karta: message apne aap nahi bhejta, aur attendance ya billing isme nahi hai.
+T9. Jis dost ka gym hai, use bhejo.
+T10. Follow karo aur GYM comment karo. Link DM mein.
+
+Note: a fresh Claude was given only Gym_Master_Prompt.txt and built a working tool (work/gym/rebuild/index.html, 11 checks pass, 25 Dec 2026). So "ek prompt diya" in M1 is true.

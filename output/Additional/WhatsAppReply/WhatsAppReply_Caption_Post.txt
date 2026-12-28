@@ -1,0 +1,30 @@
+WHATSAPP REPLY (MAIN REEL): ComputerHub_WhatsAppReply.mp4
+
+CAPTION
+WhatsApp par customer ko auto reply, Claude AI se 💬
+
+Tool ka naam OpenBSP hai. Free aur open source.
+
+✅ Claude customer ka message padhkar jawab likhta hai
+✅ Bhejne se pehle aapse poochta hai
+✅ WhatsApp ke saath Instagram DM bhi
+✅ Laptop band ho to iska online AI agent reply deta hai
+
+Kharcha saaf suno: free plan mein mahine ke 5,000 message (aane + jaane wale). Meta ki WhatsApp fees alag. Online agent ka AI credit $1 ka ek baar milta hai, uske baad apni API key lagegi.
+
+Reel ke chat demo hain. AI ke jawab Claude ne khud likhe, demo dukaan ke rules padhkar.
+
+Follow karo aur REPLY comment karo. Setup guide DM mein 📩
+
+Credit: matiasbattocchia/open-bsp-api (GitHub)
+
+WhatsApp automation Hindi, Claude AI WhatsApp, AI auto reply, OpenBSP, WhatsApp Business API, AI agent for business, dukaan ke liye AI
+
+#whatsappbusiness #claudeai #aiagent #smallbusinessindia #computerhub
+
+PINNED COMMENT
+REPLY comment karo, setup guide DM mein aa jayegi (follow zaroori) 📩
+Aap WhatsApp par ek din mein kitne customer ko reply karte ho?
+
+ALT TEXT (check against the final video)
+A demo WhatsApp chat fills with customer questions while the owner types. A night message gets no answer and the customer leaves. Real GitHub and pricing pages of OpenBSP follow, then Claude writes replies, the owner taps OK, and an online agent answers at 2:14 am.

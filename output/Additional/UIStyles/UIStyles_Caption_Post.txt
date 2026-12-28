@@ -1,0 +1,30 @@
+UI STYLES (MAIN REEL): ComputerHub_UIStyles.mp4
+
+CAPTION
+Claude se banayi website sabke jaisi dikhti hai? Prompt mein style ka naam likho 🎨
+
+1. Glassmorphism: dhundhla kaanch
+2. Claymorphism: mitti jaisa 3D
+3. Neumorphism: soft, ubhre hue button
+4. Brutalism: bada, kachcha text
+5. Bento Grid: dibbon wala layout
+6. Skeuomorphism: asli cheez jaisa
+7. Liquid Glass: Apple ka 2025 wala look
+8. Spatial UI: hawa mein tairte panel
+
+Test hamara hai: ek bakery ka prompt, aath baar, har baar sirf style ka naam badla. Jo pehli baar mein bana wahi dikhaya.
+
+Aapke prompt par design alag aayega. Naam ke saath ek photo bhi doge to result aur paas aata hai.
+
+Follow karo aur STYLE comment karo. Aathon ready prompt DM mein 📩
+
+UI design styles, Claude prompt for website, glassmorphism, bento grid, vibe coding Hindi, website design prompt, web design ideas
+
+#uidesign #claudeai #vibecoding #webdesign #computerhub
+
+PINNED COMMENT
+STYLE comment karo, 8 prompt DM mein aa jayenge (follow zaroori) 📩
+Aapko kaunsa style sabse achha laga?
+
+ALT TEXT (check against the final video)
+A phone shows a plain bakery page stamped "sabke jaisi", then the page changes look as the style name in the prompt changes. Eight real web pages follow, each with a style name. Then one bakery prompt is shown with eight style names and a grid of the eight results.

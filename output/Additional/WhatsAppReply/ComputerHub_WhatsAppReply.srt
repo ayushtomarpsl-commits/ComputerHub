@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:00,402
+Claude hai,
+
+2
+00:00:00,422 --> 00:00:01,316
+phir bhi customer ko
+
+3
+00:00:01,336 --> 00:00:02,187
+WhatsApp reply khud
+
+4
+00:00:02,207 --> 00:00:02,975
+type kar rahe ho?
+
+5
+00:00:02,995 --> 00:00:04,011
+Raat ko message aaya,
+
+6
+00:00:04,031 --> 00:00:04,796
+jawab nahi gaya,
+
+7
+00:00:04,816 --> 00:00:05,811
+customer dusri dukaan
+
+8
+00:00:05,831 --> 00:00:06,357
+chala gaya.
+
+9
+00:00:06,377 --> 00:00:07,579
+Ye free, open source
+
+10
+00:00:07,599 --> 00:00:08,780
+tool Claude ko aapke
+
+11
+00:00:08,800 --> 00:00:10,096
+WhatsApp aur Instagram
+
+12
+00:00:10,116 --> 00:00:10,843
+se jodta hai.
+
+13
+00:00:10,863 --> 00:00:12,009
+Claude message padhta
+
+14
+00:00:12,029 --> 00:00:13,207
+hai, aur daam ya order
+
+15
+00:00:13,227 --> 00:00:14,274
+ka jawab likhta hai.
+
+16
+00:00:14,294 --> 00:00:15,477
+Bhejne se pehle aapse
+
+17
+00:00:15,497 --> 00:00:16,177
+poochta hai.
+
+18
+00:00:16,197 --> 00:00:16,876
+Aap OK karo,
+
+19
+00:00:16,896 --> 00:00:17,609
+tab jaata hai.
+
+20
+00:00:17,629 --> 00:00:18,649
+Laptop band hai?
+
+21
+00:00:18,669 --> 00:00:19,908
+Iska online AI agent
+
+22
+00:00:19,928 --> 00:00:21,041
+tab bhi reply dega.
+
+23
+00:00:21,061 --> 00:00:22,251
+Naam hai OpenBSP.
+
+24
+00:00:22,271 --> 00:00:23,837
+Mahine ke 5,000 message
+
+25
+00:00:23,857 --> 00:00:25,450
+free, Meta ki fees alag.
+
+26
+00:00:25,470 --> 00:00:26,563
+Us dukaandaar ko bhejo
+
+27
+00:00:26,583 --> 00:00:27,778
+jo reply late karta hai.
+
+28
+00:00:27,798 --> 00:00:28,978
+Follow karo aur REPLY
+
+29
+00:00:28,998 --> 00:00:29,729
+comment karo.
+
+30
+00:00:29,749 --> 00:00:30,620
+Setup guide DM mein.

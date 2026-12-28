@@ -1,0 +1,29 @@
+GYM FEES (MAIN REEL): ComputerHub_GymFees.mp4
+
+CAPTION
+Claude ne gym ke software ko bhi nahi chhoda 🏋️ Ek prompt diya, aur fees yaad dilane wala tool ban gaya.
+
+Ye tool kya karta hai:
+1. Saare member ek list mein. Laal matlab fees late, peela matlab 3 din mein date
+2. Ek tap pe WhatsApp khulta hai, reminder pehle se likha hua
+3. "Fees aa gayi" dabao, agli date apne aap set
+4. Ek hi HTML file. Login nahi, server nahi
+
+Automatic kyun nahi banaya: WhatsApp ke official API mein har message ka charge lagta hai, aur bina API wale bulk tool se number ban ho sakta hai. Isliye Send owner khud dabata hai.
+
+Humne wahi prompt ek naye Claude ko diya. Usne bhi chalta hua tool bana diya.
+
+Paid gym software ka ek listed rate ₹999 mahina hai (25 Dec 2026, GST alag). Unme attendance aur billing bhi hoti hai, isme nahi.
+
+Follow karo aur GYM comment karo. Tool ka link aur wahi prompt DM mein 📩
+
+Claude Code se tool kaise banaye, gym management software free, freelancing pehla client, WhatsApp fees reminder, business automation Hindi
+
+#claudecode #claudeai #freelancing #businessautomation #computerhub
+
+PINNED COMMENT
+GYM comment karo, tool ka link aur prompt DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Agla tool kis business ke liye banayein: clinic, coaching ya salon?
+
+ALT TEXT
+A phone on a wooden desk shows a gym fees list with red, yellow and green member cards. A paper titled 1 prompt covers it, then a stamp says tool ready. A tap opens a WhatsApp chat with a reminder already written, and name, date and fees get highlighted. Another tap marks fees as paid and the next date is set. Two papers explain why it is not automatic: the official API charges per message and bulk tools can get a number banned.
