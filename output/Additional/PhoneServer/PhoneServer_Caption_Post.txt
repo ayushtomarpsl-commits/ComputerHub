@@ -1,0 +1,30 @@
+PHONE SERVER (MAIN REEL): ComputerHub_PhoneServer.mp4
+
+CAPTION
+Purana Android phone ghar ka server ban sakta hai 📱
+
+App ka naam Homedroid hai. Free, open source, aur root nahi chahiye.
+
+✅ Apni files kisi bhi device se kholo
+✅ Apni website ghar ke Wi-Fi par chalao
+✅ Apni movies TV par dekho (Jellyfin module se)
+✅ Android 8 ya naya chahiye. 3 GB RAM mein files aur movies ka kaam chal jata hai
+
+Dhyan rakho: battery phooli ho to us phone ko mat chalana. Ghar ke bahar se kholne ke liye alag setup lagta hai, wo guide mein hai.
+
+App aur dashboard ke screen project ke apne screenshots hain. Website aur movie wale screen demo hain.
+
+Follow karo aur SERVER comment karo. Poore steps DM mein 📩
+
+Credit: sudiptacmd/homedroid (GitHub)
+
+purana phone ka use, old phone as server, home server Hindi, Homedroid, ghar ka cloud, Android phone NAS, free cloud storage, self hosting India
+
+#oldphone #homeserver #selfhosted #androidtips #computerhub
+
+PINNED COMMENT
+SERVER comment karo, poore steps DM mein aa jayenge (follow zaroori) 📩
+Aapke ghar mein kitne purane phone pade hain?
+
+ALT TEXT (check against the final video)
+A dusty old phone lies in a wooden drawer. It opens into parts: screen, Wi-Fi, processor, storage and battery. The parts join again and the phone stands on a desk dock running the Homedroid app. A browser shows its dashboard, then files, a demo bakery website and a TV. A swollen battery warning follows.
