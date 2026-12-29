@@ -1,7 +1,7 @@
-[frustrated, fast-paced] Idea आया, Claude ने app बना दी। फिर map लगाया, और BILL ने रोक दिया।
-[concerned] Website पर पाँच लाख बार map खुला, तो लगभग चौरासी हज़ार रुपये महीना।
-[excited] अब ये देखो। यही India Gate, three D में, और map का bill ZERO।
-[confident] API key नहीं लगती, card भी नहीं।
+[confident, fast-paced] ये LIVE map एक website पर चल रहा है। इस map का bill है ZERO रुपये।
+[curious] Idea आया, Claude ने app बना दी, लेकिन map के पैसे ने रोक दिया?
+[concerned] क्योंकि website पर पाँच लाख बार map खुला, तो लगभग चौरासी हज़ार रुपये महीना।
+[excited] इस वाले में API key नहीं लगती, card भी नहीं।
 [informative] Claude को एक prompt दो, map आपकी app में आ जाता है।
 [excited] इसमें delivery की live tracking भी चलती है।
 [informative] नाम है Open Free Map। Client के project में भी चलेगा।
