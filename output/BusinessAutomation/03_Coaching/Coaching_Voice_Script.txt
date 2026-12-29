@@ -1,0 +1,35 @@
+BUSINESS AUTOMATION #3: COACHING ATTENDANCE. Voice script, word for word (written 25 Dec 2026). EP names: cch (main), ccht (trial). Keyword: COACHING.
+
+MAIN REEL (for developers and freelancers). 10 lines, 121 words, about 35 s
+M1. Bachcha coaching nahi aaya. Teen tap, aur parent ka WhatsApp message taiyaar.
+M2. Claude Code se bana, prompt DM mein. Coaching wale ka ek sawaal end mein.
+M3. Pehla tap: jo nahi aaya, uska naam. Baaki sab present.
+M4. Doosra Save, teesra Parent ko WhatsApp. Send teacher khud dabata hai.
+M5. Naam dabao to mahine ka calendar. Demo mein Rahul ki attendance chaunsath percent hai.
+M6. Fees tab mein kiski fees baaki hai, reminder bhi likha hua.
+M7. Ab wo sawaal: do teacher apne apne phone se chala sakte hain?
+M8. Nahi. Data ek hi phone mein rehta hai, do phone ke liye server lagega.
+M9. Jo dost dukaan ya coaching ke liye software banata hai, use bhejo.
+M10. Follow karo aur COACHING comment karo. Tool aur prompt DM mein.
+
+TRIAL REEL (for coaching owners and teachers). 10 lines, 125 words, about 36 s
+T1. Shaam ke saat baje ek mummy ka phone: Rahul aaj coaching aaya tha? Aur aapko yaad nahi.
+T2. Is free tool se parent ko pehle aap bataoge. Ek kami hai, wo end mein.
+T3. Batch kholo. Jo nahi aaya, uske naam pe tap karo, phir Save.
+T4. Parent ko WhatsApp dabao. Naam aur date ke saath message likha hua khulta hai, Send aap karo.
+T5. Mahine mein kitni chhutti hui? Naam dabao, poora calendar dekho.
+T6. Fees do mahine ki baaki hai, to reminder mein bhi do mahine likha aata hai.
+T7. Students Excel se paste karo. Login nahi lagta.
+T8. Kami: message apne aap nahi jaata. Data ek hi phone mein hai, backup lete raho.
+T9. Jo dost coaching chalata hai, use bhejo.
+T10. Follow karo aur COACHING comment karo. Link DM mein.
+
+SECOND OPENING FOR THE TRIAL (replaces T1 and T2 only, details in Coaching_Hook2.txt)
+H1. Do mahine ki fees baaki hai, chaar hazaar rupaye. Aur ye aapko aaj pata chala?
+H2. Is free tool mein baaki fees upar hi dikhti hai. Ek kami hai, wo end mein.
+
+Notes
+- "Teen tap" = naam, Save, Parent ko WhatsApp. Send is a fourth tap, inside WhatsApp, and M4 says so.
+- 64% in M5 is true only on the demo with today=2026-12-25, after Rahul is marked absent and saved.
+- Nobody has rebuilt this tool from the prompt yet, so no line says "ek prompt se bana".
+- Time is worked out from the gym reel's pace (132 words = 37.9 s).
