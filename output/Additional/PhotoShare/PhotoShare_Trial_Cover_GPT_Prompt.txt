@@ -1,0 +1,33 @@
+PROMPT FOR CHATGPT (image generation): PhotoShare TRIAL reel cover, EP pxst
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16). Photo-real.
+
+SCENE: A fictional adult, an Indian man, about 42, moustache, checked shirt. He stands in his small print shop with rolls of vinyl and a large printer behind him, annoyed, holding up a printed banner with a blurry, blocky strawberry cake photo on it. His other hand holds a phone with the same cake photo, sharp. The person looks at the camera with a clear expression.
+Any text on the phone or in the background is blurred and unreadable. The person and object sit in the middle-lower part of the frame.
+This must be a new face and a new place, not one from an earlier cover.
+
+TOP BADGE (small near-black pill, thin orange #FF8A3D border, white text): "DESIGN AUR PRINTING"
+
+MAIN HEADLINE (below the badge, very large, heavy condensed sans-serif, near-black #111111, two lines):
+"BANNER DHUNDHLA"
+"CHHAPA?"
+Put a rounded orange #FF8A3D outline box around the words CHHAPA?, in italics.
+
+LABEL (under the headline, solid orange #FF8A3D rounded rectangle, large white bold text): "Poori photo bhejo"
+
+SMALL TAG (below the person, white pill with dark text): "@computer__hub"
+
+STYLE (same for every cover in this series):
+- Warm light cream background behind the text, blending softly into the photo. Faint grid. High contrast.
+- orange #FF8A3D is the only accent colour. Bright, warm light on the face.
+- No other text, icons, feature lists, stickers or buttons.
+
+LAYOUT:
+- Badge, headline, label, face, phone and tag all stay between y = 285 and y = 1635. Badge starts near y = 330.
+- Keep at least 70 px free on the left and right.
+- Nothing important above y = 285 or below y = 1635.
+
+RULES: Spell every word exactly as written above. Fictional adults only, no real people or lookalikes. No real logos or brand names on phone, laptop, clothes or walls. No watermark.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+Keep the same image and fix only the text: badge "DESIGN AUR PRINTING", headline "BANNER DHUNDHLA" / "CHHAPA?", label "Poori photo bhejo", tag "@computer__hub". Change nothing else.
