@@ -1,0 +1,17 @@
+[confident, fast-paced] ये LIVE map एक website पर चल रहा है। इस map का bill है ZERO रुपये।
+[curious] Idea आया, Claude ने app बना दी, लेकिन map के पैसे ने रोक दिया?
+[concerned] क्योंकि website पर पाँच लाख बार map खुला, तो लगभग चौरासी हज़ार रुपये महीना।
+[excited] इस वाले में API key नहीं लगती, card भी नहीं।
+[informative] Claude को एक prompt दो, map आपकी app में आ जाता है।
+[excited] इसमें delivery की live tracking भी चलती है।
+[informative] नाम है Open Free Map। Client के project में भी चलेगा।
+[serious] Address search और रास्ता अलग लगाना पड़ेगा, वो guide में है।
+[direct, fast] जिसकी app map पर अटकी है, उसे भेजो।
+[warm, direct] Follow करो और MAP comment करो। Prompt और guide DM में।
+[playful, fast-paced] भैया, order कहाँ पहुँचा? ये phone दिन में कितनी बार आता है?
+[excited] अब customer को एक link भेजो। Delivery कहाँ है, वो map पर खुद देख लेगा।
+[confident] इस map की कोई fees नहीं, और card भी नहीं लगता।
+[informative] Page Claude बना देता है, prompt मैं दे दूँगा।
+[serious] बस delivery वाले के phone की location on रखनी होगी।
+[direct, fast] जिसकी दुकान delivery करती है, उसे भेजो।
+[warm, direct] Follow करो और MAP comment करो। Prompt DM में।

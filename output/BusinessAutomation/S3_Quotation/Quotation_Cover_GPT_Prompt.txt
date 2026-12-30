@@ -6,7 +6,7 @@ SCENE: A fictional adult, an Indian woman web designer, about 25 to 30, short ha
 Any text on the phone or in the background is blurred and unreadable. The person and object sit in the middle-lower part of the frame.
 This must be a new face and a new place, not one from an earlier cover.
 
-TOP BADGE (small near-black pill, thin orange #FF8A3D border, white text): "WEBSITE QUOTATION CHECK"
+TOP BADGE (small near-black pill, thin orange #FF8A3D border, white text): "SOFTWARE KHARIDNE SE PEHLE"
 
 MAIN HEADLINE (below the badge, very large, heavy condensed sans-serif, near-black #111111, two lines):
 "₹24,999 KA QUOTATION"
@@ -31,4 +31,4 @@ RULES: Spell every word exactly as written above. Fictional adults only, no real
 on phone, laptop, clothes or walls. No watermark.
 
 IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
-"Keep the same image and fix only the text: badge 'WEBSITE QUOTATION CHECK', headline '₹24,999 KA QUOTATION' / 'CLIENT GAAYAB?', label '5 lines check karo', tag '@computer__hub'. Change nothing else."
+"Keep the same image and fix only the text: badge 'SOFTWARE KHARIDNE SE PEHLE', headline '₹24,999 KA QUOTATION' / 'CLIENT GAAYAB?', label '5 lines check karo', tag '@computer__hub'. Change nothing else."

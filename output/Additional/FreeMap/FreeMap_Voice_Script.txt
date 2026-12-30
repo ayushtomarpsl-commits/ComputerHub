@@ -1,0 +1,22 @@
+FREE MAP. Voice: Viraj, Eleven v4, stability 50, similarity 75. One Generate for both.
+
+MAIN (hook 2, picked by Ayush 29 Dec)
+1. Ye live map ek website par chal raha hai. Is map ka bill hai zero rupaye.
+2. Idea aaya, Claude ne app bana di, lekin map ke paise ne rok diya?
+3. Kyunki website par 5 lakh baar map khula, toh lagbhag 84 hazaar rupaye mahina.
+4. Is wale mein API key nahi lagti, card bhi nahi.
+5. Claude ko ek prompt do, map aapki app mein aa jaata hai.
+6. Isme delivery ki live tracking bhi chalti hai.
+7. Naam hai OpenFreeMap. Client ke project mein bhi chalega.
+8. Address search aur raasta alag lagana padega, wo guide mein hai.
+9. Jiski app map par atki hai, use bhejo.
+10. Follow karo aur MAP comment karo. Prompt aur guide DM mein.
+
+TRIAL (for shops that deliver)
+1. Bhaiya, order kahan pahucha? Ye phone din mein kitni baar aata hai?
+2. Ab customer ko ek link bhejo. Delivery kahan hai, wo map par khud dekh lega.
+3. Is map ki koi fees nahi, aur card bhi nahi lagta.
+4. Page Claude bana deta hai, prompt main de dunga.
+5. Bas delivery wale ke phone ki location on rakhni hogi.
+6. Jiski dukaan delivery karti hai, use bhejo.
+7. Follow karo aur MAP comment karo. Prompt DM mein.
