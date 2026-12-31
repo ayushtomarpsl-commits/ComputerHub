@@ -1,0 +1,28 @@
+TRAVEL ENQUIRY (MAIN REEL): ComputerHub_Travel.mp4
+
+CAPTION
+Travel agent ke liye software banana hai? Pehli screen ye rakho: aaj kisko message karna hai ✈️
+
+1. Jinka message late hai, wo sabse upar, uske baad aaj wale
+2. Paanch stage: Naya, Quote bheja, Follow-up, Booked, Gaya. Ek tap mein badlo
+3. WhatsApp message stage ke hisaab se likha milta hai, Send agent karta hai
+4. Customer gaya to wajah chuno, Settings mein ginti dikhti hai
+
+WhatsApp kholte hi tool poochta hai: "agla message kab?" Khuli enquiry ki agli date hamesha rehti hai, isliye wo list mein wapas aati hai.
+
+Kami: enquiry khud likhni padti hai ya Excel se paste karni padti hai. WhatsApp se apne aap nahi aati.
+
+Claude Code se bana hai. Tool free hai, Claude Code ke liye paid plan lagta hai (25 Dec 2026). Video ke naam aur rakam demo ke hain.
+
+Follow karo aur TRAVEL comment karo. Tool aur prompt DM mein 📩
+
+travel agency software free, travel CRM kaise banaye, Claude Code project Hindi, freelancing project idea, enquiry management
+
+#claudecode #freelancing #travelagency #businessautomation #computerhub
+
+PINNED COMMENT
+TRAVEL comment karo, tool ka link aur prompt DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aap apne client ke liye isme kaunsi screen jodoge?
+
+ALT TEXT
+A phone on a wooden desk shows a travel enquiry page: five people to message today, with late cards in red on top. The first card is Rohit, Goa, 60,000 rupees, three days late. A finger taps through five stages. A WhatsApp message opens with the text written, and the tool asks when the next message should go. A list of reasons shows why a customer left. A paper says enquiries have to be typed in.

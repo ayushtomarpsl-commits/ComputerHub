@@ -65,8 +65,6 @@ __pycache__/
 /output/Queue/upload/
 
 # >>> not posted yet (written by output/Queue/queue.py)
-/output/AwesomeRepos/Cinetic/Cinetic_Trial_Caption_Post.txt
-/output/AwesomeRepos/Cinetic/ComputerHub_Cinetic_Trial*
 /output/AwesomeRepos/Job_HR/
 /output/AwesomeRepos/Job_Marketer/
 /output/AwesomeRepos/Job_VideoEditor/ComputerHub_VideoEditor_Trial*
@@ -85,11 +83,12 @@ __pycache__/
 /output/BusinessAutomation/02_Clinic/Clinic_Trial_Hook2_Caption_Post.txt
 /output/BusinessAutomation/02_Clinic/ComputerHub_Clinic_Trial*
 /output/BusinessAutomation/02_Clinic/ComputerHub_Clinic_Trial_Hook2*
-/output/BusinessAutomation/03_Coaching/Coaching_Trial_Caption_Post.txt
 /output/BusinessAutomation/03_Coaching/Coaching_Trial_Hook2_Caption_Post.txt
-/output/BusinessAutomation/03_Coaching/ComputerHub_Coaching_Trial*
 /output/BusinessAutomation/03_Coaching/ComputerHub_Coaching_Trial_Hook2*
-/output/BusinessAutomation/04_Travel/
+/output/BusinessAutomation/04_Travel/ComputerHub_Travel_Trial*
+/output/BusinessAutomation/04_Travel/ComputerHub_Travel_Trial_Hook2*
+/output/BusinessAutomation/04_Travel/Travel_Trial_Caption_Post.txt
+/output/BusinessAutomation/04_Travel/Travel_Trial_Hook2_Caption_Post.txt
 /output/BusinessAutomation/05_Cafe/
 /output/BusinessAutomation/06_Salon/
 /output/BusinessAutomation/S3_Quotation/ComputerHub_Quotation_Trial*

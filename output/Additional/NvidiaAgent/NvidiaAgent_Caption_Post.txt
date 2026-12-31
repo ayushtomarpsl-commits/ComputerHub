@@ -1,0 +1,30 @@
+NVIDIA AGENT (MAIN REEL): ComputerHub_NvidiaAgent.mp4
+Before posting: check chatgpt.com/pricing again and the newest NOCA version, and match the alt text to the finished video.
+
+CAPTION
+NVIDIA ka open source AI agent NOCA kya hai aur laptop par setup kaise kare 🖥️
+
+Ye agent screen dekhta hai, click aur type karta hai, aur browser bhi chalata hai. Isse alag virtual PC do, to wo wahin kaam karega, aapki screen par nahi.
+
+Paise ki baat: NOCA ka code free hai, AI model ka kharcha alag hai. Paid model ki API key lagaoge to uska bill aapko aayega. Local model ke liye strong GPU wala PC chahiye.
+
+ChatGPT ka Skydive alag product hai. India mein uska Pro plan ₹10,699 mahine se shuru hota hai (31 Dec 2026), aur Plus par 2 Jan 2027 tak uska chhota free trial hai.
+
+8 virtual PC aur Street View wale hisse NVIDIA ke apne demo hain. Street View demo mein paid AI model laga tha.
+
+Setup lamba hai. 8 GB RAM wale laptop par mat try karo. Windows par WSL2 ke saath ek alag Ubuntu desktop bhi chahiye. Download sirf github.com/NVIDIA/NOCA se karna, isi naam ki ek nakli copy Windows installer de rahi hai.
+
+Follow karo aur AGENT comment karo. Setup guide DM mein 📩
+
+Credit: NOCA by NVIDIA-Labs (Li et al., 2026), Apache-2.0. NVIDIA ya OpenAI se hamara koi tie-up nahi hai.
+
+NVIDIA NOCA Hindi, AI agent kya hai, computer chalane wala AI, open source AI agent, ChatGPT Skydive India price, NOCA setup Windows, AI agent virtual PC
+
+#nvidia #aiagent #opensource #techhindi #computerhub
+
+PINNED COMMENT
+AGENT comment karo, setup guide DM mein aa jayegi (follow zaroori) 📩
+Code free hai, AI model ka kharcha alag. Aap aise agent ko pehla kaam kya doge?
+
+ALT TEXT
+A price of 10,699 rupees a month is shown next to the words free agent. Eight small computer screens work at the same time, marked as an NVIDIA demo. On one screen a cursor clicks and types by itself. A street photo is matched to a place on a map, also marked as an NVIDIA demo. The name NOCA appears with a note that the AI model costs extra.

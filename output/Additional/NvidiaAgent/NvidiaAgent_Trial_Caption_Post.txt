@@ -1,0 +1,29 @@
+NVIDIA AGENT (TRIAL REEL): ComputerHub_NvidiaAgent_Trial.mp4   (post from the phone, Trial ON)
+Post only after 2 Jan 2027, 11:30 pm India time. Until then Plus has a free Skydive trial and the first line is not true.
+Before posting: check chatgpt.com/pricing again and match the alt text to the finished video.
+
+CAPTION
+₹1,999 wale ChatGPT Plus plan mein Skydive milta hai ya nahi? 🖥️
+
+Nahi milta. Skydive ChatGPT ka wo agent hai jo aapka computer chalata hai. India mein personal plans mein ye Pro se milta hai, ₹10,699 mahine se (chatgpt.com/pricing, 31 Dec 2026).
+
+NVIDIA ka NOCA bhi computer chalata hai. Screen dekhta hai, click aur type karta hai, browser kholta hai. Isse alag virtual PC do, to wo wahin click karega, aapki screen par nahi.
+
+NOCA ka code free hai, AI model ka kharcha alag hai. Paid API key ka bill aapko aayega, ya local model ke liye strong GPU wala PC chahiye.
+
+Ye button dabakar chalne wali app nahi hai. Terminal mein setup karna padta hai, aur 8 GB RAM wala laptop iske liye kam hai. Guide mein pehle yahi check karna.
+
+Follow karo aur AGENT comment karo. Setup guide DM mein 📩
+
+Credit: NOCA by NVIDIA-Labs (Li et al., 2026), Apache-2.0, github.com/NVIDIA/NOCA. NVIDIA ya OpenAI se hamara koi tie-up nahi hai.
+
+ChatGPT Plus India price, ChatGPT Skydive kya hai, ChatGPT Pro price India, computer chalane wala AI agent, NVIDIA NOCA Hindi, open source AI agent
+
+#chatgpt #aiagent #nvidia #techhindi #computerhub
+
+PINNED COMMENT
+AGENT comment karo, setup guide DM mein aa jayegi (follow zaroori) 📩
+Aap abhi ChatGPT ka kaunsa plan use karte ho, Free, Go ya Plus?
+
+ALT TEXT
+A 1,999 rupee ChatGPT plan is shown with Skydive marked as not included. Then a computer screen appears where a cursor clicks and types by itself inside a separate virtual PC. The name NOCA appears with a note that the code is free and the AI model costs extra.

@@ -1,0 +1,36 @@
+BUSINESS AUTOMATION #4: TRAVEL ENQUIRY. Voice script, word for word (written 25 Dec 2026). EP names: trv (main), trvt (trial). Keyword: TRAVEL.
+
+MAIN REEL (for developers and freelancers). 10 lines, 126 words, about 36 s
+M1. Demo travel agency mein aath lakh ki enquiry khuli hai. Aaj kisko message karna hai, ye ek screen batati hai.
+M2. Claude Code se bana, prompt DM mein. Ek kaam ka sawaal end mein.
+M3. Late wale sabse upar. Rohit, Goa, saath hazaar, teen din late.
+M4. Har enquiry ke paanch stage hain, ek tap mein badlo.
+M5. WhatsApp dabao, message stage ke hisaab se likha milega. Send agent karega.
+M6. Customer gaya? Wajah chuno: mehenga laga, ya kahin aur book kiya.
+M7. Ab wo sawaal: agla message kab? WhatsApp kholte hi tool poochta hai. Us din naam phir upar.
+M8. Ek kami: enquiry khud likhni padti hai, WhatsApp se apne aap nahi aati.
+M9. Us dost ko bhejo jo clients ke liye software banata hai.
+M10. Follow karo aur TRAVEL comment karo. Tool aur prompt DM mein.
+
+TRIAL REEL (for travel agents). 10 lines, 124 words, about 36 s
+T1. Saath hazaar ki Goa enquiry do sau chats ke neeche dab gayi. Customer ne kahin aur book kar liya.
+T2. Ye free screen batati hai aaj kisko message karna hai. Customer jaate kyun hain, wo end mein.
+T3. Enquiry aate hi naam, number, jagah aur budget likh do.
+T4. Subah kholo. Jinka message late hai, wo sabse upar laal mein.
+T5. WhatsApp dabao, message likha milega: quote dekh liya? Send aap karo.
+T6. Phir agli date chuno, kal ya do din baad. Us din naam phir upar.
+T7. Customer gaya to wajah chuno. Settings mein ginti dikhti hai, kitne mehenge rate se gaye.
+T8. Enquiry khud likhni padegi, WhatsApp se apne aap nahi aati.
+T9. Jis dost ki travel agency hai, use bhejo.
+T10. Follow karo aur TRAVEL comment karo. Link DM mein.
+
+SECOND OPENING FOR THE TRIAL (replaces T1 and T2 only, details in Travel_Hook2.txt)
+H1. Kerala ka pachaanve hazaar ka quote bheja. Customer bola, soch ke batata hoon. Phir aapne dobara poocha?
+H2. Ye free screen batati hai aaj kisse poochna hai. Customer jaate kyun hain, wo end mein.
+
+Notes
+- Rohit, Goa, ₹60,000, "3 din late" (M3) and the ₹95,000 Kerala quote (second opening) are demo data. Keep "Udaharan" on screen.
+- "Do sau chats" (T1) is a scene, not a measured number.
+- The tool counts the reasons the agent picks. It does not find out by itself why a customer left.
+- Nobody has rebuilt this tool from the prompt yet, so no line says "ek prompt se bana".
+- Time is worked out from the gym reel's pace (132 words = 37.9 s).
