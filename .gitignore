@@ -8,6 +8,13 @@
 !/.gitignore
 !/output/
 
+# (1 Jan 2027) Ayush asked to push this one client folder; all other client files stay local
+!/clients/
+/clients/*
+!/clients/FliarBI/
+/clients/FliarBI/*
+!/clients/FliarBI/output/
+
 # 2) inside output/: ignore everything, then allow only the deliverable file types
 /output/**
 !/output/**/

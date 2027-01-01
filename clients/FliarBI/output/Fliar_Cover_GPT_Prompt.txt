@@ -1,0 +1,35 @@
+PROMPT FOR CHATGPT (image generation): Fliar BI Prism reel cover
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16). Photo-real.
+
+SCENE: A fictional adult, an attractive Indian man, about 27, short neat beard, rolled-up cream shirt. He sits at a small wooden desk in a simple room of a small North Indian town, warm evening light, an open laptop in front of him. On the desk stands a clear glass prism: one white beam of light enters it and leaves as many bright coloured rays that rise above the laptop like glowing charts. Far behind him, soft and out of focus, stand two very tall towers of money bundles. He looks at the camera with a calm, proud smile and points at the prism.
+Any text on the laptop or in the background is blurred and unreadable. The person, the laptop and the prism sit in the middle-lower part of the frame.
+This must be a new face and a new place, not one from an earlier cover.
+
+TOP BADGE (small near-black pill, thin yellow-green #DEE073 border, white text): "MADE IN BUDAUN, UP"
+
+MAIN HEADLINE (below the badge, very large, heavy condensed sans-serif, near-black #111111, two lines):
+"$100 BILLION KE SAAMNE"
+"ZERO FUNDING"
+Put a rounded yellow-green #DEE073 filled box behind the words ZERO FUNDING, text near-black, in italics.
+
+LABEL (under the headline, solid near-black rounded rectangle, large yellow-green bold text): "Indian startup ka tool"
+
+SMALL TAG (below the person, white pill with dark text): "@computer__hub"
+
+STYLE:
+- Warm light cream background behind the text, blending softly into the photo. High contrast.
+- Yellow-green #DEE073 is the only accent colour besides the coloured light from the prism. Bright, warm light on the face.
+- No other text, icons, feature lists, stickers or buttons.
+
+LAYOUT:
+- Badge, headline, label, face, prism and tag all stay between y = 285 and y = 1635. Badge starts near y = 330.
+- Keep at least 70 px free on the left and right.
+- Nothing important above y = 285 or below y = 1635.
+
+RULES: Spell every word exactly as written above. Fictional adults only, no real people or lookalikes. No real logos or brand names on the laptop, clothes, walls or money. No watermark.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+Keep the same image and fix only the text: badge "MADE IN BUDAUN, UP", headline "$100 BILLION KE SAAMNE" / "ZERO FUNDING", label "Indian startup ka tool", tag "@computer__hub". Change nothing else.
+
+IF IT IS POSTED ON THE CLIENT'S PAGE: change the tag "@computer__hub" to the client's handle.
