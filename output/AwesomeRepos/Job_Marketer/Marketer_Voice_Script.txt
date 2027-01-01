@@ -1,0 +1,28 @@
+CLAUDE NE DIGITAL MARKETERS KO BHI NAHI CHHODA. Voice script, word for word (25 Dec 2026). Hooks used: main 1, trial 6.
+Repo: github.com/coreyhaines31/marketingskills (by Corey Haines). EPs: jmk (main), jmkt (trial). Keyword: MARKETING.
+
+MAIN REEL (People who do or learn digital marketing and use Claude). 10 lines, 125 words, about 36 s
+M1. Bhai Claude ne digital marketers ko bhi nahi chhoda. Dukaan ka offer diya, chaar ad likh diye.
+M2. Paanchva ad usne likha hi nahi. Kyun, ye end mein.
+M3. Demo mithai ki dukaan ka. Lohri, Sankranti offer: ek kilo box pe namkeen free.
+M4. Chaar angle: free namkeen, subah bani mithai, same day delivery, bina ande ki mithai.
+M5. Har angle pe teen headline, chaalis akshar ke andar.
+M6. Kit ka naam Marketing Skills hai. Tirpan free skills, SEO se email tak.
+M7. Paanchva ad customer review ka tha. Review diye nahi the, to usne jhootha review nahi likha.
+M8. Ye ad khud chalata nahi. Kit free hai, Claude Code ka plan paid hai.
+M9. Us dost ko bhejo jo marketing seekh raha hai.
+M10. Follow karo aur MARKETING comment karo. Guide DM mein.
+
+TRIAL REEL (Small shop owners who pay for ads or write them alone). 10 lines, 117 words, about 34 s
+T1. Dukaan ka offer taiyaar hai, par ad mein kya likhein, ye samajh nahi aata? Ye chaar ad dekho.
+T2. Dukaan nakli hai, ad Claude ne likhe. Chalane se pehle kya check karna hai, wo end mein.
+T3. Humne offer aur mithai ki teen baatein likhi.
+T4. Pehla ad free namkeen pe, doosra taaza mithai pe.
+T5. Teesra aaj hi delivery pe, chautha bina ande ki mithai pe.
+T6. Do ad chala kar dekho, kispe zyada message aate hain.
+T7. Kit free hai, Claude Code ka plan aur ad ka budget alag hai.
+T8. Check ye karo: offer ki date, aur ad ki har baat sach hai ya nahi.
+T9. Jis dost ki dukaan hai, use bhejo.
+T10. Follow karo aur MARKETING comment karo. Guide DM mein.
+
+One ElevenLabs take: main lines, then trial lines. The time is worked out from the gym reel's pace (132 words = 37.9 s).

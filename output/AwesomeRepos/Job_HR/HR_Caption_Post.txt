@@ -1,0 +1,31 @@
+CLAUDE NE HR KO BHI NAHI CHHODA (MAIN REEL), EP jhr
+
+CAPTION
+Claude ne HR ko bhi nahi chhoda 📋 Job post di, interview ka poora scorecard ban gaya.
+
+Demo job: Accounts Executive (nakli company). Isme ye bana:
+1. Paanch skill, sahi entry se seekhne tak
+2. Har skill pe teen sawaal, kul 15
+3. 1 se 4 tak har number ka matlab
+4. Kaun kya poochhega, aur baad mein faisla likhne ka form
+
+Number ka khaana khaali hai. Wo candidate se milne ke baad interview lene wala bharta hai.
+
+Kit Anthropic ki hai, jisne Claude banaya. HR ki 9 skills, Apache-2.0 licence: github.com/anthropics/knowledge-work-plugins
+
+Company ke tool (Slack, HR software) jode bina bhi chalti hai, ye README mein likha hai. Tab jaankari aapko khud likhni ya paste karni padti hai.
+
+Humne ek skill (interview-prep) ki file Claude ko padhayi, kit install nahi ki. Kit free hai, Claude Code ka plan paid hai.
+
+Follow karo aur HR comment karo. Guide aur 5 ready prompts DM mein 📩
+
+HR ke liye AI, interview scorecard, Claude Code HR, recruiter AI tools Hindi, interview questions kaise banaye
+
+#hrindia #recruiter #claudecode #hiring #computerhub
+
+PINNED COMMENT
+HR comment karo, guide DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Interview mein sabse ajeeb sawaal kaunsa poocha gaya tha?
+
+ALT TEXT (written from the shot list, check it against the final video)
+A job post for a made-up company sits next to a scorecard with five skills. One skill opens to show three questions and the meaning of each number from 1 to 4. A repo card by Anthropic shows 9 HR skills. Two tags say the kit is free and the Claude Code plan is paid. The number box stays empty for the interviewer. Credit Anthropic.

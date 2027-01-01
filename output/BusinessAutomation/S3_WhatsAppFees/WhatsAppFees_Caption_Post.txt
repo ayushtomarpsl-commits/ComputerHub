@@ -1,0 +1,30 @@
+WHATSAPP API FEES (MAIN REEL): ComputerHub_WhatsAppFees.mp4
+Post on or after 7 January 2027. Check Meta's pricing page on 6 January first.
+
+CAPTION
+Client ko WhatsApp API ki sirf platform fee batayi? Har message ka charge alag lagta hai 💬
+
+Meta ka India rate, GST alag:
+1. Marketing (offer, sale): ₹0.8631
+2. Utility (order, bill, booking): ₹0.115
+3. OTP: ₹0.115
+4. Service (customer ko normal reply): har number par mahine ke pehle 1,000 free, phir ₹0.115
+
+Paisa delivered message par lagta hai. Kai providers iske upar apna paisa jodte hain, isliye calculator mein unka rate khud daalo. Jo total aata hai wo andaza hai.
+
+January wala rule: Meta ne India ke eligible accounts ko 31 December 2026 tak INR billing par aane ko kaha tha. Meta ke page ke hisaab se 1 January 2027 se unke non-INR account ke message deliver nahi hote. Eligible matlab Solution Providers aur Meta se seedha jude business, jinka Sold-To country India hai. Billing Hub mein currency dekh lo.
+
+₹2,999 mahina ek platform ki listed fee hai (25 Dec 2026). Screen par ka total demo ginti ka hai.
+
+Follow karo aur API comment karo. Calculator DM mein 📩
+
+WhatsApp API price India 2027, WhatsApp automation Hindi, WhatsApp Business API charges, WhatsApp API INR billing, WhatsApp bot client
+
+#whatsappapi #whatsappautomation #freelancerindia #automation #computerhub
+
+PINNED COMMENT
+API comment karo, calculator ka link DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Client se message ka charge alag lete ho, ya fixed rate mein?
+
+ALT TEXT
+A phone on a desk shows a monthly WhatsApp API estimate split into message charges, platform fee and GST. A paper note next to it says only 2,999 rupees. Coins show the rate for an offer message and for an order update. A counter stops at 1,000 free replies. A January calendar page opens and says billing must be in Indian rupees, and an account in another currency gets a red stamp.

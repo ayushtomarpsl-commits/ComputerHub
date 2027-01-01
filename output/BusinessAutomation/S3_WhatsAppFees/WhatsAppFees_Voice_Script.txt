@@ -1,0 +1,27 @@
+SOFTWARE KHARIDNE SE PEHLE: WHATSAPP API FEES. Voice script, word for word (written 25 Dec 2026, planned for 7 Jan 2027). EP names: waf (main), waft (trial).
+
+MAIN REEL (for people who build WhatsApp automation for clients)
+M1. Client ko WhatsApp API ka do hazaar nau sau ninyanve mahina bola? Message ka charge nahi joda, to aap bharoge.
+M2. End mein January wala rule, jisse client ke message ruk sakte hain.
+M3. Offer message lagbhag chhiyasi paise ka. Order update ya OTP, saadhe gyarah paise.
+M4. Normal reply har number par mahine ke pehle ek hazaar free, phir saadhe gyarah paise.
+M5. Is free calculator mein ginti aur platform fee daalo. GST jud ke mahine ka total aata hai.
+M6. Ye andaza hai. Provider ka rate khud daalo.
+M7. Jo dost WhatsApp automation bechta hai, use bhejo.
+M8. Ab wo rule: India ke eligible account ki billing rupaye mein honi chahiye.
+M9. Nahi to ek January se Meta message deliver nahi karta.
+M10. Follow karo aur API comment karo. Calculator DM mein.
+
+TRIAL REEL (for the business owner)
+T1. WhatsApp API ke do hazaar saat sau ninyanve rupaye mahina dene wale ho? Message ka paisa isse alag hai.
+T2. End mein bataunga, kab ye kharcha karna hi nahi hai.
+T3. Har offer message lagbhag chhiyasi paise. Bill ya booking update, saadhe gyarah paise.
+T4. Customer ka message aana free. Aapke pehle ek hazaar reply bhi har mahine free.
+T5. Is free calculator mein apni ginti daalo. Fee aur GST jud ke total aata hai.
+T6. Company se poocho: Meta ke rate pe kitna jodte ho?
+T7. Calculator andaza deta hai. Asli bill company ke rate se banega.
+T8. Jo dost API lene wala hai, use bhejo.
+T9. Ab wo baat: WhatsApp Business app free hai. Customer kam hain, to pehle wahi use karo.
+T10. Follow karo aur API comment karo. Calculator DM mein.
+
+Note: M9 is written for a date after 1 January 2027. Do not post it earlier. Open Meta's pricing page again on 6 January (see the plan).

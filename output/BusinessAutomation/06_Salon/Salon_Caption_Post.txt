@@ -1,0 +1,28 @@
+SALON BOOKING (MAIN REEL): ComputerHub_Salon.mp4
+
+CAPTION
+Salon mein do customer, ek hi kursi, ek hi time? Ye free booking tool save karne se pehle Clash dikha deta hai 💇
+
+1. Service chuno. Minute aur rate apne aap bhar jaate hain
+2. Us kursi par pehle se koi hai to Clash likha aata hai, saath mein agla khaali time
+3. Khaali time list mein alag dikhta hai. Us par tap karo, booking form khul jaata hai
+4. "Ho gaya" dabao, rakam save karo, din ka total badh jaata hai
+
+Salon wala pooch sakta hai: customer khud online book kar sakta hai? Is version mein nahi. Booking salon wala khud likhta hai aur data ek hi phone mein rehta hai. Online booking ke liye server aur database chahiye, ye pehle hi bata do.
+
+Video mein naam, number aur rate demo ke hain.
+
+Claude Code se bana hai. Tool free hai, Claude Code ke liye paid plan lagta hai (25 Dec 2026).
+
+Follow karo aur SALON comment karo. Tool aur prompt DM mein 📩
+
+salon booking app free, salon management software, Claude Code se tool kaise banaye, freelancing project idea, business automation Hindi
+
+#claudecode #freelancing #salonbusiness #businessautomation #computerhub
+
+PINNED COMMENT
+SALON comment karo, tool ka link aur prompt DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Online booking wala version chahiye? Comment mein likho.
+
+ALT TEXT
+A phone on a salon counter shows a booking form with a red Clash box: Sameer already has a hair colour booking from 3:00 to 4:30. Two buttons offer 4:30 PM or another staff member. Choosing a service fills the minutes and the rate. A tap on an empty slot opens the form, and marking a haircut as done raises the day's total from 1,000 to 1,200 rupees. A paper says customers cannot book online and the data stays on one phone.

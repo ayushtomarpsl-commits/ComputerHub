@@ -1,0 +1,27 @@
+CLAUDE NE HR KO BHI NAHI CHHODA. Voice script, word for word (25 Dec 2026). Hooks used: main 1, trial 6.
+Repo: github.com/anthropics/knowledge-work-plugins (by Anthropic). EPs: jhr (main), jhrt (trial). Keyword: HR.
+
+MAIN REEL (People who work in or study HR and use Claude). 10 lines, 124 words, about 36 s
+M1. Bhai Claude ne HR ko bhi nahi chhoda. Job post di, interview ka poora scorecard ban gaya.
+M2. Ek khaana khaali hai. Kyun, ye end mein.
+M3. Demo job accounts executive ki hai. Paanch skill nikli, sahi entry se seekhne tak.
+M4. Har skill pe teen sawaal. Ek se chaar tak, har number ka matlab likha hai.
+M5. Sabse wahi sawaal poocho, tabhi tulna barabar hogi.
+M6. Ye kit khud Anthropic ki hai, jisne Claude banaya. HR ki nau skills hain.
+M7. Company ke tool jode bina bhi chalti hai. Kit free hai, Claude Code ka plan paid hai.
+M8. Khaali khaana number ka hai. Wo candidate se milkar interview lene wala bharta hai.
+M9. Us dost ko bhejo jo HR mein hai.
+M10. Follow karo aur HR comment karo. Guide DM mein.
+
+TRIAL REEL (Students and freshers with an interview coming up). 9 lines, 124 words, about 36 s
+T1. Interview mein number kis baat ke milte hain? Ye scorecard dekho.
+T2. Ye Claude ne ek demo accounts job ke liye banaya. Ek number wala jawab end mein.
+T3. Ek sawaal hai: party ka bill aur aapki entry alag hai, pehle kya check karoge?
+T4. Achhe number tab, jab bill number, tax aur return ek ek karke dekho.
+T5. Apni job post Claude ko do. Bolo, paanch sawaal poocho aur mere jawab check karo.
+T6. Ab ek number wala jawab: mujhse galti nahi hoti. Apni asli galti batao, aur kya badla.
+T7. Har company aise number nahi deti. Kit Anthropic ki hai aur free hai, Claude Code ka plan paid.
+T8. Us dost ko bhejo jiska interview aane wala hai.
+T9. Follow karo aur HR comment karo. Sawaal aur guide DM mein.
+
+One ElevenLabs take: main lines, then trial lines. The time is worked out from the gym reel's pace (132 words = 37.9 s).

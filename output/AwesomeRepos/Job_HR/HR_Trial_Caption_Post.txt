@@ -1,0 +1,31 @@
+CLAUDE NE HR KO BHI NAHI CHHODA (TRIAL REEL), EP jhrt
+
+CAPTION
+Interview mein number kis baat ke milte hain? 📋 Ye scorecard dekho.
+
+Demo job: Accounts Executive (nakli company). Ek sawaal: "Party ka bill aur aapki entry ₹500 se alag hai. Pehle kya check karoge?"
+
+1 number: farak ko bina wajah ke adjust kar dega.
+3 number: bill number, tax aur return ek ek karke dekhega.
+4 number: wahi step, saath mein party se likhit confirm.
+
+Aur "mujhse galti nahi hoti" pe bhi 1 number hai. Apni ek asli galti batao, aur uske baad kya badla.
+
+Taiyaari aise karo: apni job post Claude ko do aur bolo, paanch sawaal poocho aur mere jawab check karo.
+
+Har company aise number nahi deti. Ye ek namoona hai, selection ki guarantee nahi.
+
+Ye Claude ne Anthropic ki free HR kit ki ek skill padh kar banaya, kit install nahi ki: github.com/anthropics/knowledge-work-plugins. Claude Code ka plan paid hai.
+
+Follow karo aur HR comment karo. Sawaal aur guide DM mein 📩
+
+interview ki taiyaari, HR interview questions Hindi, fresher interview tips, accounts job interview, AI se interview practice
+
+#interviewtips #freshers #jobinterview #students #computerhub
+
+PINNED COMMENT
+HR comment karo, sawaal aur guide DM mein aa jayega (follow zaroori) 📩
+Aapka interview kis job ka hai? Neeche likho.
+
+ALT TEXT (written from the shot list, check it against the final video)
+A scorecard with five skills and a scale from 1 to 4 fills the screen. One question about two bills that do not match opens, and the better answer turns green. A prompt asks Claude for five questions from a job post. An envelope opens to show an answer that gets 1 in red. Two tags say the kit is free and the Claude Code plan is paid. Credit Anthropic.

@@ -1,0 +1,38 @@
+BUSINESS AUTOMATION #6: SALON BOOKING. Voice script, word for word (written 25 Dec 2026). EP names: sln (main), slnt (trial). Keyword: SALON.
+
+MAIN REEL (for developers and freelancers). 10 lines, 125 words, about 36 s
+M1. Teen baje barah sau ka hair colour. Sawa teen baje Ravi ka haircut. Dono ek hi kursi pe.
+M2. Ye tool save se pehle Clash likh deta hai. Claude Code se bana. Salon wale ka sawaal end mein.
+M3. Do button: Ravi ko saadhe chaar baje karo, ya Ritu ke paas bhejo.
+M4. Service chuno, minute aur rate khud bhar jaate hain.
+M5. Khaali time pe tap karo, booking form khulta hai.
+M6. Ho gaya dabao, rakam save karo, din ka total badh jaata hai.
+M7. Ab wo sawaal: customer khud online book kar sakta hai?
+M8. Nahi. Booking salon wala likhta hai, ek hi phone mein. Online ke liye server lagega.
+M9. Jo dost salon ki website banata hai, use bhejo.
+M10. Follow karo aur SALON comment karo. Tool aur prompt DM mein.
+
+TRIAL REEL (for salon and parlour owners). 10 lines, 125 words, about 36 s
+T1. Sunita ne do baar aath sau ka facial karwaya. Phir adtaalis din se nahi aayi. Aapne dhyan diya?
+T2. Ye free tool aise naam khud nikaalta hai. Isse kya nahi hoga, wo end mein.
+T3. Naam, service aur time likho. Kursi pe koi aur hai, to Clash likha aata hai.
+T4. Booking confirm dabao. WhatsApp message likha milega, Send aap karo.
+T5. Aaj aur kal kaunsi kursi kab khaali hai, sab dikhta hai.
+T6. Wapas bulao mein wo log hain jo tees din se nahi aaye.
+T7. Purane customers Excel se paste karo. Login nahi lagta.
+T8. Ab wo baat: customer isme khud booking nahi kar sakta. Booking aap likhoge, ek hi phone mein.
+T9. Jis dost ka salon ya parlour hai, use bhejo.
+T10. Follow karo aur SALON comment karo. Link DM mein.
+
+SECOND OPENING FOR THE TRIAL (replaces T1 and T2 only, details in Salon_Hook2.txt)
+H1. Kal ek kursi saadhe paanch ghante khaali hai. Gyarah haircut ka time, baees sau rupaye.
+H2. Ye free tool kal ka khaali time aaj dikhata hai. Isse kya nahi hoga, wo end mein.
+
+Notes
+- ₹1,200 hair colour at 3:00 PM, the clash at 3:15 PM, "4:30 PM kar do", "Ritu ke saath kar do", Sunita's ₹800 facial and "48 din ho gaye" are all on the tool's demo screens (today=2026-12-25). Ravi is typed in by us. Keep "Udaharan: demo data" on screen.
+- "Ek hi kursi" = the same staff member (Sameer) in the tool. The field is called "Staff / chair".
+- "Baees sau rupaye" (second opening) = 11 haircuts of 30 minutes x ₹200, our own sum on demo data.
+- "Aise naam khud nikaalta hai" (T2) works for customers with a WhatsApp number who were marked "Ho gaya" at least twice, or who were pasted from an old list.
+- Never say or show that customers can book online. M7, M8 and T8 say the opposite.
+- Nobody has rebuilt this tool from the prompt yet, so no line says "ek prompt se bana".
+- Time is worked out from the gym reel's pace (132 words = 37.9 s).

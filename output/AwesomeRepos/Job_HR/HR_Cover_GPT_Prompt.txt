@@ -1,0 +1,34 @@
+PROMPT FOR CHATGPT (image generation): HR MAIN reel cover, EP jhr
+
+Create a vertical Instagram Reel cover image, 1080 x 1920 px (9:16). Photo-real.
+
+SCENE: A fictional adult, an Indian HR manager, about 32, glasses, maroon blazer. She sits in a bright meeting room, surprised, holding a phone that shows a table with five rows. A clipboard with a blurred form is on the table. The person looks at the camera with a clear expression and holds or points at a phone.
+Any text on the phone or in the background is blurred and unreadable. The person and object sit in the middle-lower part of the frame.
+This must be a new face and a new place, not one from an earlier cover.
+
+TOP BADGE (small near-black pill, thin orange #FF8A3D border, white text): "INSANE REPOS"
+
+MAIN HEADLINE (below the badge, very large, heavy condensed sans-serif, near-black #111111, two lines):
+"CLAUDE NE HR KO"
+"BHI NAHI CHHODA"
+Put a rounded orange #FF8A3D outline box around the words NAHI CHHODA, in italics.
+
+LABEL (under the headline, solid orange #FF8A3D rounded rectangle, large white bold text): "9 free HR skills"
+
+SMALL TAG (below the person, white pill with dark text): "@computer__hub"
+
+STYLE (same for every cover in this series):
+- Warm light cream background behind the text, blending softly into the photo. Faint grid. High contrast.
+- orange #FF8A3D is the only accent colour. Bright, warm light on the face.
+- No other text, icons, feature lists, stickers or buttons.
+
+LAYOUT:
+- Badge, headline, label, face, phone and tag all stay between y = 285 and y = 1635. Badge starts near y = 330.
+- Keep at least 70 px free on the left and right.
+- Nothing important above y = 285 or below y = 1635.
+
+RULES: Spell every word exactly as written above. Fictional adults only, no real people or lookalikes. No real logos or brand names
+on phone, laptop, clothes or walls. No watermark.
+
+IF THE TEXT COMES OUT WRONG, SEND THIS FOLLOW-UP:
+Keep the same image and fix only the text: badge "INSANE REPOS", headline "CLAUDE NE HR KO" / "BHI NAHI CHHODA", label "9 free HR skills", tag "@computer__hub". Change nothing else.

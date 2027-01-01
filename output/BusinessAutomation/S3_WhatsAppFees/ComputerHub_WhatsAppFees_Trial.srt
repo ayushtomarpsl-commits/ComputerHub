@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:00,913
+WhatsApp API ke do
+
+2
+00:00:00,933 --> 00:00:01,782
+hazaar saat sau
+
+3
+00:00:01,802 --> 00:00:03,032
+ninyanve rupaye mahina
+
+4
+00:00:03,052 --> 00:00:03,793
+dene wale ho?
+
+5
+00:00:03,813 --> 00:00:04,989
+Message ka paisa isse
+
+6
+00:00:05,009 --> 00:00:05,509
+alag hai.
+
+7
+00:00:05,529 --> 00:00:06,399
+End mein bataunga,
+
+8
+00:00:06,419 --> 00:00:07,497
+kab ye kharcha karna hi
+
+9
+00:00:07,517 --> 00:00:07,943
+nahi hai.
+
+10
+00:00:07,963 --> 00:00:08,860
+Har offer message
+
+11
+00:00:08,880 --> 00:00:10,055
+lagbhag chhiyasi paise.
+
+12
+00:00:10,075 --> 00:00:11,251
+Bill ya booking update,
+
+13
+00:00:11,271 --> 00:00:12,305
+saadhe gyarah paise.
+
+14
+00:00:12,325 --> 00:00:13,519
+Customer ka message
+
+15
+00:00:13,539 --> 00:00:14,176
+aana free.
+
+16
+00:00:14,196 --> 00:00:15,490
+Aapke pehle ek hazaar
+
+17
+00:00:15,510 --> 00:00:17,104
+reply bhi har mahine free.
+
+18
+00:00:17,124 --> 00:00:18,477
+Is free calculator mein
+
+19
+00:00:18,497 --> 00:00:19,492
+apni ginti daalo.
+
+20
+00:00:19,512 --> 00:00:20,563
+Fee aur GST jud ke
+
+21
+00:00:20,583 --> 00:00:21,465
+total aata hai.
+
+22
+00:00:21,485 --> 00:00:22,427
+Company se poocho:
+
+23
+00:00:22,447 --> 00:00:23,519
+Meta ke rate pe kitna
+
+24
+00:00:23,539 --> 00:00:23,995
+jodte ho?
+
+25
+00:00:24,015 --> 00:00:25,206
+Calculator andaza deta
+
+26
+00:00:25,226 --> 00:00:26,398
+hai. Asli bill company
+
+27
+00:00:26,418 --> 00:00:27,373
+ke rate se banega.
+
+28
+00:00:27,393 --> 00:00:28,628
+Jo dost API lene wala
+
+29
+00:00:28,648 --> 00:00:29,527
+hai, use bhejo.
+
+30
+00:00:29,547 --> 00:00:30,220
+Ab wo baat:
+
+31
+00:00:30,240 --> 00:00:31,455
+WhatsApp Business app
+
+32
+00:00:31,475 --> 00:00:32,016
+free hai.
+
+33
+00:00:32,036 --> 00:00:33,082
+Customer kam hain,
+
+34
+00:00:33,102 --> 00:00:34,393
+to pehle wahi use karo.
+
+35
+00:00:34,413 --> 00:00:35,611
+Follow karo aur API
+
+36
+00:00:35,631 --> 00:00:36,450
+comment karo.
+
+37
+00:00:36,470 --> 00:00:37,410
+Calculator DM mein.

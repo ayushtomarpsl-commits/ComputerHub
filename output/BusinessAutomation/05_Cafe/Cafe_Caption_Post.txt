@@ -1,0 +1,31 @@
+CAFE WHATSAPP MENU (MAIN REEL): ComputerHub_Cafe.mp4
+
+CAPTION
+Café ka WhatsApp menu, bina database ke. Poora menu link ke andar hai ☕
+
+1. Owner item aur daam likhta hai, tool ek link banata hai
+2. Link mein # ke baad ka code hi menu hai. Browser # ke baad ka hissa server ko nahi bhejta
+3. Customer item chunta hai, total judta hai, table number likhta hai
+4. Order WhatsApp mein likha hua khulta hai. Send customer dabata hai
+5. QR isi file mein banta hai, bina library ke
+
+12 item ke demo menu ka link 384 akshar ka hai.
+
+Kami: daam ya item badla to purana link purana menu dikhayega. Naya link aur naya QR banana padega. Isme payment nahi hota.
+
+Client ko ye bhi batao: link ko koi badal sakta hai, isliye haan bolne se pehle total apne menu se milana hai.
+
+Claude Code se bana hai. Tool free hai, Claude Code ke liye paid plan lagta hai (25 Dec 2026).
+
+Follow karo aur CAFE comment karo. Tool aur prompt DM mein 📩
+
+café menu QR code kaise banaye, WhatsApp order menu free, Claude Code project Hindi, restaurant website project, freelancing project idea
+
+#claudecode #webdeveloper #freelancing #cafebusiness #computerhub
+
+PINNED COMMENT
+CAFE comment karo, tool ka link aur prompt DM mein aa jayega (follow zaroori) 📩 DM na aaye to "Hi" bhejo.
+Aap menu ka data kahan rakhte: link mein ya database mein?
+
+ALT TEXT
+A phone on a café table shows a menu with tea, coffee and snacks, and a paper strip with a long link lies under it. The part after the hash sign is highlighted as the menu. Items get added, a bar shows 5 items and 210 rupees, and a WhatsApp order opens with the table number. A QR code is drawn on the page. Then a price changes, and the old link and QR get a red stamp that says old.

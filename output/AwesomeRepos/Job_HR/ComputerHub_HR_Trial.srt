@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:00,884
+Interview mein number
+
+2
+00:00:00,904 --> 00:00:01,979
+kis baat ke milte hain?
+
+3
+00:00:01,999 --> 00:00:02,883
+Ye scorecard dekho.
+
+4
+00:00:02,903 --> 00:00:03,954
+Ye Claude ne ek demo
+
+5
+00:00:03,974 --> 00:00:05,005
+accounts job ke liye
+
+6
+00:00:05,025 --> 00:00:06,155
+banaya. Ek number wala
+
+7
+00:00:06,175 --> 00:00:06,927
+jawab end mein.
+
+8
+00:00:06,947 --> 00:00:07,726
+Ek sawaal hai:
+
+9
+00:00:07,746 --> 00:00:08,974
+party ka bill aur aapki
+
+10
+00:00:08,994 --> 00:00:09,805
+entry alag hai,
+
+11
+00:00:09,825 --> 00:00:11,038
+pehle kya check karoge?
+
+12
+00:00:11,058 --> 00:00:12,179
+Achhe number tab,
+
+13
+00:00:12,199 --> 00:00:13,238
+jab bill number,
+
+14
+00:00:13,258 --> 00:00:14,546
+tax aur return ek ek
+
+15
+00:00:14,566 --> 00:00:15,326
+karke dekho.
+
+16
+00:00:15,346 --> 00:00:16,524
+Apni job post Claude ko
+
+17
+00:00:16,544 --> 00:00:17,015
+do. Bolo,
+
+18
+00:00:17,035 --> 00:00:18,046
+paanch sawaal poocho
+
+19
+00:00:18,066 --> 00:00:19,338
+aur mere jawab check karo.
+
+20
+00:00:19,358 --> 00:00:20,401
+Ab ek number wala
+
+21
+00:00:20,421 --> 00:00:21,561
+jawab: mujhse galti
+
+22
+00:00:21,581 --> 00:00:22,198
+nahi hoti.
+
+23
+00:00:22,218 --> 00:00:23,531
+Apni asli galti batao,
+
+24
+00:00:23,551 --> 00:00:24,423
+aur kya badla.
+
+25
+00:00:24,443 --> 00:00:25,680
+Har company aise number
+
+26
+00:00:25,700 --> 00:00:26,247
+nahi deti.
+
+27
+00:00:26,267 --> 00:00:27,330
+Kit Anthropic ki hai
+
+28
+00:00:27,350 --> 00:00:28,051
+aur free hai,
+
+29
+00:00:28,071 --> 00:00:29,395
+Claude Code ka plan paid.
+
+30
+00:00:29,415 --> 00:00:30,544
+Us dost ko bhejo jiska
+
+31
+00:00:30,564 --> 00:00:31,723
+interview aane wala hai.
+
+32
+00:00:31,743 --> 00:00:32,865
+Follow karo aur HR
+
+33
+00:00:32,885 --> 00:00:33,692
+comment karo.
+
+34
+00:00:33,712 --> 00:00:34,990
+Sawaal aur guide DM mein.

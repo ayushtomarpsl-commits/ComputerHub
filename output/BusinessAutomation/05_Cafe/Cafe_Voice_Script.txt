@@ -1,0 +1,36 @@
+BUSINESS AUTOMATION #5: CAFE WHATSAPP MENU. Voice script, word for word (written 25 Dec 2026). EP names: caf (main), caft (trial). Keyword: CAFE.
+
+MAIN REEL (for developers and freelancers). 10 lines, 125 words, about 36 s
+M1. Do sau das rupaye ka order WhatsApp pe aa gaya, aur café menu ka koi database nahi. Poora menu is link mein hai.
+M2. Claude Code se bana, prompt DM mein. Iski ek kami end mein.
+M3. Link mein hash ke baad ka lamba code hi menu hai. Browser ise server ko nahi bhejta.
+M4. Barah item ka demo menu, aur link teen sau chauraasi akshar ka.
+M5. Customer item chunta hai, total apne aap. Table number likho, order WhatsApp mein taiyaar.
+M6. QR bhi isi file mein banta hai, bina library ke.
+M7. Ab kami: daam badla to purana link purana daam dikhayega. Naya link aur naya QR banao.
+M8. Isme payment nahi hota. Send customer khud dabata hai.
+M9. Jo dost café ki website banata hai, use bhejo.
+M10. Follow karo aur CAFE comment karo. Tool aur prompt DM mein.
+
+TRIAL REEL (for café owners). 9 lines, 126 words, about 36 s
+T1. Bhaiya, menu kya hai? Café mein ye sawaal din mein das baar aata hai?
+T2. Table pe QR lagao, order WhatsApp pe aayega. QR chhapne se pehle ki ek baat end mein.
+T3. Is free page pe naam, number, item aur daam likho. Excel se paste bhi hota hai.
+T4. Customer scan karke chunta hai: do chai, do samose, ek roll. Total do sau das rupaye, apne aap.
+T5. Table number likh ke WhatsApp pe Send customer hi karta hai.
+T6. Isme payment nahi hota. Haan bolne se pehle total apne menu se mila lo.
+T7. Ab wo baat: daam badla ya samosa khatam, to purana QR purana menu dikhayega. Naya link aur naya QR banao.
+T8. Jis dost ka café hai, use bhejo.
+T9. Follow karo aur CAFE comment karo. Link DM mein.
+
+SECOND OPENING FOR THE TRIAL (replaces T1 and T2 only, details in Cafe_Hook2.txt)
+H1. Table paanch ne do chai boli thi ya teen? Ab phir se poochne jaoge?
+H2. Table pe QR lagao, order customer khud likhega. QR chhapne se pehle ki ek baat end mein.
+
+Notes
+- 384 characters (M4) is the demo link on our own address, worked out with the tool's code. On another address the number changes.
+- "Database nahi" (M1) is true: the menu sits after # in the link. The page itself is still a file on hosting, so never say "server nahi chahiye".
+- Never say that one QR keeps working when the menu changes. A changed menu needs a new link and a new QR (M7, T7).
+- 2 chai + 2 samose + 1 roll = ₹210 (T4) is demo data.
+- Nobody has rebuilt this tool from the prompt yet, so no line says "ek prompt se bana".
+- Time is worked out from the gym reel's pace (132 words = 37.9 s).

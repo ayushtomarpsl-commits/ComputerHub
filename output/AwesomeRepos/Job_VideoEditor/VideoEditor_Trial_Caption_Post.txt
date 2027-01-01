@@ -1,0 +1,28 @@
+CLAUDE NE VIDEO EDITORS KO BHI NAHI CHHODA (TRIAL REEL), EP jvet
+
+CAPTION
+Dukaan ki video khadi hai, par post square chahiye, caption ke saath? 🎬 Ye chhota edit likh kar ho gaya.
+
+Humne apni hi reel par try kiya:
+1. Beech ka 12.4 second rakha
+2. Square kiya, 1080 x 1080
+3. Caption lagaye, wahi shabd jo humne diye
+
+Laptop chahiye. Tareeka ek free kit ka hai (ffmpeg-skill, kajisho5 ne banayi: github.com/kajisho5/ffmpeg-skill), jo Claude Code ke saath chalti hai. Claude Code ka plan paid hai.
+
+Humne kit install nahi ki, uske likhe step apne FFmpeg par chalaye.
+
+Editor tab chahiye jab idea chahiye ho, shoot karna ho, ya tay karna ho ki kaunsa hissa achha hai. Caption post karne se pehle khud padh lo.
+
+Follow karo aur EDIT comment karo. Guide DM mein 📩
+
+dukaan ki video kaise banaye, square video kaise banaye, video par caption kaise lagaye, small business reels, AI video editing Hindi
+
+#smallbusinessindia #dukaan #videoediting #reelstips #computerhub
+
+PINNED COMMENT
+EDIT comment karo, guide DM mein aa jayega (follow zaroori) 📩
+Aap apni dukaan ki video khud banate ho ya kisi se banwate ho?
+
+ALT TEXT (written from the shot list, check it against the final video)
+A tall video shrinks into a square one with captions. A job card lists three requests. The same caption words show in a text file and on the video. Two tags say the kit is free and the Claude Code plan is paid. An envelope opens and says an editor is needed for ideas and for choosing the good part. Credit kajisho5.
